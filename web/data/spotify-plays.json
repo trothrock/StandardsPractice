@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-11-23",
+  "lastSyncDate": "2026-11-28",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -9117,6 +9117,358 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
       "durationMs": 438280,
       "context": "spotify:album:4LEnATSqKeANOJ0mLUAuCE"
+    },
+    {
+      "playedAt": "2026-11-23T16:08:40.135Z",
+      "trackId": "4Ce66JznW8QbeyTdSzdGwR",
+      "name": "Chameleon",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "album": "Head Hunters",
+      "albumId": "5fmIolILp5NAtNYiRPjhzA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058",
+      "durationMs": 944616,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:11:48.300Z",
+      "trackId": "7KZAKEuqkxoypocQQNgwAz",
+      "name": "How Glad I Am",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 188333,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:15:14.997Z",
+      "trackId": "5A3MBIx3qMOOEKK17oEHbD",
+      "name": "Where I Belong",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 206718,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:18:28.252Z",
+      "trackId": "4ri4Fyj18XxsbtFeCkNtBn",
+      "name": "Love's Gonna Find A Way Again",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 193235,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:21:46.706Z",
+      "trackId": "1SKe4wKuS1BoSLi7oTemWF",
+      "name": "Lady Liberty",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 198461,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:26:06.280Z",
+      "trackId": "3TZvgDK4BNmaAUGX6Ik90R",
+      "name": "Puppet On Your String",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 259509,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:29:33.877Z",
+      "trackId": "1IhT8daFXlJBrVKxbu3oRX",
+      "name": "Peace In My Heart",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 207692,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:33:00.181Z",
+      "trackId": "1K9grjhW7EH7audlZyqH0B",
+      "name": "People",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 206282,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:55:16.889Z",
+      "trackId": "3FccvoGbg4UOn3b1zZGNhA",
+      "name": "Over You",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 203571,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T16:59:05.388Z",
+      "trackId": "4Imx0AO45thS3TAu3nh0mX",
+      "name": "Be Your Lady",
+      "artists": [
+        "Galactic",
+        "Irma Thomas"
+      ],
+      "album": "Audience With the Queen",
+      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023609f6fbc510b790b86dd6ad",
+      "durationMs": 228484,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T17:14:26.196Z",
+      "trackId": "7blU16KbpDGDgAwJHiCIpK",
+      "name": "Piano Concerto in A Minor, Op. 54: I. Allegro affettuoso",
+      "artists": [
+        "Robert Schumann",
+        "Murray Perahia",
+        "Sir Colin Davis",
+        "Bavarian Radio Symphony Orchestra"
+      ],
+      "album": "Schumann: Piano Concerto in A Minor, Op. 54 - Grieg: Piano Concerto in A Minor, Op. 16",
+      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2359b4855c83983a4786b32",
+      "durationMs": 885666,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T21:22:11.313Z",
+      "trackId": "3ShebIeDetUWq902TghPPH",
+      "name": "Piano Concerto in A Minor, Op. 54: II. Intermezzo. Andantino grazioso",
+      "artists": [
+        "Robert Schumann",
+        "Murray Perahia",
+        "Sir Colin Davis",
+        "Bavarian Radio Symphony Orchestra"
+      ],
+      "album": "Schumann: Piano Concerto in A Minor, Op. 54 - Grieg: Piano Concerto in A Minor, Op. 16",
+      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2359b4855c83983a4786b32",
+      "durationMs": 317040,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T21:32:26.798Z",
+      "trackId": "5Fm8uw1JE6R87VdTNZR64M",
+      "name": "Piano Concerto in A Minor, Op. 54: III. Allegro vivace",
+      "artists": [
+        "Robert Schumann",
+        "Murray Perahia",
+        "Sir Colin Davis",
+        "Bavarian Radio Symphony Orchestra"
+      ],
+      "album": "Schumann: Piano Concerto in A Minor, Op. 54 - Grieg: Piano Concerto in A Minor, Op. 16",
+      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2359b4855c83983a4786b32",
+      "durationMs": 615493,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T21:45:02.928Z",
+      "trackId": "2V03mnTOmFKPG30jfqJyEI",
+      "name": "Piano Concerto in A Minor, Op. 16: I. Allegro molto moderato",
+      "artists": [
+        "Edvard Grieg",
+        "Murray Perahia",
+        "Sir Colin Davis",
+        "Bavarian Radio Symphony Orchestra"
+      ],
+      "album": "Schumann: Piano Concerto in A Minor, Op. 54 - Grieg: Piano Concerto in A Minor, Op. 16",
+      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2359b4855c83983a4786b32",
+      "durationMs": 756106,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T21:51:55.535Z",
+      "trackId": "1TOwCBwAB65NShkIW2gyMf",
+      "name": "Piano Concerto in A Minor, Op. 16: II. Adagio",
+      "artists": [
+        "Edvard Grieg",
+        "Murray Perahia",
+        "Sir Colin Davis",
+        "Bavarian Radio Symphony Orchestra"
+      ],
+      "album": "Schumann: Piano Concerto in A Minor, Op. 54 - Grieg: Piano Concerto in A Minor, Op. 16",
+      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2359b4855c83983a4786b32",
+      "durationMs": 412600,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T22:49:41.174Z",
+      "trackId": "1qltXggidphmFEFcuMqbQr",
+      "name": "Piano Concerto in A Minor, Op. 16: III. Allegro moderato molto e marcato",
+      "artists": [
+        "Edvard Grieg",
+        "Murray Perahia",
+        "Sir Colin Davis",
+        "Bavarian Radio Symphony Orchestra"
+      ],
+      "album": "Schumann: Piano Concerto in A Minor, Op. 54 - Grieg: Piano Concerto in A Minor, Op. 16",
+      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f2359b4855c83983a4786b32",
+      "durationMs": 618066,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T23:06:50.759Z",
+      "trackId": "4Ce66JznW8QbeyTdSzdGwR",
+      "name": "Chameleon",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "album": "Head Hunters",
+      "albumId": "5fmIolILp5NAtNYiRPjhzA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058",
+      "durationMs": 944616,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T23:13:21.201Z",
+      "trackId": "2zQl59dZMzwhrmeSBEgiXY",
+      "name": "Watermelon Man",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "album": "Head Hunters",
+      "albumId": "5fmIolILp5NAtNYiRPjhzA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058",
+      "durationMs": 390432,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-23T23:23:42.301Z",
+      "trackId": "4WyVRn3L2uXnSUkY762gqN",
+      "name": "Sly",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "album": "Head Hunters",
+      "albumId": "5fmIolILp5NAtNYiRPjhzA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058",
+      "durationMs": 621121,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-24T00:34:07.492Z",
+      "trackId": "29ufIwomYfLbWBxPMdaUZm",
+      "name": "North American Scum",
+      "artists": [
+        "LCD Soundsystem"
+      ],
+      "album": "Sound of Silver",
+      "albumId": "1R8kkopLT4IAxzMMkjic6X",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e6272ad26e7a55bc342a6dd0",
+      "durationMs": 328706,
+      "context": "spotify:playlist:2VxHGhfHLcOylwQ90OCVs2"
+    },
+    {
+      "playedAt": "2026-11-24T00:37:55.464Z",
+      "trackId": "6nzXkCBOhb2mxctNihOqbb",
+      "name": "Bad Girls",
+      "artists": [
+        "M.I.A."
+      ],
+      "album": "Matangi",
+      "albumId": "3dAxXNscIj0p53lBMEziYR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023d6fa293f49903ed38fbe0de",
+      "durationMs": 227520,
+      "context": "spotify:playlist:2VxHGhfHLcOylwQ90OCVs2"
+    },
+    {
+      "playedAt": "2026-11-25T05:49:32.460Z",
+      "trackId": "3WibbMr6canxRJXhNtAvLU",
+      "name": "B.O.B. - Bombs Over Baghdad",
+      "artists": [
+        "Outkast"
+      ],
+      "album": "Stankonia",
+      "albumId": "2tm3Ht61kqqRZtIYsBjxEj",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02153b3d6495031cb813a7451c",
+      "durationMs": 304226,
+      "context": "spotify:playlist:2VxHGhfHLcOylwQ90OCVs2"
+    },
+    {
+      "playedAt": "2026-11-25T05:52:31.427Z",
+      "trackId": "6snoOAATGyud5oaIT9gwws",
+      "name": "The Happy Song",
+      "artists": [
+        "Imogen Heap"
+      ],
+      "album": "The Happy Song",
+      "albumId": "4JmrIJbpHWHZxOJg4awGh4",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ca7cad7b1dd4996d643433ef",
+      "durationMs": 157924,
+      "context": "spotify:playlist:5zwXpoL82oKpd4EyFLjsuo"
+    },
+    {
+      "playedAt": "2026-11-25T05:55:39.549Z",
+      "trackId": "6snoOAATGyud5oaIT9gwws",
+      "name": "The Happy Song",
+      "artists": [
+        "Imogen Heap"
+      ],
+      "album": "The Happy Song",
+      "albumId": "4JmrIJbpHWHZxOJg4awGh4",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ca7cad7b1dd4996d643433ef",
+      "durationMs": 157924,
+      "context": "spotify:playlist:5zwXpoL82oKpd4EyFLjsuo"
+    },
+    {
+      "playedAt": "2026-11-25T05:58:42.247Z",
+      "trackId": "6snoOAATGyud5oaIT9gwws",
+      "name": "The Happy Song",
+      "artists": [
+        "Imogen Heap"
+      ],
+      "album": "The Happy Song",
+      "albumId": "4JmrIJbpHWHZxOJg4awGh4",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ca7cad7b1dd4996d643433ef",
+      "durationMs": 157924,
+      "context": "spotify:playlist:5zwXpoL82oKpd4EyFLjsuo"
     }
   ]
 }

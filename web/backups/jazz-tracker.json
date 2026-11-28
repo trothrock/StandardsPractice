@@ -15112,5 +15112,11 @@
       "concepts"
     ]
   },
-  "sessionEnabled": true
+  "sessionEnabled": true,
+  "vacations": [
+    {
+      "start": 20261124,
+      "end": 20261127
+    }
+  ]
 }
