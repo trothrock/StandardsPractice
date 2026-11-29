@@ -172,7 +172,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 3,
+      "intervalIdx": 4,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -196,6 +196,12 @@
           "passed": true,
           "key": "Eb",
           "solo": 1
+        },
+        {
+          "date": 20261129,
+          "passed": true,
+          "key": "Eb",
+          "solo": 1
         }
       ],
       "sortSeed": 0.15187667815847483,
@@ -214,8 +220,13 @@
       "tags": [
         "Songbook"
       ],
-      "pinnedReviewDate": 20261124,
-      "notes": "Abmin(Maj7) and Fmin7(b5) use the same scale."
+      "notes": "Abmin(Maj7) and Fmin7(b5) use the same scale.",
+      "practiceFocus": [
+        {
+          "text": "Abm7 Db7",
+          "done": false
+        }
+      ]
     },
     "All the Things You Are": {
       "name": "All the Things You Are",
@@ -1412,7 +1423,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 1,
+      "intervalIdx": 2,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -1448,6 +1459,12 @@
           "passed": false,
           "key": "Ab",
           "solo": 1
+        },
+        {
+          "date": 20261129,
+          "passed": true,
+          "key": "Ab",
+          "solo": 1
         }
       ],
       "sortSeed": 0.1035655254316945,
@@ -1460,8 +1477,7 @@
         "Bop",
         "Contrafact",
         "Jam"
-      ],
-      "pinnedReviewDate": 20261124
+      ]
     },
     "East of the Sun": {
       "name": "East of the Sun",
@@ -5960,8 +5976,8 @@
     }
   },
   "currentNewSong": "Song for My Father",
-  "streak": 4,
-  "lastPracticeDay": 20261128,
+  "streak": 5,
+  "lastPracticeDay": 20261129,
   "activity": [
     {
       "ts": 1776634938073,
@@ -9568,6 +9584,134 @@
       "area": "vocab",
       "name": "5-7-9-11 climb on ii",
       "secs": 800
+    },
+    {
+      "ts": 1795957481864,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[3] Major ii-V-I",
+      "secs": 92
+    },
+    {
+      "ts": 1795957481864,
+      "date": 20261129,
+      "type": "voicing_session",
+      "name": "[3] Major ii-V-I"
+    },
+    {
+      "ts": 1795957481865,
+      "date": 20261129,
+      "type": "voicing_reviewed",
+      "name": "[3] Major ii-V-I",
+      "familiarity": 0,
+      "bpm": 160
+    },
+    {
+      "ts": 1795958105285,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "5-7-9-11 climb on ii",
+      "secs": 623
+    },
+    {
+      "ts": 1795958105285,
+      "date": 20261129,
+      "type": "vocab_practiced",
+      "name": "5-7-9-11 climb on ii",
+      "familiarity": 1,
+      "bpm": 120
+    },
+    {
+      "ts": 1795960071899,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 1967
+    },
+    {
+      "ts": 1795960071899,
+      "date": 20261129,
+      "type": "practiced",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1795960815624,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "review",
+      "name": "All of You",
+      "secs": 744
+    },
+    {
+      "ts": 1795960815624,
+      "date": 20261129,
+      "type": "review",
+      "name": "All of You",
+      "passed": true,
+      "key": "Eb",
+      "solo": 1
+    },
+    {
+      "ts": 1795961849151,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Donna Lee",
+      "secs": 1034
+    },
+    {
+      "ts": 1795961849151,
+      "date": 20261129,
+      "type": "review",
+      "name": "Donna Lee",
+      "passed": true,
+      "key": "Ab",
+      "solo": 1
+    },
+    {
+      "ts": 1795963077609,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "rep",
+      "name": "Basin Street Blues",
+      "secs": 712
+    },
+    {
+      "ts": 1795963077610,
+      "date": 20261129,
+      "type": "repertoire_practiced",
+      "name": "Basin Street Blues"
+    },
+    {
+      "ts": 1795963632263,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "rep",
+      "name": "St. Charles",
+      "secs": 550
+    },
+    {
+      "ts": 1795963632263,
+      "date": 20261129,
+      "type": "repertoire_practiced",
+      "name": "St. Charles"
+    },
+    {
+      "ts": 1795964117101,
+      "date": 20261129,
+      "type": "practice_time",
+      "area": "rep",
+      "name": "Memphis Stomp",
+      "secs": 483
+    },
+    {
+      "ts": 1795964117101,
+      "date": 20261129,
+      "type": "repertoire_practiced",
+      "name": "Memphis Stomp"
     }
   ],
   "extraReviewsToday": {
@@ -9617,7 +9761,8 @@
           "text": "End of interlude m. 123",
           "done": false
         }
-      ]
+      ],
+      "pinnedDate": 20261129
     },
     {
       "name": "St. Louis Blues",
@@ -9674,8 +9819,7 @@
           "text": "Ending",
           "done": false
         }
-      ],
-      "pinnedDate": 20261123
+      ]
     },
     {
       "name": "A Sleepin' Bee",
@@ -9951,7 +10095,7 @@
       "familiarity": 0,
       "addedDate": 20261005,
       "sortSeed": 0.2461268586852252,
-      "lastPracticed": 20261123,
+      "lastPracticed": 20261129,
       "chords": [
         "D-11 · top G",
         "G9",
@@ -9959,26 +10103,29 @@
       ],
       "levelUp": {
         "target": 1,
-        "checks": {
-          "keys": true,
-          "leading": true
-        },
-        "passes": [
-          20261128
+        "cold": [
+          {
+            "date": 20261129,
+            "bpm": 160
+          }
         ]
       },
       "lastTempo": {
-        "date": 20261123,
-        "bpm": 140
+        "date": 20261129,
+        "bpm": 160
       },
       "tempoLog": [
         {
           "date": 20261123,
           "bpm": 140
+        },
+        {
+          "date": 20261129,
+          "bpm": 160
         }
       ],
-      "pinnedDate": 20261128,
-      "targetTempo": 160
+      "targetTempo": 160,
+      "pinnedDate": 20261130
     },
     {
       "name": "[4] Major ii-V-I",
@@ -10365,9 +10512,9 @@
       "familiarity": 1,
       "addedDate": 20261115,
       "sortSeed": 0.6325330114596202,
-      "lastPracticed": 20261123,
+      "lastPracticed": 20261129,
       "lastTempo": {
-        "date": 20261123,
+        "date": 20261129,
         "bpm": 120
       },
       "tempoLog": [
@@ -10390,9 +10537,18 @@
         {
           "date": 20261123,
           "bpm": 120
+        },
+        {
+          "date": 20261129,
+          "bpm": 120
         }
       ],
-      "levelSince": 20261123
+      "levelSince": 20261123,
+      "levelUp": {
+        "target": 2,
+        "cold": []
+      },
+      "pinnedDate": 20261130
     }
   ],
   "keyCenters": {
@@ -15070,15 +15226,15 @@
     }
   },
   "lastSession": {
-    "date": 20261123,
-    "start": 1795438168986,
-    "end": 1795443366051,
+    "date": 20261129,
+    "start": 1795957390127,
+    "end": 1795961849151,
     "blocks": [
       {
         "id": "voicing",
         "label": "Voicing warm-up",
         "area": "voicing",
-        "mins": 5
+        "mins": 10
       },
       {
         "id": "language",
@@ -15090,7 +15246,7 @@
         "id": "learn",
         "label": "New tune",
         "area": "learn",
-        "mins": 25
+        "mins": 20
       },
       {
         "id": "review",
@@ -15109,10 +15265,10 @@
       "[3] Major ii-V-I",
       "5-7-9-11 climb on ii",
       "Song for My Father",
-      "Donna Lee",
-      "All of You"
+      "All of You",
+      "Donna Lee"
     ],
-    "secs": 5101
+    "secs": 4460
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",

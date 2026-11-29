@@ -322,6 +322,8 @@
   .integ-replace:hover { color: var(--text2); border-color: var(--text3); }
   .integ-meter { flex: 1; min-width: 120px; height: 6px; background: var(--bg3); border-radius: 3px; overflow: hidden; }
   .integ-meter i { display: block; height: 100%; background: var(--green); }
+  .integ-head { align-items: center; }
+  .integ-meter-sm { flex: none; width: 80px; min-width: 0; height: 4px; }
   .agenda-integ { padding: 0 20px 14px 56px; border-bottom: 1px solid var(--border); }
   .agenda-row.current.has-extra + .agenda-integ { background: rgba(201,168,76,0.05); }
   .today-integ { margin: -8px 0 20px; }
@@ -7195,10 +7197,12 @@ function resetIntegrationSkips(kind, name) {
 function integrationSongsHTML(db, kind, item, cls) {
   if((item.familiarity||0) !== 1) return '';
   const songs = integrationSongs(db, kind, item), arg = jsArg(item.name), kArg = `'${kind}'`;
-  const head = kind==='voicing' ? 'Apply it in these tunes today' : 'Work it into this tune today';
   const st = levelStatus(db, kind, item);
-  // The detail view (no cls) shows the progress in its own header.
-  const top = `<div class="integ-head"><span>${head}</span>${cls ? `<span>${escHTML(st.summary)}</span>` : ''}</div>`;
+  // Progress toward the 40 minutes as a small bar, with the numbers on hover. The detail view
+  // (no cls) shows the progress in its own header.
+  const pct = Math.min(100, st.mins / INTEGRATION_MINS * 100);
+  const bar = cls ? `<span class="integ-meter integ-meter-sm" title="${escHTML(st.summary)}"><i style="width:${pct}%"></i></span>` : '';
+  const top = `<div class="integ-head"><span>Integration</span>${bar}</div>`;
   if(!songs.length) return `<div class="integ ${cls||''}">${top}<div class="level-note">No tunes at level ${INTEGRATION_MIN_SONG_LEVEL} or higher${(item.integrationSkip||[]).length ? ' left that haven\'t been set aside' : ''}.</div></div>`;
   const rows = songs.map(s => {
     const sg = db.songs[s];
