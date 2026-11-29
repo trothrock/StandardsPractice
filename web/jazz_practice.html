@@ -40,6 +40,14 @@
   .settings-row .sub { font-size: 11px; color: var(--text3); margin-top: 2px; }
   .settings-row input[type="number"] { width: 64px; flex-shrink: 0; text-align: center; background: var(--bg2); border: 1px solid var(--border2); border-radius: var(--radius); color: var(--text); font-family: 'IBM Plex Sans', sans-serif; font-size: 13px; padding: 6px 8px; outline: none; transition: border-color 0.15s; }
   .settings-row input[type="number"]:focus { border-color: var(--gold); }
+  .vacation-add { display: flex; align-items: center; gap: 6px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+  .vacation-add input[type="date"] { background: var(--bg2); border: 1px solid var(--border2); border-radius: var(--radius); color: var(--text); color-scheme: dark; font-family: 'IBM Plex Sans', sans-serif; font-size: 12px; padding: 5px 8px; outline: none; }
+  .vacation-add input[type="date"]:focus { border-color: var(--gold); }
+  .vacation-add span { font-size: 11px; color: var(--text3); }
+  .vacation-row { padding: 10px 20px; }
+  .vacation-row .label { display: flex; align-items: center; gap: 8px; }
+  .vacation-row .label i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+  .vacation-row.past .label { color: var(--text3); }
   .tab-row { justify-content: flex-start; padding: 8px 20px; }
   .tab-row .tab-name { flex: 1; }
   .tab-row.tab-hidden .label { color: var(--text3); }
@@ -788,6 +796,10 @@
           <div><div class="label">Listening calendar</div><div class="sub">Show the calendar of days with plays of library songs on the Listening tab</div></div>
           <label class="toggle-switch"><input type="checkbox" id="listening-calendar-toggle" onchange="toggleListeningCalendar(this)"><span class="toggle-slider"></span></label>
         </div>
+      </div>
+      <div class="section" style="margin-bottom:20px">
+        <div class="section-head"><h2>Vacation mode</h2></div>
+        <div id="vacation-settings"></div>
       </div>
       <div class="section">
         <div class="section-head"><h2>Manage data</h2></div>
@@ -2820,10 +2832,20 @@ function doReview(name, passed, solo, stay) {
   saveDB(db); renderAll();
   toast(msg);
 }
+// Vacation days are planned days off: they neither break a streak nor add to it.
+// Stored as inclusive { start, end } date-int ranges in db.vacations.
+function vacationRanges(db) { return Array.isArray(db.vacations) ? db.vacations : []; }
+function vacationChecker(db) {
+  const ranges = vacationRanges(db);
+  return d => ranges.some(r => d >= r.start && d <= r.end);
+}
 function updateStreak(db) {
-  const tod = todayInt(), yesterday = addDays(tod,-1);
+  const tod = todayInt(), isVac = vacationChecker(db);
   if(db.lastPracticeDay === tod) return;
-  db.streak = (db.lastPracticeDay === yesterday) ? (db.streak||0)+1 : 1;
+  // Step back over vacation days to the last day that had to be practiced.
+  let prev = addDays(tod,-1);
+  while(db.lastPracticeDay && prev > db.lastPracticeDay && isVac(prev)) prev = addDays(prev,-1);
+  db.streak = (db.lastPracticeDay === prev) ? (db.streak||0)+1 : 1;
   db.lastPracticeDay = tod;
 }
 function exportData() {
@@ -3395,6 +3417,7 @@ const VIZ_CATS = [
   { id:'keys',    label:'Multi-key',    color:'#9085e9', types:['key_review'] },
 ];
 const VIZ_HEAT = ['#222222','#4a3d1f','#7a6430','#a98a42','#e8c97a'];
+const VIZ_VACATION = '#2e7f8f';
 const VIZ_WEEKS = 26, VIZ_W = 740, VIZ_LEFT = 34, VIZ_RIGHT = 34;
 function vizCat(type) { return VIZ_CATS.find(c => c.types.includes(type)); }
 function vizDate(dateInt) { return new Date(Math.floor(dateInt/10000), Math.floor((dateInt%10000)/100)-1, dateInt%100); }
@@ -3424,12 +3447,16 @@ function vizTimedSince(db) {
   const first = (db.activity||[]).reduce((m,e) => e.type==='practice_time' && (!m || e.date < m) ? e.date : m, null);
   return first ? weekStartInt(first) : null;
 }
-function vizStreaks(days, tod) {
+// isVac (optional) marks vacation days, which bridge the gap between practice days
+// without counting toward the streak themselves.
+function vizStreaks(days, tod, isVac = () => false) {
   const sorted = [...days.keys()].sort((a,b)=>a-b);
+  const bridged = (prev, d) => { let x = addDays(prev,1); while(x < d && isVac(x)) x = addDays(x,1); return x === d; };
   let longest = 0, run = 0, prev = null;
-  sorted.forEach(d => { run = prev && addDays(prev,1)===d ? run+1 : 1; longest = Math.max(longest, run); prev = d; });
+  sorted.forEach(d => { run = prev && bridged(prev, d) ? run+1 : 1; longest = Math.max(longest, run); prev = d; });
   let current = 0, d = days.has(tod) ? tod : addDays(tod,-1);
-  while(days.has(d)) { current++; d = addDays(d,-1); }
+  const floor = sorted.length ? sorted[0] : tod;
+  while(d >= floor && (days.has(d) || isVac(d))) { if(days.has(d)) current++; d = addDays(d,-1); }
   return { longest, current };
 }
 // Columns are Monday-start weeks shared by the calendar and the weekly bars, so a week
@@ -3446,17 +3473,20 @@ function vizMonthTicks(firstWeek, n = VIZ_WEEKS) {
 }
 // Columns are Monday-start weeks. Cells keep their 26-week size for shorter ranges (the chart
 // then takes part of the width) and shrink to fit longer ones.
-function practiceCalendarHTML(days, start, tod, since) {
+function practiceCalendarHTML(days, start, tod, since, isVac = () => false) {
   const firstWeek = weekStartInt(start), cols = daysBetween(firstWeek, weekStartInt(tod)) / 7 + 1;
   const step = (VIZ_W - VIZ_LEFT) / Math.max(cols, VIZ_WEEKS), cell = step - Math.min(4, step * 0.2), top = 20;
   const countLevel = n => n===0 ? 0 : n<=2 ? 1 : n<=4 ? 2 : n<=7 ? 3 : 4;
   const minLevel = m => m<=15 ? 1 : m<=30 ? 2 : m<=60 ? 3 : 4;
-  let svg = '';
+  let svg = '', vacInView = false;
   vizMonthTicks(firstWeek, cols).forEach(t => { svg += `<text x="${vizWeekX(t.i, step)}" y="11" font-size="11">${t.label}</text>`; });
   ['Mon','','Wed','','Fri','',''].forEach((l,r) => { if(l) svg += `<text x="0" y="${top + r*step + cell/2 + 4}" font-size="10">${l}</text>`; });
   for(let i=0;i<cols;i++) for(let r=0;r<7;r++) {
     const d = addDays(firstWeek, i*7 + r);
-    if(d > tod || d < start) continue;
+    if(d < start) continue;
+    const vac = isVac(d);
+    // Upcoming vacation days in the current week show ahead of time; other future days stay blank.
+    if(d > tod && !vac) continue;
     const c = days.get(d) || vizDay();
     const when = vizDate(d).toLocaleDateString('en-US',{weekday:'short', month:'short', day:'numeric'});
     const items = `${c.total} item${c.total===1?'':'s'}`;
@@ -3469,14 +3499,20 @@ function practiceCalendarHTML(days, start, tod, since) {
       lvl = countLevel(c.total);
       tip = c.total ? `${when} · ${items}\n${vizBreakdown(c)}` : `${when} · no practice`;
     }
-    svg += `<rect class="viz-cell" x="${vizWeekX(i, step)}" y="${top + r*step}" width="${cell}" height="${cell}" rx="${Math.min(3, cell/4)}" fill="${VIZ_HEAT[lvl]}" data-tip="${vizEsc(tip)}"/>`;
+    // A vacation day with no practice gets its own color; practice on one still shows its heat.
+    let fill = VIZ_HEAT[lvl];
+    if(vac) vacInView = true;
+    if(vac && !lvl) { fill = VIZ_VACATION; tip = `${when} · vacation`; }
+    else if(vac) tip = tip.replace(when, `${when} (vacation)`);
+    svg += `<rect class="viz-cell" x="${vizWeekX(i, step)}" y="${top + r*step}" width="${cell}" height="${cell}" rx="${Math.min(3, cell/4)}" fill="${fill}" data-tip="${vizEsc(tip)}"/>`;
   }
   if(since && since > firstWeek) svg += vizDividerSVG(vizWeekX(daysBetween(firstWeek, since) / 7, step) - 2, top - 4, top + 7*step);
   const h = top + 7*step, vbW = VIZ_LEFT + cols*step + VIZ_RIGHT, full = VIZ_W + VIZ_RIGHT;
   const scale = VIZ_HEAT.map(c => `<i style="background:${c}"></i>`).join('');
   // A narrow calendar sits at the left, with the key left-aligned under its first column.
   const narrow = vbW < full;
-  const key = `<div class="viz-scale" style="${narrow ? `justify-content:flex-start;margin-left:${VIZ_LEFT / full * 100}%` : ''}"><em style="margin-left:0">Less</em>${scale}<em>More</em></div>`;
+  const vacKey = vacInView ? `<i style="background:${VIZ_VACATION};margin-left:14px"></i><em>Vacation</em>` : '';
+  const key = `<div class="viz-scale" style="${narrow ? `justify-content:flex-start;margin-left:${VIZ_LEFT / full * 100}%` : ''}"><em style="margin-left:0">Less</em>${scale}<em>More</em>${vacKey}</div>`;
   return `<div style="width:${Math.min(100, vbW / full * 100)}%"><svg viewBox="0 0 ${Math.min(vbW, full)} ${h}" role="img" aria-label="Practice calendar">${svg}</svg></div>${key}`;
 }
 // Same grid and palette as the practice calendar, shaded by library-song plays per day
@@ -3669,13 +3705,14 @@ function renderActivityViz(db) {
   const mixMeta = !since || since > tod ? `practice items per ${unit} · ${range}`
     : since <= first ? `minutes per ${unit} · ${range}`
     : `items per ${unit}, minutes from ${sinceLabel} · ${range}`;
-  const { longest, current } = vizStreaks(days, tod);
+  const isVac = vacationChecker(db);
+  const { longest, current } = vizStreaks(days, tod, isVac);
   const active = days.size;
   const stints = learningStints(db, tod).filter(s => s.done && s.end >= start);
   const avg = stints.length ? Math.round(stints.reduce((n,s)=>n+daysBetween(s.start,s.end),0)/stints.length) : null;
   const sec = (title, meta, body) => `<div class="section"><div class="section-head"><h2>${title}</h2><span class="count">${meta}</span></div><div class="viz-body">${body}</div></div>`;
   box.innerHTML =
-    sec('Practice calendar', `${active} active day${active===1?'':'s'} · ${current}-day streak · longest ${longest}`, practiceCalendarHTML(days, start, tod, since)) +
+    sec('Practice calendar', `${active} active day${active===1?'':'s'} · ${current}-day streak · longest ${longest}`, practiceCalendarHTML(days, start, tod, since, isVac)) +
     sec(daily ? 'Daily mix' : 'Weekly mix', mixMeta, practiceMixHTML(days, start, tod, since)) +
     sec('Learning timeline', avg!==null ? `${stints.length} song${stints.length===1?'':'s'} to level 2 · ${avg} days on average` : '', learningTimelineHTML(db, tod, start, all));
 }
@@ -5997,6 +6034,7 @@ function renderSettings() {
   document.getElementById('queue-size-multikey').value = multiKeyBudget(db);
   document.getElementById('listening-goal').value = listeningGoal(db);
   document.getElementById('listening-calendar-toggle').checked = !!db.showListeningCalendar;
+  renderVacationSettings(db);
   renderSessionSettings(db);
   renderTabSettings(db);
 }
@@ -6066,6 +6104,51 @@ function resetTabLayout() {
   delete db.tabLayout;
   saveDB(db); applyTabLayout(db); renderTabSettings(db);
   toast('Tabs back to the default order, all shown.');
+}
+// ── Vacation mode ──
+function dateIntToISO(d) { const s = String(d); return `${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`; }
+function isoToDateInt(v) { return /^\d{4}-\d{2}-\d{2}$/.test(v||'') ? Number(v.replace(/-/g,'')) : null; }
+function vacationLabel(r) {
+  const f = d => vizDate(d).toLocaleDateString('en-US',{weekday:'short', month:'short', day:'numeric'});
+  const n = daysBetween(r.start, r.end) + 1;
+  return `${r.start === r.end ? f(r.start) : `${f(r.start)} – ${f(r.end)}`} · ${n} day${n===1?'':'s'}`;
+}
+function renderVacationSettings(db) {
+  const el = document.getElementById('vacation-settings');
+  if(!el) return;
+  const tod = todayInt(), iso = dateIntToISO(tod);
+  const ranges = vacationRanges(db).slice().sort((a,b) => b.start - a.start);
+  const add = `<div class="settings-row"><div><div class="label">Plan days off</div><div class="sub">Vacation days don't break your streak and show in their own color on the practice calendar</div></div><div class="vacation-add"><input type="date" id="vacation-start" value="${iso}" aria-label="First vacation day" onchange="const e=document.getElementById('vacation-end'); if(!e.value||e.value<this.value) e.value=this.value"><span>to</span><input type="date" id="vacation-end" value="${iso}" aria-label="Last vacation day"><button class="btn-action" onclick="addVacation()">Add</button></div></div>`;
+  const rows = ranges.map(r => {
+    const past = r.end < tod, now = r.start <= tod && !past;
+    const status = past ? 'Past' : now ? 'Underway' : 'Upcoming';
+    return `<div class="settings-row vacation-row${past?' past':''}"><div><div class="label"><i style="background:${VIZ_VACATION}"></i>${vacationLabel(r)}</div><div class="sub">${status}</div></div><button class="btn-action" onclick="removeVacation(${r.start},${r.end})">Remove</button></div>`;
+  }).join('');
+  el.innerHTML = add + rows;
+}
+function addVacation() {
+  const start = isoToDateInt(document.getElementById('vacation-start').value);
+  let end = isoToDateInt(document.getElementById('vacation-end').value);
+  if(!start) { toast('Pick the first day of your vacation.'); return; }
+  if(!end) end = start;
+  if(end < start) { toast('The last day comes before the first.'); return; }
+  const db = getDB();
+  // Merge with any range it overlaps or touches, so the list stays tidy.
+  let merged = { start, end };
+  const rest = [];
+  vacationRanges(db).forEach(r => {
+    if(r.start <= addDays(merged.end,1) && r.end >= addDays(merged.start,-1)) merged = { start: Math.min(r.start, merged.start), end: Math.max(r.end, merged.end) };
+    else rest.push(r);
+  });
+  db.vacations = [...rest, merged];
+  saveDB(db); renderVacationSettings(db); renderAll();
+  toast(`Vacation added: ${vacationLabel(merged)}.`);
+}
+function removeVacation(start, end) {
+  const db = getDB();
+  db.vacations = vacationRanges(db).filter(r => !(r.start === start && r.end === end));
+  saveDB(db); renderVacationSettings(db); renderAll();
+  toast('Vacation removed.');
 }
 // Off by default. The Listening tab is drawn afresh whenever it's opened, so no redraw is needed here.
 function toggleListeningCalendar(input) {

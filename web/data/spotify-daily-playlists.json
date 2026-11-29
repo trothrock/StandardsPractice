@@ -1480,6 +1480,65 @@
           "song": "Footprints"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-11-29"
+    },
+    {
+      "date": "2026-11-29",
+      "id": "6rutOiGgtASaHvW4gg6PZd",
+      "name": "Daily Standards – Nov 29, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "2zQl59dZMzwhrmeSBEgiXY",
+          "name": "Watermelon Man",
+          "artists": [
+            "Herbie Hancock"
+          ],
+          "song": "Watermelon Man"
+        },
+        {
+          "trackId": "5uLFo8xWQq4zd9Sh2xPB5t",
+          "name": "More Than You Know",
+          "artists": [
+            "Sonny Rollins",
+            "Thelonious Monk"
+          ],
+          "song": "More Than You Know"
+        },
+        {
+          "trackId": "1FdulvpRiLgkseCz7RrNOR",
+          "name": "Quiet Nights of Quiet Stars (Corcovado)",
+          "artists": [
+            "Antônio Carlos Jobim",
+            "Frank Sinatra"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "2dC71mbRBTewkyeHTXPzGz",
+          "name": "Lady Bird (Live) - Live At Cafe Bohemia, NY/1955 / Rudy Van Gelder Edition/2001",
+          "artists": [
+            "Art Blakey & The Jazz Messengers"
+          ],
+          "song": "Lady Bird"
+        },
+        {
+          "trackId": "6iae60XLrvUIELZ2Ynymsd",
+          "name": "Prelude to a Kiss",
+          "artists": [
+            "Duke Ellington"
+          ],
+          "song": "Prelude to a Kiss"
+        }
+      ],
       "filled": true
     }
   ]

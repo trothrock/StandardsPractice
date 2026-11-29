@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-11-28",
+  "lastSyncDate": "2026-11-29",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -9469,6 +9469,58 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02ca7cad7b1dd4996d643433ef",
       "durationMs": 157924,
       "context": "spotify:playlist:5zwXpoL82oKpd4EyFLjsuo"
+    },
+    {
+      "playedAt": "2026-11-28T14:33:52.410Z",
+      "trackId": "5lezaZXRyEsGBgKyKaGRZA",
+      "name": "Run Baby Run",
+      "artists": [
+        "Caspar Babypants"
+      ],
+      "album": "More Please!",
+      "albumId": "4IjjmD5S292op49x0kc677",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029187d77f433dc7f7d9b80750",
+      "durationMs": 179346,
+      "context": "spotify:playlist:5zwXpoL82oKpd4EyFLjsuo"
+    },
+    {
+      "playedAt": "2026-11-28T14:36:53.908Z",
+      "trackId": "58BAK2xCNBY2Q8xnCzp69E",
+      "name": "Pluto's Lament",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 165880,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-11-28T14:52:32.100Z",
+      "trackId": "7MK6dTwtROW1drl68rA6v9",
+      "name": "Mercury's Odyssey",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 218173,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-11-28T15:29:07.417Z",
+      "trackId": "5PeprNa2hwE4IUxcIZ0UJD",
+      "name": "Europa and the Bull",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 177520,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
     }
   ]
 }
