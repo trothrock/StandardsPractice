@@ -312,6 +312,19 @@
   .level-tempo span { font-size: 11px; color: var(--text3); }
   .level-stall { font-size: 12px; color: var(--gold2); background: var(--gold-dim); border: 1px solid rgba(201,168,76,0.25); border-radius: var(--radius); padding: 8px 12px; }
   .level-bump { display: flex; justify-content: flex-end; }
+  .integ { display: flex; flex-direction: column; gap: 6px; }
+  .integ-head { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 10px; font-family: 'IBM Plex Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text3); }
+  .integ-song { display: flex; align-items: center; gap: 10px; padding: 6px 10px; background: var(--bg3); border: 1px solid var(--border); border-radius: var(--radius); }
+  .integ-name { flex: 1; min-width: 0; font-size: 13px; color: var(--text); cursor: pointer; }
+  .integ-name:hover { color: var(--gold2); }
+  .integ-meta { font-size: 11px; color: var(--text3); margin-left: 4px; }
+  .integ-replace { flex-shrink: 0; font-size: 11px; background: none; border: 1px solid var(--border2); border-radius: var(--radius); color: var(--text3); padding: 3px 8px; cursor: pointer; }
+  .integ-replace:hover { color: var(--text2); border-color: var(--text3); }
+  .integ-meter { flex: 1; min-width: 120px; height: 6px; background: var(--bg3); border-radius: 3px; overflow: hidden; }
+  .integ-meter i { display: block; height: 100%; background: var(--green); }
+  .agenda-integ { padding: 0 20px 14px 56px; border-bottom: 1px solid var(--border); }
+  .agenda-row.current.has-extra + .agenda-integ { background: rgba(201,168,76,0.05); }
+  .today-integ { margin: -8px 0 20px; }
   .btn-action:disabled { opacity: 0.45; cursor: default; }
   .vocab-view-toggle { margin-bottom: 16px; display: inline-flex; }
   .poi-index-toolbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
@@ -1863,6 +1876,7 @@ function agendaRowParts(db, row) {
       if(!v) { parts.meta = 'Open warm-up'; break; }
       parts.open = `showVoicingDetail(${jsArg(name)})`;
       parts.meta = v.category ? escHTML(v.category) : '';
+      parts.extra = integrationSongsHTML(db, 'voicing', v, 'agenda-integ');
       break;
     }
     case 'language': {
@@ -1870,6 +1884,7 @@ function agendaRowParts(db, row) {
       if(!c) { parts.meta = 'Open study — add Vocabulary items to rotate through them'; break; }
       parts.open = `showVocabDetail(${jsArg(name)})`;
       // Familiarity, levels, tempo, tags and source live in the detail view.
+      parts.extra = integrationSongsHTML(db, 'vocab', c, 'agenda-integ');
       break;
     }
     case 'learn': {
@@ -3168,7 +3183,7 @@ function renderToday() {
     const reviewBtnV = vDoneToday
       ? `<button class="btn-primary" disabled>&#x2713; Reviewed</button>`
       : `<button class="btn-primary" onclick="markVoicingReviewed('${vsafe}')">Mark reviewed</button>`;
-    vtw.innerHTML = `<div class="current-song-card"><div class="current-song-dot" style="background:var(--blue)"></div><div class="current-song-info" style="cursor:pointer" onclick="showVoicingDetail('${vsafe}')"><div class="label">Today's voicing</div><div class="name">${featuredVoicing.name}</div>${vmeta?`<div class="sub">${vmeta}</div>`:''}</div>${timerClockHTML(db, 'voicing', featuredVoicing.name)}${lvlBadge(featuredVoicing.familiarity||0)}${reviewBtnV}${timerControlsHTML(db, 'voicing', featuredVoicing.name)}</div>`;
+    vtw.innerHTML = `<div class="current-song-card"><div class="current-song-dot" style="background:var(--blue)"></div><div class="current-song-info" style="cursor:pointer" onclick="showVoicingDetail('${vsafe}')"><div class="label">Today's voicing</div><div class="name">${featuredVoicing.name}</div>${vmeta?`<div class="sub">${vmeta}</div>`:''}</div>${timerClockHTML(db, 'voicing', featuredVoicing.name)}${lvlBadge(featuredVoicing.familiarity||0)}${reviewBtnV}${timerControlsHTML(db, 'voicing', featuredVoicing.name)}</div>${integrationSongsHTML(db, 'voicing', featuredVoicing, 'today-integ')}`;
   } else {
     vtw.innerHTML = '';
   }
@@ -3186,7 +3201,7 @@ function renderToday() {
       : cDeferredToday
         ? `<button class="btn-fail" style="opacity:0.6;cursor:default" disabled>Continuing tomorrow</button>`
         : `<button class="btn-fail" onclick="vocabContinueTomorrow('${csafe}')">Continue tomorrow</button>`;
-    cvw.innerHTML = `<div class="current-song-card"><div class="current-song-dot" style="background:var(--green)"></div><div class="current-song-info" style="cursor:pointer" onclick="showVocabDetail('${csafe}')"><div class="label">Today's vocabulary</div><div class="name">${featuredVocab.name}</div></div>${timerClockHTML(db, 'vocab', featuredVocab.name)}${lvlBadge(featuredVocab.familiarity||0)}${practiceBtnC}${continueBtnC}${timerControlsHTML(db, 'vocab', featuredVocab.name)}</div>`;
+    cvw.innerHTML = `<div class="current-song-card"><div class="current-song-dot" style="background:var(--green)"></div><div class="current-song-info" style="cursor:pointer" onclick="showVocabDetail('${csafe}')"><div class="label">Today's vocabulary</div><div class="name">${featuredVocab.name}</div></div>${timerClockHTML(db, 'vocab', featuredVocab.name)}${lvlBadge(featuredVocab.familiarity||0)}${practiceBtnC}${continueBtnC}${timerControlsHTML(db, 'vocab', featuredVocab.name)}</div>${integrationSongsHTML(db, 'vocab', featuredVocab, 'today-integ')}`;
   } else {
     cvw.innerHTML = '';
   }
@@ -7026,67 +7041,77 @@ function vocabTagBadges(c) {
 }
 let vocabTagFilter = '';
 function setVocabTagFilter(v) { vocabTagFilter = v; renderVocabulary(); }
-// ── Familiarity exit criteria (voicings and vocabulary) ──
-// Moving up a familiarity level takes every criterion for that level plus a cold pass —
-// played from scratch at the start of a block, before any run-through — on two separate
-// days. Progress is kept per target level, so changing the level by hand starts it fresh.
-const LEVEL_CRITERIA = {
-  voicing: {
-    1: [
-      ['keys',    'From memory in all 12 keys, any tempo, without stopping to work out a chord'],
-      ['leading', 'Voice leading and top notes as written, in every key'],
-    ],
-    2: [
-      ['tempo',   'All 12 keys around the cycle at the target tempo, no stops'],
-      ['top',     'Rebuilt from a different top note with the voice leading intact'],
-      ['tune',    'Came out unplanned while comping a tune in review'],
-    ],
-  },
-  vocab: {
-    1: [
-      ['keys',    'From memory in all 12 keys, any tempo'],
-      ['feel',    "Matches the source's time feel and articulation"],
-      ['sing',    'Can sing it'],
-    ],
-    2: [
-      ['tempo',   'All 12 keys at the target tempo'],
-      ['displace','Displaced to another beat or across the bar line and still sits right'],
-      ['vary',    'Varied on the spot (cut short, new ending, new rhythm) and still idiomatic'],
-      ['tune',    'Came out unplanned in a solo on a tune in review'],
-    ],
-  },
-};
+// ── Familiarity levels (voicings and vocabulary) ──
+// Level 0 → 1: set a target tempo, then log a cold pass — all 12 keys at that tempo, played
+// from scratch at the start of a block — on two separate days. A pass counts only while its
+// tempo is at least the current target, so raising the target asks for fresh passes.
+// Level 1 → 2: the item gets worked into tunes. Each day brings tunes at level 2 or higher to
+// play it in (three for a voicing, one for a vocabulary item), any of which can be swapped
+// out, and timed practice on the item at level 1 is integration time: 40 minutes spread over
+// at least two days makes it eligible. Progress is kept per target level, so changing the
+// level by hand starts it fresh.
 const LEVEL_MAX = 2;
 const LEVEL_COLD_DAYS = 2;
+const INTEGRATION_MINS = 40;
+const INTEGRATION_DAYS = 2;
+const INTEGRATION_SONGS = { voicing: 3, vocab: 1 };
+const INTEGRATION_MIN_SONG_LEVEL = 2;
+const INTEGRATION_START = 20261129;   // level-1 time before the integration rule existed doesn't count
 const LEVEL_STALL_DAYS = 8;   // practice days at one level before suggesting a split
 const LEVEL_KIND = {
   voicing: { list:'voicings',   noun:'voicing',    types:['voicing_practiced','voicing_session','voicing_reviewed'], area:'voicing', redraw:n=>renderVoicingDetail(n), tempoHint:'160 for ii-Vs, 80 for ballads' },
-  vocab:   { list:'vocabulary', noun:'vocabulary', types:['vocab_practiced'], area:'vocab', redraw:n=>renderVocabDetail(n), tempoHint:'tempo of the tunes you use it on' },
+  vocab:   { list:'vocabulary', noun:'vocabulary item', types:['vocab_practiced'], area:'vocab', redraw:n=>renderVocabDetail(n), tempoHint:'tempo of the tunes you use it on' },
 };
 function levelItem(db, kind, name) { return (db[LEVEL_KIND[kind].list]||[]).find(x=>x.name===name); }
 // The in-progress record for the item's next level, or a blank one.
 function levelProgress(item) {
   const target = (item.familiarity||0) + 1;
-  const lu = item.levelUp && item.levelUp.target===target ? item.levelUp : { target, checks:{}, passes:[] };
-  return lu;
+  const lu = item.levelUp && item.levelUp.target===target ? item.levelUp : {};
+  return { target, cold: Array.isArray(lu.cold) ? lu.cold.slice() : [] };
 }
-function levelStatus(kind, item) {
+// Days with a cold pass at or above the tempo (the target tempo unless given).
+function coldPassDates(item, lu, tempo) {
+  const t = tempo || item.targetTempo;
+  if(!t) return [];
+  return [...new Set((lu || levelProgress(item)).cold.filter(p=>p.bpm>=t).map(p=>p.date))].sort();
+}
+// Timed minutes on the item since it reached level 1 (a running timer included), and the
+// number of days they fell on.
+function integrationProgress(db, kind, item) {
+  const k = LEVEL_KIND[kind], since = Math.max(item.levelSince||0, INTEGRATION_START);
+  let mins = 0;
+  const days = new Set();
+  (db.activity||[]).forEach(e => {
+    if(e.type!=='practice_time' || e.area!==k.area || e.name!==item.name || e.date<since) return;
+    mins += e.secs/60; days.add(e.date);
+  });
+  if(timerIs(db, k.area, item.name)) {
+    const m = timerElapsedMs(db.timer)/60000;
+    if(m*60 >= TIMER_MIN_SECS) { mins += m; days.add(dateIntOf(db.timer.start)); }
+  }
+  return { mins, days: days.size };
+}
+function integrationSummary(ip) {
+  const m = Math.floor(Math.min(ip.mins, INTEGRATION_MINS));
+  const days = ip.mins >= INTEGRATION_MINS && ip.days < INTEGRATION_DAYS ? ` · needs a ${INTEGRATION_DAYS===2?'second':'another'} day` : ` · ${ip.days} day${ip.days===1?'':'s'}`;
+  return `${m}/${INTEGRATION_MINS} min in tunes${days}`;
+}
+function levelStatus(db, kind, item) {
   if((item.familiarity||0) >= LEVEL_MAX) return null;
-  const lu = levelProgress(item), crit = LEVEL_CRITERIA[kind][lu.target];
-  const checked = crit.filter(([id])=>lu.checks[id]).length;
-  const passes = new Set(lu.passes).size;
-  return { target: lu.target, crit, lu, checked, total: crit.length, passes, ready: checked===crit.length && passes>=LEVEL_COLD_DAYS };
+  const lu = levelProgress(item);
+  if(lu.target===1) {
+    const dates = coldPassDates(item, lu), t = item.targetTempo || null;
+    return { target: 1, lu, dates, tempo: t, ready: !!t && dates.length >= LEVEL_COLD_DAYS,
+      summary: t ? `${Math.min(dates.length, LEVEL_COLD_DAYS)}/${LEVEL_COLD_DAYS} cold days at ${t} bpm` : 'set a target tempo' };
+  }
+  const ip = integrationProgress(db, kind, item);
+  return { target: lu.target, lu, ...ip, ready: ip.mins >= INTEGRATION_MINS && ip.days >= INTEGRATION_DAYS, summary: integrationSummary(ip) };
 }
 // Practice days since the item reached its current level.
 function levelDaysAtLevel(db, kind, item) {
   const k = LEVEL_KIND[kind], since = item.levelSince || item.addedDate || 0;
   return new Set((db.activity||[]).filter(e => e.name===item.name && e.date>=since &&
     (k.types.includes(e.type) || (e.type==='practice_time' && e.area===k.area))).map(e=>e.date)).size;
-}
-function levelSummary(kind, item) {
-  const st = levelStatus(kind, item);
-  if(!st) return 'mastered';
-  return `to level ${st.target}: ${st.checked}/${st.total} criteria · ${Math.min(st.passes, LEVEL_COLD_DAYS)}/${LEVEL_COLD_DAYS} cold days`;
 }
 function updateLevelUp(kind, name, fn) {
   const db = getDB(), item = levelItem(db, kind, name);
@@ -7096,19 +7121,17 @@ function updateLevelUp(kind, name, fn) {
   saveDB(db);
   LEVEL_KIND[kind].redraw(name);
 }
-function toggleLevelCheck(kind, name, id) {
-  updateLevelUp(kind, name, item => { item.levelUp.checks[id] = !item.levelUp.checks[id]; });
-}
 function logColdPass(kind, name) {
   updateLevelUp(kind, name, item => {
-    const tod = todayInt();
-    if(!item.levelUp.passes.includes(tod)) item.levelUp.passes.push(tod);
-    const n = item.levelUp.passes.length;
-    toast(n >= LEVEL_COLD_DAYS ? `Cold pass logged — ${LEVEL_COLD_DAYS} days done` : `Cold pass logged — ${LEVEL_COLD_DAYS-n} more day to go`);
+    const t = item.targetTempo, tod = todayInt();
+    if(!t) return;
+    if(!coldPassDates(item, item.levelUp).includes(tod)) item.levelUp.cold.push({ date: tod, bpm: t });
+    const n = coldPassDates(item, item.levelUp).length;
+    toast(n >= LEVEL_COLD_DAYS ? `Cold pass at ${t} bpm logged — ${LEVEL_COLD_DAYS} days done` : `Cold pass at ${t} bpm logged — ${LEVEL_COLD_DAYS-n} more day to go`);
   });
 }
 function removeColdPass(kind, name, date) {
-  updateLevelUp(kind, name, item => { item.levelUp.passes = item.levelUp.passes.filter(d=>d!==date); });
+  updateLevelUp(kind, name, item => { item.levelUp.cold = item.levelUp.cold.filter(p=>p.date!==date); });
 }
 function setTargetTempo(kind, name, input) {
   const n = parseInt(input.value, 10);
@@ -7120,7 +7143,7 @@ function setTargetTempo(kind, name, input) {
 function bumpLevel(kind, name) {
   const db = getDB(), item = levelItem(db, kind, name);
   if(!item) return;
-  const st = levelStatus(kind, item);
+  const st = levelStatus(db, kind, item);
   if(!st || !st.ready) return;
   item.familiarity = st.target;
   item.levelSince = todayInt();
@@ -7130,11 +7153,65 @@ function bumpLevel(kind, name) {
   LEVEL_KIND[kind].redraw(name);
   toast(st.target >= LEVEL_MAX ? `"${name}" mastered — out of daily rotation; it'll come back in tunes` : `"${name}" is now level ${st.target}`);
 }
+// ── Tunes to work a level-1 item into ──
+// Each tune at level 2+ gets a rank from a hash of the item, the date and the tune, so the
+// day's picks hold all day, change tomorrow, and setting one aside leaves the others in place
+// while the next-ranked tune fills the gap. Yesterday's picks (ranked over every eligible
+// tune, so today's swaps don't move them) sit out while there are enough others.
+function strHash(s) {
+  let h = 2166136261;
+  for(let i=0; i<s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  h ^= h >>> 15; h = Math.imul(h, 2246822507); h ^= h >>> 13;
+  return h >>> 0;
+}
+function integrationRank(names, kind, item, date) {
+  return names.map(n => [strHash(`${kind}|${item.name}|${date}|${n}`), n]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+}
+function integrationSongs(db, kind, item, date) {
+  date = date || todayInt();
+  const n = INTEGRATION_SONGS[kind];
+  const all = Object.values(db.songs||{}).filter(s=>(s.currentLevel||0) >= INTEGRATION_MIN_SONG_LEVEL).map(s=>s.name);
+  const skip = new Set(item.integrationSkip||[]);
+  const prev = new Set(integrationRank(all, kind, item, addDays(date, -1)).slice(0, n));
+  const ranked = integrationRank(all.filter(x=>!skip.has(x)), kind, item, date);
+  const fresh = ranked.filter(x=>!prev.has(x));
+  return (fresh.length >= n ? fresh : fresh.concat(ranked.filter(x=>prev.has(x)))).slice(0, n);
+}
+function replaceIntegrationSong(kind, name, song) {
+  const db = getDB(), item = levelItem(db, kind, name);
+  if(!item) return;
+  item.integrationSkip = item.integrationSkip || [];
+  if(!item.integrationSkip.includes(song)) item.integrationSkip.push(song);
+  saveDB(db); renderToday(); refreshCurrentDetail();
+  toast(`"${song}" set aside for ${name}`);
+}
+function resetIntegrationSkips(kind, name) {
+  const db = getDB(), item = levelItem(db, kind, name);
+  if(!item) return;
+  delete item.integrationSkip;
+  saveDB(db); renderToday(); refreshCurrentDetail();
+}
+// The day's tunes with a Replace button each, for an item at level 1 (empty otherwise).
+function integrationSongsHTML(db, kind, item, cls) {
+  if((item.familiarity||0) !== 1) return '';
+  const songs = integrationSongs(db, kind, item), arg = jsArg(item.name), kArg = `'${kind}'`;
+  const head = kind==='voicing' ? 'Apply it in these tunes today' : 'Work it into this tune today';
+  const st = levelStatus(db, kind, item);
+  // The detail view (no cls) shows the progress in its own header.
+  const top = `<div class="integ-head"><span>${head}</span>${cls ? `<span>${escHTML(st.summary)}</span>` : ''}</div>`;
+  if(!songs.length) return `<div class="integ ${cls||''}">${top}<div class="level-note">No tunes at level ${INTEGRATION_MIN_SONG_LEVEL} or higher${(item.integrationSkip||[]).length ? ' left that haven\'t been set aside' : ''}.</div></div>`;
+  const rows = songs.map(s => {
+    const sg = db.songs[s];
+    const meta = [sg.composer, KEY_BY_ID[sg.standardKey] ? `in ${keyLabel(sg.standardKey)}` : ''].filter(Boolean).join(' · ');
+    return `<div class="integ-song"><span class="integ-name" onclick="showSongDetail(${jsArg(s)})">${escHTML(s)}${meta ? ` <span class="integ-meta">${escHTML(meta)}</span>` : ''}</span><button class="integ-replace" title="Not a good fit for this ${LEVEL_KIND[kind].noun} — swap in another tune" onclick="event.stopPropagation();replaceIntegrationSong(${kArg},${arg},${jsArg(s)})">Replace</button></div>`;
+  }).join('');
+  return `<div class="integ ${cls||''}">${top}${rows}</div>`;
+}
 // ── Practice check-in (voicings and vocabulary) ──
 // Finishing a voicing or vocabulary item — Mark reviewed / Practiced, or its block's time
 // running out in a session — asks three things: the tempo it was played at today, any
-// progress toward the next familiarity level (criteria, a cold pass, the bump itself), and
-// whether tomorrow brings the next item in the rotation or stays on this one.
+// progress toward the next familiarity level (a cold pass, or time in tunes, and the bump
+// itself), and whether tomorrow brings the next item in the rotation or stays on this one.
 let checkin = null;
 const CHECKIN_KIND = {
   voicing: { area:'voicing', event:'voicing_reviewed', verb:'Mark reviewed', done:'reviewed', noun:'voicing' },
@@ -7143,55 +7220,69 @@ const CHECKIN_KIND = {
 function checkinInit(kind, name) {
   const db = getDB(), item = levelItem(db, kind, name);
   if(!item) { checkin = null; return null; }
-  const lu = levelProgress(item);
-  checkin = { kind, name, checks: { ...lu.checks }, cold: false, bump: false,
+  checkin = { kind, name, cold: false, bump: false, target: item.targetTempo || '',
     bpm: item.lastTempo ? item.lastTempo.bpm : (item.targetTempo || ''), stay: false };
   return checkin;
 }
-// Cold-pass days counting today's, if it is being logged now
+// The target tempo as set in the check-in (which can set one when the item has none).
+function checkinTargetTempo(item) {
+  const n = parseInt(checkin.target, 10);
+  return n >= 30 && n <= 400 ? n : (item.targetTempo || null);
+}
+// Cold-pass days at the target tempo, counting today's if it is being logged now
 function checkinPassDays(item) {
-  const lu = levelProgress(item), tod = todayInt();
-  const days = new Set(lu.passes);
-  if(checkin.cold) days.add(tod);
+  const t = checkinTargetTempo(item);
+  if(!t) return 0;
+  const days = new Set(coldPassDates(item, null, t));
+  if(checkin.cold) days.add(todayInt());
   return days.size;
 }
-function checkinAllChecked(item) {
-  const target = (item.familiarity||0) + 1;
-  return (LEVEL_CRITERIA[checkin.kind][target]||[]).every(([id]) => checkin.checks[id]);
-}
-function checkinReady(item) {
-  return (item.familiarity||0) < LEVEL_MAX && checkinAllChecked(item) && checkinPassDays(item) >= LEVEL_COLD_DAYS;
+function checkinReady(db, item) {
+  const fam = item.familiarity||0;
+  if(fam >= LEVEL_MAX) return false;
+  if(fam === 0) return !!checkinTargetTempo(item) && checkinPassDays(item) >= LEVEL_COLD_DAYS;
+  return levelStatus(db, checkin.kind, item).ready;
 }
 function checkinHTML(db) {
   const c = checkin, item = levelItem(db, c.kind, c.name);
   if(!item) return '';
-  const tod = todayInt(), k = CHECKIN_KIND[c.kind];
+  const tod = todayInt(), k = CHECKIN_KIND[c.kind], fam = item.familiarity||0;
+  const t = checkinTargetTempo(item);
   const last = item.lastTempo ? `last ${item.lastTempo.bpm} bpm on ${formatIntDate(item.lastTempo.date).replace(/, \d{4}$/,'')}` : '';
-  const hint = [item.targetTempo ? `target ${item.targetTempo} bpm` : '', last].filter(Boolean).join(' · ');
+  const hint = [t ? `target ${t} bpm` : '', last].filter(Boolean).join(' · ');
   const tempo = `<div class="field"><label>Tempo today</label><div class="checkin-tempo"><input type="number" id="checkin-bpm" min="30" max="400" placeholder="bpm" value="${escHTML(String(c.bpm||''))}" oninput="checkin.bpm=this.value"><span>bpm${hint ? ' · ' + escHTML(hint) : ''}</span></div></div>`;
   let level;
-  if((item.familiarity||0) >= LEVEL_MAX) {
+  if(fam >= LEVEL_MAX) {
     level = `<div class="field"><label>Familiarity</label><div class="level-note">Mastered.</div></div>`;
   } else {
-    const target = (item.familiarity||0) + 1, lu = levelProgress(item);
-    const crit = LEVEL_CRITERIA[c.kind][target].map(([id,label]) =>
-      `<label class="checkin-check"><input type="checkbox"${c.checks[id]?' checked':''} onchange="checkinSet('check','${id}',this.checked)"><span>${escHTML(label)}</span></label>`).join('');
-    const loggedToday = lu.passes.includes(tod), all = checkinAllChecked(item);
-    const cold = loggedToday
-      ? `<label class="checkin-check disabled"><input type="checkbox" checked disabled><span>Cold pass already logged today</span></label>`
-      : `<label class="checkin-check${all?'':' disabled'}"><input type="checkbox"${c.cold?' checked':''}${all?'':' disabled'} onchange="checkinSet('cold',null,this.checked)"><span>Passed every criterion cold today${all?'':' (tick them all first)'}</span></label>`;
-    const days = checkinPassDays(item), ready = checkinReady(item);
+    const target = fam + 1, ready = checkinReady(db, item);
     if(!ready && c.bump) c.bump = false;
-    const bump = `<label class="checkin-check checkin-bump${ready?'':' disabled'}"><input type="checkbox"${c.bump?' checked':''}${ready?'':' disabled'} onchange="checkinSet('bump',null,this.checked)"><span>Move to level ${target}${ready?'':` — needs every criterion and ${LEVEL_COLD_DAYS} cold days (${Math.min(days,LEVEL_COLD_DAYS)}/${LEVEL_COLD_DAYS})`}</span></label>`;
-    level = `<div class="field"><label>Toward level ${target} · now level ${item.familiarity||0}</label>${crit}${cold}${bump}</div>`;
+    let body, need;
+    if(fam === 0) {
+      const setTarget = item.targetTempo ? '' : `<div class="checkin-tempo" style="margin-bottom:6px"><input type="number" min="30" max="400" placeholder="bpm" value="${escHTML(String(c.target||''))}" onchange="checkinSet('target',null,this.value)"><span>target tempo · ${escHTML(LEVEL_KIND[c.kind].tempoHint)}</span></div>`;
+      const loggedToday = !!t && coldPassDates(item, null, t).includes(tod);
+      const cold = loggedToday
+        ? `<label class="checkin-check disabled"><input type="checkbox" checked disabled><span>Cold pass at ${t} bpm already logged today</span></label>`
+        : `<label class="checkin-check${t?'':' disabled'}"><input type="checkbox"${c.cold?' checked':''}${t?'':' disabled'} onchange="checkinSet('cold',null,this.checked)"><span>${t ? `Played it cold in all 12 keys at ${t} bpm today` : 'Played it cold in all 12 keys at the target tempo (set one first)'}</span></label>`;
+      const days = checkinPassDays(item);
+      body = setTarget + cold;
+      need = `needs ${LEVEL_COLD_DAYS} cold days at the target tempo (${Math.min(days,LEVEL_COLD_DAYS)}/${LEVEL_COLD_DAYS})`;
+    } else {
+      const st = levelStatus(db, c.kind, item);
+      const songs = integrationSongs(db, c.kind, item);
+      body = `<div class="level-note" style="margin-bottom:6px">${escHTML(st.summary)}${songs.length ? ` · today: ${songs.map(escHTML).join(', ')}` : ''}</div>`;
+      need = `needs ${INTEGRATION_MINS} min in tunes over ${INTEGRATION_DAYS}+ days`;
+    }
+    const bump = `<label class="checkin-check checkin-bump${ready?'':' disabled'}"><input type="checkbox"${c.bump?' checked':''}${ready?'':' disabled'} onchange="checkinSet('bump',null,this.checked)"><span>Move to level ${target}${ready?'':` — ${need}`}</span></label>`;
+    level = `<div class="field"><label>Toward level ${target} · now level ${fam}</label>${body}${bump}</div>`;
   }
   const tomorrow = `<div class="field"><label>Tomorrow</label><div class="level-picker"><button class="level-btn${c.stay?'':' sel-2'}" onclick="checkinSet('stay',null,false)">Next ${k.noun} in rotation</button><button class="level-btn${c.stay?' sel-3':''}" onclick="checkinSet('stay',null,true)">Stay on this one</button></div></div>`;
   return tempo + level + tomorrow;
 }
 function checkinSet(field, id, value) {
   if(!checkin) return;
-  if(field==='check') { checkin.checks[id] = value; if(!value) checkin.cold = false; }
-  else checkin[field] = value;
+  checkin[field] = value;
+  if(field==='target' && !checkinTargetTempo({})) checkin.cold = false;
   const bpm = document.getElementById('checkin-bpm');
   if(bpm) checkin.bpm = bpm.value;
   checkinRerender();
@@ -7224,10 +7315,14 @@ function applyCheckin(db) {
   if(bpmEl) c.bpm = bpmEl.value;
   let bumpedTo = null;
   if((item.familiarity||0) < LEVEL_MAX) {
-    const ready = checkinReady(item);
+    const ready = checkinReady(db, item);
+    const t = checkinTargetTempo(item);
     const lu = levelProgress(item);
-    item.levelUp = { target: lu.target, checks: { ...c.checks }, passes: [...lu.passes] };
-    if(c.cold && checkinAllChecked(item) && !item.levelUp.passes.includes(tod)) item.levelUp.passes.push(tod);
+    item.levelUp = { target: lu.target, cold: lu.cold };
+    if(lu.target===1 && t) {
+      if(t !== item.targetTempo) item.targetTempo = t;
+      if(c.cold && !coldPassDates(item, item.levelUp, t).includes(tod)) item.levelUp.cold.push({ date: tod, bpm: t });
+    }
     if(c.bump && ready) {
       bumpedTo = lu.target;
       item.familiarity = bumpedTo;
@@ -7293,21 +7388,28 @@ function levelSectionHTML(db, kind, item) {
   const k = LEVEL_KIND[kind], arg = jsArg(item.name), kArg = `'${kind}'`;
   const lastTempo = item.lastTempo ? ` · last practiced at ${item.lastTempo.bpm} bpm on ${formatIntDate(item.lastTempo.date).replace(/, \d{4}$/,'')}` : '';
   const tempo = `<label class="level-tempo">Target tempo <input type="number" min="30" max="400" value="${item.targetTempo||''}" placeholder="bpm" onchange="setTargetTempo(${kArg},${arg},this)"><span>${escHTML(k.tempoHint)}${lastTempo}</span></label>`;
-  const st = levelStatus(kind, item);
+  const st = levelStatus(db, kind, item);
   if(!st) return `<div class="section"><div class="section-head"><h2>Familiarity</h2><span class="count">mastered</span></div><div class="level-body"><div class="level-note">Out of daily rotation. It gets tested again when it comes up in a tune during review.</div>${tempo}</div></div>`;
-  const rows = st.crit.map(([id,label]) => `<label class="exit-row${st.lu.checks[id]?' done':''}"><input type="checkbox" class="chk"${st.lu.checks[id]?' checked':''} onchange="toggleLevelCheck(${kArg},${arg},'${id}')"><span>${escHTML(label)}</span></label>`).join('');
-  const tod = todayInt(), dates = [...new Set(st.lu.passes)].sort();
-  const dots = Array.from({length: LEVEL_COLD_DAYS}, (_,i) => dates[i]
-    ? `<button class="cold-dot on" title="Cold pass ${formatIntDate(dates[i])} — click to remove" onclick="removeColdPass(${kArg},${arg},${dates[i]})">${formatIntDate(dates[i]).replace(/, \d{4}$/,'')}</button>`
-    : `<span class="cold-dot"></span>`).join('');
-  const passedToday = dates.includes(tod);
-  const allChecked = st.checked===st.total;
-  const coldBtn = passedToday ? `<button class="btn-action" disabled>Logged today</button>`
-    : `<button class="btn-action" onclick="logColdPass(${kArg},${arg})"${allChecked?'':' disabled title="Tick every criterion first"'}>Log cold pass today</button>`;
   const bump = st.ready ? `<button class="btn-primary" onclick="bumpLevel(${kArg},${arg})">Move to level ${st.target}</button>` : '';
   const days = levelDaysAtLevel(db, kind, item);
   const stall = days >= LEVEL_STALL_DAYS ? `<div class="level-stall">${days} practice days at level ${item.familiarity||0}. If it isn't getting closer, split it into smaller pieces — one top-note position, or half the line — and give each its own entry.</div>` : '';
-  return `<div class="section"><div class="section-head"><h2>To level ${st.target}</h2><span class="count">${st.checked}/${st.total} criteria · ${Math.min(st.passes,LEVEL_COLD_DAYS)}/${LEVEL_COLD_DAYS} cold days</span></div>${rows}<div class="level-body"><div class="level-cold"><div><div class="level-cold-label">Cold passes</div><div class="level-note">Every criterion, played from scratch at the start of a block, on ${LEVEL_COLD_DAYS} separate days</div></div><div class="cold-dots">${dots}</div>${coldBtn}</div>${tempo}${stall}${bump?`<div class="level-bump">${bump}</div>`:''}</div></div>`;
+  let body;
+  if(st.target===1) {
+    const tod = todayInt(), dates = st.dates;
+    const dots = Array.from({length: LEVEL_COLD_DAYS}, (_,i) => dates[i]
+      ? `<button class="cold-dot on" title="Cold pass ${formatIntDate(dates[i])} — click to remove" onclick="removeColdPass(${kArg},${arg},${dates[i]})">${formatIntDate(dates[i]).replace(/, \d{4}$/,'')}</button>`
+      : `<span class="cold-dot"></span>`).join('');
+    const coldBtn = dates.includes(tod) ? `<button class="btn-action" disabled>Logged today</button>`
+      : `<button class="btn-action" onclick="logColdPass(${kArg},${arg})"${st.tempo?'':' disabled title="Set a target tempo first"'}>Log cold pass today</button>`;
+    const what = st.tempo ? `All 12 keys at ${st.tempo} bpm` : 'All 12 keys at the target tempo';
+    body = `${tempo}<div class="level-cold"><div><div class="level-cold-label">Cold passes</div><div class="level-note">${what}, played from scratch at the start of a block, on ${LEVEL_COLD_DAYS} separate days</div></div><div class="cold-dots">${dots}</div>${coldBtn}</div>`;
+  } else {
+    const pct = Math.min(100, st.mins / INTEGRATION_MINS * 100);
+    const skipped = (item.integrationSkip||[]).length;
+    const reset = skipped ? `<div class="level-note">${skipped} tune${skipped===1?'':'s'} set aside as a poor fit · <a href="#" onclick="event.preventDefault();resetIntegrationSkips(${kArg},${arg})">bring ${skipped===1?'it':'them'} back</a></div>` : '';
+    body = `<div class="level-cold"><div><div class="level-cold-label">Time in tunes</div><div class="level-note">Timed practice on this ${k.noun} since it reached level 1 — ${INTEGRATION_MINS} minutes over at least ${INTEGRATION_DAYS} days</div></div><div class="integ-meter" title="${Math.floor(st.mins)} min"><i style="width:${pct}%"></i></div></div>${integrationSongsHTML(db, kind, item)}${reset}${tempo}`;
+  }
+  return `<div class="section"><div class="section-head"><h2>To level ${st.target}</h2><span class="count">${escHTML(st.summary)}</span></div><div class="level-body">${body}${stall}${bump?`<div class="level-bump">${bump}</div>`:''}</div></div>`;
 }
 function vocabImgHTML(c, cls) {
   if(c.image) return `<img class="${cls}" src="images/vocabulary/${c.image}" alt="" onerror="this.classList.add('voicing-thumb-empty');this.replaceWith(Object.assign(document.createElement('div'),{className:this.className,textContent:'no img'}))">`;
