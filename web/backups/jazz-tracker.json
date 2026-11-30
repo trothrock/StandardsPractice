@@ -698,8 +698,8 @@
       "multiKey": true,
       "staleFrom": 20261002,
       "practiceKey": {
-        "date": 20261123,
-        "key": "Db"
+        "date": 20261130,
+        "key": "Gb"
       },
       "tags": [
         "Songbook"
@@ -2770,8 +2770,8 @@
         "Jam"
       ],
       "practiceKey": {
-        "date": 20261123,
-        "key": "Db"
+        "date": 20261130,
+        "key": "Gb"
       }
     },
     "Just One of Those Things": {
@@ -5655,8 +5655,8 @@
         }
       ],
       "practiceKey": {
-        "date": 20261123,
-        "key": "Db"
+        "date": 20261130,
+        "key": "Gb"
       }
     },
     "What's New?": {
@@ -10631,8 +10631,8 @@
   "cadenceVersion": 7,
   "multiKeyPerWeek": 3,
   "multiKeyWeek": {
-    "weekStart": 20261123,
-    "key": "Db"
+    "weekStart": 20261130,
+    "key": "Gb"
   },
   "exitChecklistOpen": false,
   "exitChecklistDetailOpen": false,
@@ -10673,21 +10673,20 @@
   "voicingActivityNamesFixed": true,
   "albumOfWeek": {
     "classic": {
-      "albumId": "5fmIolILp5NAtNYiRPjhzA",
-      "weekStart": 20261123
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "weekStart": 20261130
     },
     "contemporary": {
-      "albumId": "5apzPGL9pMN4bLMaNG4pQ6",
-      "weekStart": 20261123
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "weekStart": 20261130
     },
     "classical-classic": {
-      "albumId": "1hSk2tQTT6rCOkYuUU9MId",
-      "weekStart": 20261123
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "weekStart": 20261130
     },
     "classical-contemporary": {
       "albumId": "35dkwtH35tW2tRyTJk8iW3",
-      "weekStart": 20261123,
-      "keep": true
+      "weekStart": 20261130
     }
   },
   "records": [
@@ -11480,7 +11479,8 @@
         "Cécile McLorin Salvant"
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
-      "year": "2025"
+      "year": "2025",
+      "featuredWeek": 20261130
     },
     {
       "albumId": "6Th84PCh52k1N7doUHQR3P",
@@ -12049,7 +12049,8 @@
         "McCoy Tyner"
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
-      "year": "1967"
+      "year": "1967",
+      "featuredWeek": 20261130
     },
     {
       "albumId": "7wKVcBB5SgqVX3Cj3LPllE",
@@ -13760,7 +13761,8 @@
           "born": 1810
         }
       ],
-      "genre": "classical"
+      "genre": "classical",
+      "featuredWeek": 20261130
     },
     {
       "albumId": "2O2gweH5qLl3mRnZaEQ5Gk",
@@ -13891,7 +13893,7 @@
         }
       ],
       "genre": "classical",
-      "featuredWeek": 20261123
+      "featuredWeek": 20261130
     },
     {
       "albumId": "4KVK2jUt17GSCNincFWgXE",

@@ -46,7 +46,54 @@
           ]
         }
       ],
-      "trackCount": 39
+      "trackCount": 39,
+      "removedOn": "2026-11-30"
+    },
+    {
+      "weekStart": 20261130,
+      "id": "6W12I4yHqii0elmP3u0aNd",
+      "name": "Albums of the Week – Nov 30, 2026",
+      "albumIds": [
+        "22HoIP0ai6Wikh4R8yM0AX",
+        "7uiAPDnBrbgujLp0p9E32Z",
+        "64PvBqkk1iEjSUXezgznc8",
+        "35dkwtH35tW2tRyTJk8iW3"
+      ],
+      "filled": true,
+      "albums": [
+        {
+          "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+          "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+          "artists": [
+            "McCoy Tyner"
+          ]
+        },
+        {
+          "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+          "album": "Oh Snap",
+          "artists": [
+            "Cécile McLorin Salvant"
+          ]
+        },
+        {
+          "albumId": "64PvBqkk1iEjSUXezgznc8",
+          "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+          "artists": [
+            "Robert Schumann",
+            "Wolfgang Sawallisch"
+          ]
+        },
+        {
+          "albumId": "35dkwtH35tW2tRyTJk8iW3",
+          "album": "John Tavener: The Protecting Veil",
+          "artists": [
+            "Steven Isserlis",
+            "London Symphony Orchestra",
+            "Gennady Rozhdestvensky"
+          ]
+        }
+      ],
+      "trackCount": 58
     }
   ]
 }
