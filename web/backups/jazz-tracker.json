@@ -10682,11 +10682,13 @@
     },
     "classical-classic": {
       "albumId": "1hSk2tQTT6rCOkYuUU9MId",
-      "weekStart": 20261123
+      "weekStart": 20261123,
+      "keep": true
     },
     "classical-contemporary": {
       "albumId": "35dkwtH35tW2tRyTJk8iW3",
-      "weekStart": 20261123
+      "weekStart": 20261123,
+      "keep": true
     }
   },
   "records": [
@@ -12105,7 +12107,37 @@
         "The Cecil Taylor Quintet"
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a89a8ab0dfa622cae07f0f43",
-      "year": "1961"
+      "year": "1961",
+      "tracks": [
+        {
+          "id": "4CLOo8PZZtR4i2YZLR1S6X",
+          "name": "Bulbs"
+        },
+        {
+          "id": "7IfsjvVHUJI9pMoSIp6498",
+          "name": "Pots"
+        },
+        {
+          "id": "5K2NYwLUJySB7qeMg8f9Ao",
+          "name": "Mixed"
+        },
+        {
+          "id": "1Q59OMUyCMCAFBLFLzfzDS",
+          "name": "Everywhere"
+        },
+        {
+          "id": "4Oz3W2wr0Zij6uLiBKZ4ab",
+          "name": "Yankee No-How"
+        },
+        {
+          "id": "5b0WVgpuoX193CMdQDEjea",
+          "name": "Respects"
+        },
+        {
+          "id": "75KvAhKIZ4wtz8aga1fyid",
+          "name": "Satan's Dance"
+        }
+      ]
     },
     {
       "albumId": "0jXfYNJ1Pa3bJ0x6GZWRvK",
@@ -14152,6 +14184,65 @@
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
       "year": "1964"
+    },
+    {
+      "albumId": "2wXfYEZKGQlfy2hKZbwtU7",
+      "album": "Roll Call",
+      "artists": [
+        "Hank Mobley"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0295793252be579777b793a123",
+      "year": "1960"
+    },
+    {
+      "albumId": "4WMVFHCPiUEurlsWDF1Deq",
+      "album": "Philip Glass: Piano Works",
+      "artists": [
+        "Philip Glass",
+        "Víkingur Ólafsson"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d2c404651e4f654f171778d4",
+      "year": "2017",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Philip Glass",
+          "born": 1937
+        }
+      ]
+    },
+    {
+      "albumId": "67dWnRPQPwZ0GQbiRf70mF",
+      "album": "Symphony No 1 \"Altitude\" Movement 2",
+      "artists": [
+        "Casual Melancholia"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021f97a17981f59092a29d35c3",
+      "year": "2024",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Casual Melancholia",
+          "born": 1990
+        }
+      ],
+      "tracks": [
+        {
+          "id": "3hR2EEJZRQUxEdnIafzO6d",
+          "name": "Symphony No 1 \"Altitude\" Movement 2"
+        }
+      ]
+    },
+    {
+      "albumId": "27cepkNKNExV2phT4kXH4g",
+      "album": "Suite Nipples",
+      "artists": [
+        "Fil Uno"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02010544a4c2e16a733bdc8c4c",
+      "year": "2024",
+      "genre": "classical",
+      "composers": []
     }
   ],
   "recordsSort": "year",
@@ -15057,6 +15148,416 @@
       "included": [],
       "added": [],
       "confirmedAt": 20261123
+    },
+    "4fRxNElUcNCq9rUADhX1rY": {
+      "releaseId": 3361850,
+      "title": "Duke Ellington - Piano Reflections",
+      "year": 1972,
+      "url": "https://www.discogs.com/release/3361850-Duke-Ellington-Piano-Reflections",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "4Cu57f0WkNAOERhiCxGSSo": {
+      "releaseId": 7694307,
+      "title": "Horace Silver - Horace Silver Trio",
+      "year": 1956,
+      "url": "https://www.discogs.com/release/7694307-Horace-Silver-Horace-Silver-Trio",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "38ERGmBgDAsCTb4KNeopsX": {
+      "releaseId": 1445362,
+      "title": "Sonny Clark - Cool Struttin'",
+      "year": 1958,
+      "url": "https://www.discogs.com/release/1445362-Sonny-Clark-Cool-Struttin",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5kDrLzI5ujfQ9eOjKM4h8o": {
+      "releaseId": 1208538,
+      "title": "Bobby Timmons - This Here Is Bobby Timmons",
+      "year": 1960,
+      "url": "https://www.discogs.com/release/1208538-Bobby-Timmons-This-Here-Is-Bobby-Timmons",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "7bnMNGOVmWj7KPhrRMrTu8": {
+      "releaseId": 3673767,
+      "title": "Phineas Newborn Jr. - The Great Jazz Piano Of Phineas Newborn Jr.",
+      "year": 1963,
+      "url": "https://www.discogs.com/release/3673767-Phineas-Newborn-Jr-The-Great-Jazz-Piano-Of-Phineas-Newborn-Jr",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "4yUwUa4u7Rz5xWNZzZu86m": {
+      "releaseId": 3379008,
+      "title": "Tommy Flanagan - The Magnificent",
+      "year": 1981,
+      "url": "https://www.discogs.com/release/3379008-Tommy-Flanagan-The-Magnificent",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1NONihvQGQ4aVVV956pGH9": {
+      "releaseId": 1287227,
+      "title": "Lennie Tristano - Lennie Tristano / The New Tristano",
+      "year": 1994,
+      "url": "https://www.discogs.com/release/1287227-Lennie-Tristano-Lennie-Tristano-The-New-Tristano",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "0X4i2tGfCate6RMkBvYUSG": {
+      "releaseId": 2064249,
+      "title": "Herbie Nichols Trio - Herbie Nichols Trio",
+      "year": 1956,
+      "url": "https://www.discogs.com/release/2064249-Herbie-Nichols-Trio-Herbie-Nichols-Trio",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5sJxY1pjo8qSUG5pgiMcI9": {
+      "releaseId": 11833474,
+      "title": "Erroll Garner - Erroll Garner Plays Misty",
+      "year": 1962,
+      "url": "https://www.discogs.com/release/11833474-Erroll-Garner-Erroll-Garner-Plays-Misty",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "3nUwuIFxJid3GQo8c4F6HY": {
+      "releaseId": 15510594,
+      "title": "Ahmad Jamal Trio - Ahmad Jamal At The Pershing",
+      "year": 1958,
+      "url": "https://www.discogs.com/release/15510594-Ahmad-Jamal-Trio-Ahmad-Jamal-At-The-Pershing",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "3V91v9OV3nQc1YskTgoDA9": {
+      "releaseId": 1425648,
+      "title": "Oscar Peterson Trio* With Milt Jackson - Very Tall",
+      "year": 1962,
+      "url": "https://www.discogs.com/release/1425648-Oscar-Peterson-Trio-With-Milt-Jackson-Very-Tall",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1Ho6TDqRIfgliR193SyRaO": {
+      "releaseId": 3994994,
+      "title": "Stanley Turrentine With The Three Sounds - Blue Hour",
+      "year": 1961,
+      "url": "https://www.discogs.com/release/3994994-Stanley-Turrentine-With-The-Three-Sounds-Blue-Hour",
+      "excluded": [
+        359857
+      ],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5czxc3Y88J5agZsBLuLGQb": {
+      "releaseId": 6242809,
+      "title": "The Modern Jazz Quartet - The Best Of The Modern Jazz Quartet",
+      "year": 1988,
+      "url": "https://www.discogs.com/release/6242809-The-Modern-Jazz-Quartet-The-Best-Of-The-Modern-Jazz-Quartet",
+      "excluded": [],
+      "included": [],
+      "added": [
+        {
+          "id": 267675,
+          "name": "John Lewis",
+          "instruments": [
+            "Piano"
+          ],
+          "status": "player"
+        },
+        {
+          "id": 149254,
+          "name": "Milt Jackson",
+          "instruments": [
+            "Vibraphone"
+          ],
+          "status": "player"
+        },
+        {
+          "id": 253445,
+          "name": "Percy Heath",
+          "instruments": [
+            "Bass"
+          ],
+          "status": "player"
+        },
+        {
+          "id": 228917,
+          "name": "Kenny Clarke",
+          "instruments": [
+            "Drums"
+          ],
+          "status": "player"
+        }
+      ],
+      "confirmedAt": 20261129
+    },
+    "5MuOxoJbvmGGIQxo6Pudu9": {
+      "releaseId": 3416469,
+      "title": "Bill Evans Trio* - Explorations",
+      "year": 1961,
+      "url": "https://www.discogs.com/release/3416469-Bill-Evans-Trio-Explorations",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "22HoIP0ai6Wikh4R8yM0AX": {
+      "releaseId": 3388506,
+      "title": "McCoy Tyner - The Real McCoy",
+      "year": 1967,
+      "url": "https://www.discogs.com/release/3388506-McCoy-Tyner-The-Real-McCoy",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "7wKVcBB5SgqVX3Cj3LPllE": {
+      "releaseId": 4077994,
+      "title": "Chick Corea - Now He Sings, Now He Sobs",
+      "year": 1968,
+      "url": "https://www.discogs.com/release/4077994-Chick-Corea-Now-He-Sings-Now-He-Sobs",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5HCi1WVOT9SGks2deeceFu": {
+      "releaseId": 1102285,
+      "title": "Herbie Hancock - Empyrean Isles",
+      "year": 1964,
+      "url": "https://www.discogs.com/release/1102285-Herbie-Hancock-Empyrean-Isles",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1ddhGaJv9WeF1NCfcItnV6": {
+      "releaseId": 371526,
+      "title": "Keith Jarrett Trio - Standards Live",
+      "year": 1986,
+      "url": "https://www.discogs.com/release/371526-Keith-Jarrett-Trio-Standards-Live",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5a8cjdV55tR5l2noku0vVv": {
+      "releaseId": 3120680,
+      "title": "Larry Young - Unity",
+      "year": 1966,
+      "url": "https://www.discogs.com/release/3120680-Larry-Young-Unity",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5eTLd8qlHh0QHW6IF7Bi3J": {
+      "releaseId": 1114174,
+      "title": "Andrew Hill - Black Fire",
+      "year": 1964,
+      "url": "https://www.discogs.com/release/1114174-Andrew-Hill-Black-Fire",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "2yRgqc4XXKB0f6KxPOQIFg": {
+      "releaseId": 5328645,
+      "title": "The Cecil Taylor Unit / Roswell Rudd Sextet - Mixed",
+      "year": 1998,
+      "url": "https://www.discogs.com/release/5328645-The-Cecil-Taylor-Unit-Roswell-Rudd-Sextet-Mixed",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "0jXfYNJ1Pa3bJ0x6GZWRvK": {
+      "releaseId": 5892376,
+      "title": "Jaki Byard - The Jaki Byard Experience",
+      "year": 1969,
+      "url": "https://www.discogs.com/release/5892376-Jaki-Byard-The-Jaki-Byard-Experience",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1CH2KvMLkMG6Py1S6sY41g": {
+      "releaseId": 921530,
+      "title": "Les McCann & Eddie Harris - Swiss Movement",
+      "year": 1969,
+      "url": "https://www.discogs.com/release/921530-Les-McCann-Eddie-Harris-Swiss-Movement",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "2uTk68gta8bfoIS5cmO7zd": {
+      "releaseId": 8493434,
+      "title": "Ramsey Lewis Trio* - The \"In\" Crowd",
+      "year": 1965,
+      "url": "https://www.discogs.com/release/8493434-Ramsey-Lewis-Trio-The-In-Crowd",
+      "excluded": [],
+      "included": [],
+      "added": [
+        {
+          "id": 55738,
+          "name": "Ramsey Lewis",
+          "instruments": [
+            "Piano"
+          ],
+          "status": "player"
+        },
+        {
+          "id": 271166,
+          "name": "Eldee Young",
+          "instruments": [
+            "Bass"
+          ],
+          "status": "player"
+        },
+        {
+          "id": 271167,
+          "name": "Red Holt",
+          "instruments": [
+            "Drums"
+          ],
+          "status": "player"
+        }
+      ],
+      "confirmedAt": 20261129
+    },
+    "0Fg59sOpDn68VlzOvHIGhj": {
+      "releaseId": 1437700,
+      "title": "Mose Allison - Wild Man On The Loose",
+      "year": 1966,
+      "url": "https://www.discogs.com/release/1437700-Mose-Allison-Wild-Man-On-The-Loose",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5IIgif01E7Lru4PyFDquWO": {
+      "releaseId": 2417325,
+      "title": "Fred Hersch with Charlie Haden, Joey Baron - Sarabande",
+      "year": 1987,
+      "url": "https://www.discogs.com/release/2417325-Fred-Hersch-with-Charlie-Haden-Joey-Baron-Sarabande",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "6Y7tgGIv5fI0EQZbOxL45s": {
+      "releaseId": 8324390,
+      "title": "Charlie Haden / Paul Motian Feat. Geri Allen - Etudes",
+      "year": 1988,
+      "url": "https://www.discogs.com/release/8324390-Charlie-Haden-Paul-Motian-Feat-Geri-Allen-Etudes",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "2M9F2yYsUvqiBPwUGeNvn1": {
+      "releaseId": 877385,
+      "title": "Weather Report - Heavy Weather",
+      "year": 1977,
+      "url": "https://www.discogs.com/release/877385-Weather-Report-Heavy-Weather",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1QlW8jmei8HgE3C4h3TPhH": {
+      "releaseId": 5526227,
+      "title": "Abdullah Ibrahim - Water From An Ancient Well",
+      "year": 1992,
+      "url": "https://www.discogs.com/release/5526227-Abdullah-Ibrahim-Water-From-An-Ancient-Well",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "5xy1owQvW9rJ3mfYCZMT1t": {
+      "releaseId": 3430228,
+      "title": "Sir Roland Hanna* - Swing Me No Waltzes",
+      "year": 1980,
+      "url": "https://www.discogs.com/release/3430228-Sir-Roland-Hanna-Swing-Me-No-Waltzes",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1g1Sy4Dez7D3KSLCk3Xt1i": {
+      "releaseId": 4334251,
+      "title": "Art Hodes - Selections From The Gutter",
+      "year": 1982,
+      "url": "https://www.discogs.com/release/4334251-Art-Hodes-Selections-From-The-Gutter",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "1NlZoKyNYNdvPgQhpXsInz": {
+      "releaseId": 2164709,
+      "title": "Don Pullen - New Beginnings",
+      "year": 1989,
+      "url": "https://www.discogs.com/release/2164709-Don-Pullen-New-Beginnings",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "4LEnATSqKeANOJ0mLUAuCE": {
+      "releaseId": 2033242,
+      "title": "The Horace Silver Quintet - Song For My Father",
+      "year": 1965,
+      "url": "https://www.discogs.com/release/2033242-The-Horace-Silver-Quintet-Song-For-My-Father",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "2wXfYEZKGQlfy2hKZbwtU7": {
+      "releaseId": 4008283,
+      "title": "Hank Mobley - Roll Call",
+      "year": 1961,
+      "url": "https://www.discogs.com/release/4008283-Hank-Mobley-Roll-Call",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
+    },
+    "0nTTEAhCZsbbeplyDMIFuA": {
+      "releaseId": 12384502,
+      "title": "The Dave Brubeck Quartet - Time Out",
+      "year": 1959,
+      "url": "https://www.discogs.com/release/12384502-The-Dave-Brubeck-Quartet-Time-Out",
+      "excluded": [],
+      "included": [],
+      "added": [],
+      "confirmedAt": 20261129
     }
   },
   "playersSort": "name",
@@ -15208,12 +15709,61 @@
     "14290297",
     "5231529",
     "89693",
-    "290874"
+    "290874",
+    "414957",
+    "279707",
+    "327034",
+    "401552",
+    "312560",
+    "317894",
+    "433709",
+    "256582",
+    "295651",
+    "251688",
+    "589379",
+    "253049",
+    "65754",
+    "255076",
+    "316511",
+    "359401",
+    "258130",
+    "282468",
+    "271167",
+    "252965",
+    "878141",
+    "288014",
+    "427125",
+    "341513",
+    "258129",
+    "261974",
+    "19590",
+    "280463",
+    "254976",
+    "743219",
+    "257423",
+    "253093",
+    "251776",
+    "10082",
+    "254073",
+    "267710",
+    "259075",
+    "253047",
+    "252963",
+    "1256219",
+    "45102",
+    "346665",
+    "251875",
+    "267709",
+    "74212",
+    "273883",
+    "284316",
+    "274797",
+    "271166"
   ],
   "playerNames": {
     "261295": "Tony Williams"
   },
-  "vocabView": "items",
+  "vocabView": "pois",
   "sessionPlan": {
     "voicing": {
       "mins": 10
@@ -15271,7 +15821,7 @@
     "secs": 4460
   },
   "classicalSeeded": true,
-  "recordsGenre": "jazz",
+  "recordsGenre": "classical",
   "tabLayout": {
     "order": [
       "today",
@@ -15299,5 +15849,6 @@
       "start": 20261124,
       "end": 20261127
     }
-  ]
+  ],
+  "recordsClassicalFilter": "contemporary"
 }
