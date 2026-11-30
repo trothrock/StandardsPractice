@@ -10682,8 +10682,7 @@
     },
     "classical-classic": {
       "albumId": "1hSk2tQTT6rCOkYuUU9MId",
-      "weekStart": 20261123,
-      "keep": true
+      "weekStart": 20261123
     },
     "classical-contemporary": {
       "albumId": "35dkwtH35tW2tRyTJk8iW3",
@@ -14242,7 +14241,322 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02010544a4c2e16a733bdc8c4c",
       "year": "2024",
       "genre": "classical",
-      "composers": []
+      "composers": [
+        {
+          "name": "Fil Uno",
+          "born": 1982
+        }
+      ],
+      "tracks": [
+        {
+          "id": "0EEUoalc0raKnMc5cHRpBY",
+          "name": "Abra"
+        },
+        {
+          "id": "2IRBqEkhWYt7sV71G6gp0A",
+          "name": "Maykel"
+        },
+        {
+          "id": "4Jzkap0WPZ3BemrCyWN0oD",
+          "name": "Pájaro Herido"
+        },
+        {
+          "id": "048Tzt08EUIZ0lblD309yX",
+          "name": "Scherzo in Blue"
+        },
+        {
+          "id": "2oMcMRJtsHoBXc4Zp39Qo0",
+          "name": "Monstruo"
+        },
+        {
+          "id": "4eEGMjz2j3pkS2tzzMp7Ql",
+          "name": "Trío"
+        },
+        {
+          "id": "5EsSRJ1tNa1cWLbrRPpHRy",
+          "name": "Fragancia"
+        },
+        {
+          "id": "3ngmTgMBbPSp3xxMXR5kba",
+          "name": "Gaviotas"
+        },
+        {
+          "id": "25he1CoW0qzGPFMYEirGHi",
+          "name": "Rumba"
+        }
+      ]
+    },
+    {
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "album": "Officium",
+      "artists": [
+        "Jan Garbarek",
+        "The Hilliard Ensemble"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "year": "1994",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Jan Garbarek",
+          "born": 1947
+        }
+      ],
+      "tracks": [
+        {
+          "id": "46tPGzCXCI2oKsemztDA9u",
+          "name": "Parce Mihi Domine"
+        },
+        {
+          "id": "0ClMTTWNQrE1xXvuPuGJTc",
+          "name": "Primo tempore"
+        },
+        {
+          "id": "67FKklaBbK5vRgjYEfRMGN",
+          "name": "Sanctus"
+        },
+        {
+          "id": "411arAWnCRhqjKMXoQzIhs",
+          "name": "Regnantem sempiterna"
+        },
+        {
+          "id": "52CBFQR6IYgddVLAaj0eDs",
+          "name": "O salutaris hostia"
+        },
+        {
+          "id": "0TSPGMdvwwOlCjojlYhnVW",
+          "name": "Procedentem sponsum"
+        },
+        {
+          "id": "19arYk2AibJziZHFYzBcQ9",
+          "name": "Pulcherrima rosa"
+        },
+        {
+          "id": "39QaGUDKtwV7evGFm8lqcX",
+          "name": "Parce Mihi Domine - Var. 1"
+        },
+        {
+          "id": "4trqkzXtqHdI2aJzhqRrWc",
+          "name": "Beata viscera"
+        },
+        {
+          "id": "2EFDeNb9sL5l62HJoLSMco",
+          "name": "De spineto nata rosa"
+        },
+        {
+          "id": "0vdjkt0WvcuivWHvQvm3ny",
+          "name": "Credo"
+        },
+        {
+          "id": "5taUYCH7zck4zd80b8mE42",
+          "name": "Ave maris stella"
+        },
+        {
+          "id": "72MkGAFSxcG1XVa9j35AJB",
+          "name": "Virgo flagellatur"
+        },
+        {
+          "id": "6ouXPoTKHd6bBCZX9pCvvK",
+          "name": "Oratio Ieremiae"
+        },
+        {
+          "id": "2Q3vf5dN3rWvSDjU55HglR",
+          "name": "Parce Mihi Domine - Var. 2"
+        }
+      ]
+    },
+    {
+      "albumId": "5d0tz2baP5WGhMzZvONcgU",
+      "album": "Caroline Shaw: Orange",
+      "artists": [
+        "Caroline Shaw",
+        "Attacca Quartet"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d8939065dd287bfa7400e519",
+      "year": "2019",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Caroline Shaw",
+          "born": 1982
+        }
+      ],
+      "filedEra": "classical-contemporary"
+    },
+    {
+      "albumId": "23xoWiWxu8SmDFXwoBsLLw",
+      "album": "The Astounding Eyes Of Rita",
+      "artists": [
+        "Anouar Brahem"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0274d02b1c1220a17842efe0f8",
+      "year": "2009",
+      "genre": "classical",
+      "composers": [],
+      "filedEra": "classical-contemporary"
+    },
+    {
+      "albumId": "0slP0TYOWYPfuIJ3PCCcXp",
+      "album": "Sketches",
+      "artists": [
+        "Poppy Ackroyd"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02bb58ff6429e719664ce4f23e",
+      "year": "2017",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Poppy Ackroyd",
+          "born": 1982
+        }
+      ],
+      "filedEra": "classical-contemporary",
+      "tracks": [
+        {
+          "id": "4V605qU8hrZL2yNW400Zm3",
+          "name": "Resolve"
+        },
+        {
+          "id": "2VovpQUPmnVZN1GauB5V07",
+          "name": "Light"
+        },
+        {
+          "id": "7z6P6UeuB4nJAvwUy90yi6",
+          "name": "Feathers"
+        },
+        {
+          "id": "19bI5zmIyQzMZxm9Y2AQ0m",
+          "name": "Rain"
+        },
+        {
+          "id": "3P8R7krgPZc0ce7yzKDLlb",
+          "name": "Time"
+        },
+        {
+          "id": "7sCWh6QcZ41mkJhb0LQyLZ",
+          "name": "Birdwoman"
+        },
+        {
+          "id": "53ZGCf2I8XMIxymki5PzZj",
+          "name": "Strata"
+        },
+        {
+          "id": "4bAIb16cSa5xVYwVX1djIB",
+          "name": "Glass Sea"
+        },
+        {
+          "id": "0kO9VLjFDvuQP9EjqF12Xp",
+          "name": "Croft"
+        },
+        {
+          "id": "6s6eYvWitaRqC6GmBIZMWk",
+          "name": "Trains"
+        }
+      ]
+    },
+    {
+      "albumId": "398JDyBcxaRGQjyE9hxP6F",
+      "album": "September",
+      "artists": [
+        "Sarah Neutkens",
+        "Nederlands Saxofoon Octet"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02576a687426b9c292605ae6df",
+      "year": "2020",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Sarah Neutrons",
+          "born": 1998
+        }
+      ],
+      "filedEra": "classical-contemporary",
+      "tracks": [
+        {
+          "id": "0EJGErij1N79noTVaHVPyE",
+          "name": "September I"
+        },
+        {
+          "id": "0AgyHx36UTl0NYaSTnWero",
+          "name": "September II"
+        },
+        {
+          "id": "2IsPsDIIXv6Dp9A4v1GwcY",
+          "name": "September III"
+        },
+        {
+          "id": "00BcqNYyPCnJPDLdSzvCgB",
+          "name": "September IV"
+        }
+      ]
+    },
+    {
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "album": "Keel Road",
+      "artists": [
+        "Danish String Quartet"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "year": "2024",
+      "genre": "classical",
+      "composers": [],
+      "filedEra": "classical-contemporary"
+    },
+    {
+      "albumId": "2XGxxHwdnmQBLPJEDISC8k",
+      "album": "Hearing Music",
+      "artists": [
+        "Joanna Brouk"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02682fdfaa47df4fbf150c0b7f",
+      "year": "2016",
+      "genre": "classical",
+      "composers": [],
+      "filedEra": "classical-contemporary"
+    },
+    {
+      "albumId": "37Ym1MvMST35n7wirNEWBZ",
+      "album": "Julius Eastman: Unjust Malaise",
+      "artists": [
+        "Julius Eastman",
+        "Various Artists"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0270e8bdffdf7e60d1c23318f2",
+      "year": "2005",
+      "genre": "classical",
+      "composers": [],
+      "filedEra": "classical-contemporary"
+    },
+    {
+      "albumId": "74pWMNn6WKrT0FxZ0HQ03h",
+      "album": "Arvo Pärt: Miserere",
+      "artists": [
+        "Arvo Pärt",
+        "The Hilliard Ensemble",
+        "Paul Hillier"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b4d626349ed270641e75d99f",
+      "year": "1991",
+      "genre": "classical",
+      "composers": [
+        {
+          "name": "Arvo Pärt",
+          "born": 1935
+        }
+      ],
+      "filedEra": "classical-contemporary"
+    },
+    {
+      "albumId": "6WzKLpBXSmUl6X3f6OFFCa",
+      "album": "Inner Cities",
+      "artists": [
+        "Bruce Brubaker"
+      ],
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02483644f9d309371159576db8",
+      "year": "2003",
+      "genre": "classical",
+      "composers": [],
+      "filedEra": "classical-contemporary"
     }
   ],
   "recordsSort": "year",
@@ -15850,5 +16164,5 @@
       "end": 20261127
     }
   ],
-  "recordsClassicalFilter": "contemporary"
+  "recordsClassicalFilter": "all"
 }

@@ -9521,6 +9521,58 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
       "durationMs": 177520,
       "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-11-29T20:49:49.737Z",
+      "trackId": "0y6KkAZnfGGalkE37GzAt4",
+      "name": "Here Comes The Cold",
+      "artists": [
+        "Nick Lutsko"
+      ],
+      "album": "Here Comes The Cold",
+      "albumId": "4wHEFT6NyofYQ3mzByh5EG",
+      "albumImage": "https://i.scdn.co/image/ab6742d3000052b7caacc8af4ef8ba89ad29fc65",
+      "durationMs": 252565,
+      "context": null
+    },
+    {
+      "playedAt": "2026-11-30T03:53:20.797Z",
+      "trackId": "5EsSRJ1tNa1cWLbrRPpHRy",
+      "name": "Fragancia",
+      "artists": [
+        "Fil Uno"
+      ],
+      "album": "Suite Nipples",
+      "albumId": "27cepkNKNExV2phT4kXH4g",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02010544a4c2e16a733bdc8c4c",
+      "durationMs": 296661,
+      "context": "spotify:album:27cepkNKNExV2phT4kXH4g"
+    },
+    {
+      "playedAt": "2026-11-30T03:58:58.823Z",
+      "trackId": "3ngmTgMBbPSp3xxMXR5kba",
+      "name": "Gaviotas",
+      "artists": [
+        "Fil Uno"
+      ],
+      "album": "Suite Nipples",
+      "albumId": "27cepkNKNExV2phT4kXH4g",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02010544a4c2e16a733bdc8c4c",
+      "durationMs": 338005,
+      "context": "spotify:album:27cepkNKNExV2phT4kXH4g"
+    },
+    {
+      "playedAt": "2026-11-30T04:02:56.425Z",
+      "trackId": "25he1CoW0qzGPFMYEirGHi",
+      "name": "Rumba",
+      "artists": [
+        "Fil Uno"
+      ],
+      "album": "Suite Nipples",
+      "albumId": "27cepkNKNExV2phT4kXH4g",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02010544a4c2e16a733bdc8c4c",
+      "durationMs": 237594,
+      "context": "spotify:album:27cepkNKNExV2phT4kXH4g"
     }
   ]
 }
