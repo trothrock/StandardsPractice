@@ -1653,6 +1653,66 @@
           "song": "Every Time We Say Goodbye"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-02"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "5qynPVnbMAtAdsfIacSc8J",
+      "name": "Daily Standards – Dec 2, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "1sce5VJvCOYYDAR9rp9KdG",
+          "name": "Stolen Moments",
+          "artists": [
+            "Oliver Nelson"
+          ],
+          "song": "Stolen Moments"
+        },
+        {
+          "trackId": "73SLdRn1IbciLWyK4e2d8p",
+          "name": "After You've Gone",
+          "artists": [
+            "Dinah Washington"
+          ],
+          "song": "After You've Gone"
+        },
+        {
+          "trackId": "2VaOoXFfdlrHyhORSq9H1v",
+          "name": "Stompin' At The Savoy",
+          "artists": [
+            "Clifford Brown",
+            "Max Roach"
+          ],
+          "song": "Stompin' at the Savoy"
+        },
+        {
+          "trackId": "0aWMVrwxPNYkKmFthzmpRi",
+          "name": "Blue in Green (feat. John Coltrane & Bill Evans)",
+          "artists": [
+            "Miles Davis",
+            "John Coltrane",
+            "Bill Evans"
+          ],
+          "song": "Blue in Green"
+        },
+        {
+          "trackId": "59vZ4sIpNRXW9QCxT1Xr4P",
+          "name": "Fly Me To The Moon",
+          "artists": [
+            "Vince Guaraldi Trio"
+          ],
+          "song": "Fly Me to the Moon"
+        }
+      ],
       "filled": true
     }
   ]

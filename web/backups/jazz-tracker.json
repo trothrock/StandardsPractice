@@ -4682,7 +4682,10 @@
         "history": true,
         "recording": true,
         "melody-shell": true,
-        "lyrics": true
+        "lyrics": true,
+        "intro-outro": true,
+        "bass-track": true,
+        "melody-rootless": true
       }
     },
     "Sophisticated Lady": {
@@ -5991,6 +5994,24 @@
       "tags": [
         "Ballad"
       ]
+    },
+    "Blues on the Corner": {
+      "name": "Blues on the Corner",
+      "tags": [
+        "Post-bop",
+        "Blues"
+      ],
+      "baseLevel": 0,
+      "currentLevel": 0,
+      "status": "untouched",
+      "intervalIdx": -1,
+      "learnedDate": null,
+      "reviews": [],
+      "standardKey": "G",
+      "multiKey": false,
+      "sortSeed": 0.6297670552404273,
+      "composer": "McCoy Tyner",
+      "year": null
     }
   },
   "currentNewSong": "Song for My Father",
@@ -9839,6 +9860,30 @@
       "area": "learn",
       "name": "Song for My Father",
       "secs": 908
+    },
+    {
+      "ts": 1796172933767,
+      "date": 20261201,
+      "type": "song_added",
+      "name": "Blues on the Corner",
+      "tags": [
+        "Post-bop",
+        "Blues"
+      ],
+      "level": 0
+    },
+    {
+      "ts": 1796172963802,
+      "date": 20261201,
+      "type": "song_edited",
+      "oldName": "Blues on the Corner",
+      "name": "Blues on the Corner",
+      "tags": [
+        "Post-bop",
+        "Blues"
+      ],
+      "level": 0,
+      "oldLevel": 0
     }
   ],
   "extraReviewsToday": {
@@ -10763,7 +10808,7 @@
     "weekStart": 20261130,
     "key": "Gb"
   },
-  "exitChecklistOpen": true,
+  "exitChecklistOpen": false,
   "exitChecklistDetailOpen": false,
   "practiceFocusMigrated": true,
   "repertoireFocusMigrated": true,
@@ -16266,7 +16311,7 @@
     "secs": 3329
   },
   "classicalSeeded": true,
-  "recordsGenre": "classical",
+  "recordsGenre": "jazz",
   "tabLayout": {
     "order": [
       "today",
