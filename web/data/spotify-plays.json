@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-11-30",
+  "lastSyncDate": "2026-12-01",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -9573,6 +9573,911 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02010544a4c2e16a733bdc8c4c",
       "durationMs": 237594,
       "context": "spotify:album:27cepkNKNExV2phT4kXH4g"
+    },
+    {
+      "playedAt": "2026-11-30T15:12:50.004Z",
+      "trackId": "6c0ziyel6ZMTQ37vKRooGZ",
+      "name": "Vein Melter",
+      "artists": [
+        "Herbie Hancock"
+      ],
+      "album": "Head Hunters",
+      "albumId": "5fmIolILp5NAtNYiRPjhzA",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b170840d6fdbc754ba304058",
+      "durationMs": 549376,
+      "context": "spotify:playlist:0AMSGOqYdmLDp3X0Jg8Xdl"
+    },
+    {
+      "playedAt": "2026-11-30T19:34:52.664Z",
+      "trackId": "0lELi5BqmUO4hXTFfAUf60",
+      "name": "Passion Dance",
+      "artists": [
+        "McCoy Tyner"
+      ],
+      "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+      "durationMs": 527426,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T19:44:05.181Z",
+      "trackId": "55GY76amiMF9wjAeto5vco",
+      "name": "Contemplation",
+      "artists": [
+        "McCoy Tyner"
+      ],
+      "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+      "durationMs": 552493,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T19:50:42.484Z",
+      "trackId": "5XHy3wwIuovcZObZI4v7s5",
+      "name": "Four By Five",
+      "artists": [
+        "McCoy Tyner"
+      ],
+      "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+      "durationMs": 397293,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T19:57:14.495Z",
+      "trackId": "4qRJ7ZJyfzchEd2fjle7Bz",
+      "name": "Search For Peace",
+      "artists": [
+        "McCoy Tyner"
+      ],
+      "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+      "durationMs": 392000,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:04:28.312Z",
+      "trackId": "4dL4C5uezPiXv2l6sout5U",
+      "name": "Blues On The Corner",
+      "artists": [
+        "McCoy Tyner"
+      ],
+      "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+      "durationMs": 360133,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:06:43.610Z",
+      "trackId": "7biCx6eQLEChNFpZLvnk9I",
+      "name": "I am a volcano",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 134765,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:09:07.024Z",
+      "trackId": "0Xmxji18VQDdUpJiyOvNnv",
+      "name": "Anything but now",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 143410,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:12:41.895Z",
+      "trackId": "5njraCJH3kezunxuBGpKf1",
+      "name": "Take this stone (feat. June McDoom & Kate Davis)",
+      "artists": [
+        "Cécile McLorin Salvant",
+        "June McDoom",
+        "Kate Davis"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 214925,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:17:21.507Z",
+      "trackId": "052gLw44ttFx52zgsB6bt0",
+      "name": "What does blue mean to you?",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 279596,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:17:48.616Z",
+      "trackId": "3s0irc63rhjfVvGNRruPYV",
+      "name": "Brick House",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 27089,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:22:00.608Z",
+      "trackId": "7LW0MdkqNOUBi4QE2G0vcM",
+      "name": "Oh Snap",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 251944,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:24:29.122Z",
+      "trackId": "2Kugze2aK3YTGHy1t6Jv13",
+      "name": "Second guessing",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 148596,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:26:40.221Z",
+      "trackId": "4zXCBPRvs4DhntGIYk1ORl",
+      "name": "Expanse",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 131078,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:29:18.328Z",
+      "trackId": "3Gb9mKKMfICLa7gIWRLrLW",
+      "name": "Eureka",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 157346,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:32:18.023Z",
+      "trackId": "4qIalkBIckueB20vspDymV",
+      "name": "Thank you",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 179646,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:34:22.828Z",
+      "trackId": "7M7PMnFrCB7HH0grp5wwuE",
+      "name": "A little bit more",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 124845,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:36:46.225Z",
+      "trackId": "1YKUa8ohKLChfGPBWr8kh3",
+      "name": "Nun",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 143408,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:39:05.285Z",
+      "trackId": "1gd7BRetTT0taoNOLXYBvP",
+      "name": "A frog jumps in",
+      "artists": [
+        "Cécile McLorin Salvant"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 139022,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T21:47:03.123Z",
+      "trackId": "1CDBaGlisZlOJzvx88lL8A",
+      "name": "Song For My Father",
+      "artists": [
+        "Horace Silver"
+      ],
+      "album": "Song For My Father",
+      "albumId": "4LEnATSqKeANOJ0mLUAuCE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
+      "durationMs": 438280,
+      "context": "spotify:playlist:2fTzpHKo1xsUUnSFpCJjkf"
+    },
+    {
+      "playedAt": "2026-11-30T21:54:13.233Z",
+      "trackId": "4cNtmZZ6OGq2UESnPLn94y",
+      "name": "Donna Lee",
+      "artists": [
+        "Clifford Brown"
+      ],
+      "album": "The Beginning And The End",
+      "albumId": "2VWBVfXpQ6RPHRwrcAjkOo",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02182767073d65d3c91b21a725",
+      "durationMs": 429626,
+      "context": "spotify:playlist:2fTzpHKo1xsUUnSFpCJjkf"
+    },
+    {
+      "playedAt": "2026-11-30T21:58:28.834Z",
+      "trackId": "3bT0UkPPSIZAAWZcro6QvP",
+      "name": "All Of You - Live At The London House, Chicago, 1958",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "After Hours At The London House",
+      "albumId": "2U3o34rb3OPW4WTdjqAWQz",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a9bc57640e530b697625b67",
+      "durationMs": 255120,
+      "context": "spotify:playlist:2fTzpHKo1xsUUnSFpCJjkf"
+    },
+    {
+      "playedAt": "2026-11-30T22:00:28.676Z",
+      "trackId": "2lJ9PKvyERL3usJySsGG6I",
+      "name": "Corcovado - Ultimate Mix",
+      "artists": [
+        "João Gilberto"
+      ],
+      "album": "O Amor, O Sorriso e a Flor (Ultimate Mix)",
+      "albumId": "31wFbkHhgPP1c8S3wYx7it",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02937268cc4480e4ae7dcc6570",
+      "durationMs": 119328,
+      "context": "spotify:playlist:2fTzpHKo1xsUUnSFpCJjkf"
+    },
+    {
+      "playedAt": "2026-11-30T22:04:07.182Z",
+      "trackId": "73SLdRn1IbciLWyK4e2d8p",
+      "name": "After You've Gone",
+      "artists": [
+        "Dinah Washington"
+      ],
+      "album": "The Complete Dinah Washington On Mercury Vol.5 (1956-1958)",
+      "albumId": "53UuPjzjPZdVorCmDewJSI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af5da5bb6f2b37f6c2f5cb80",
+      "durationMs": 218000,
+      "context": "spotify:playlist:2fTzpHKo1xsUUnSFpCJjkf"
+    },
+    {
+      "playedAt": "2026-11-30T22:07:22.036Z",
+      "trackId": "7vBevujPxtjaG9l5gkAjW7",
+      "name": "Don't Blame Me",
+      "artists": [
+        "Ethel Waters"
+      ],
+      "album": "The First Torch Singers, Vol. 2: 1930 - 1934",
+      "albumId": "1Rw91oNLcFyESStYtOMOQ8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020df7f8ecee92d917c675bfb7",
+      "durationMs": 194374,
+      "context": "spotify:playlist:2fTzpHKo1xsUUnSFpCJjkf"
+    },
+    {
+      "playedAt": "2026-11-30T22:16:31.632Z",
+      "trackId": "7jwTDrbtWg8E9Io6xLG5AV",
+      "name": "Tavener: The Protecting Veil: I. The Protecting Veil",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 527613,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:22:53.337Z",
+      "trackId": "3ZQtCMjQK4rl0O0G7VPomx",
+      "name": "Tavener: The Protecting Veil: II. The Nativity of the Mother of God",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 381666,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:26:11.742Z",
+      "trackId": "6G4aQCj1LO9esEPFFttbqw",
+      "name": "Tavener: The Protecting Veil: III. The Annunciation",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 198400,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:29:55.205Z",
+      "trackId": "0CbfXHsEddG3HPxPSYQTLy",
+      "name": "Tavener: The Protecting Veil: IV. The Incarnation",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 223520,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:39:32.842Z",
+      "trackId": "1NZkcYgJsUKb2SaFQ5F7Tb",
+      "name": "Tavener: The Protecting Veil: V. The Lament of the Mother of God at the Cross",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 577600,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:42:09.619Z",
+      "trackId": "2TDBOQXVyaY9GMrjpzprYK",
+      "name": "Tavener: The Protecting Veil: VI. The Resurrection",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 156800,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:49:42.622Z",
+      "trackId": "7MLsaHzuFAW6yXezqfGSQW",
+      "name": "Tavener: The Protecting Veil: VII. The Dormition",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 453026,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:52:40.608Z",
+      "trackId": "0LdqiVLWNuKY0wFFOydrUg",
+      "name": "Tavener: The Protecting Veil: VIII. The Protecting Veil",
+      "artists": [
+        "John Tavener",
+        "Steven Isserlis",
+        "London Symphony Orchestra",
+        "Gennady Rozhdestvensky"
+      ],
+      "album": "John Tavener: The Protecting Veil",
+      "albumId": "35dkwtH35tW2tRyTJk8iW3",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ed1a9c8a1ee6317d3aeaf008",
+      "durationMs": 177946,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-11-30T22:56:47.522Z",
+      "trackId": "5njraCJH3kezunxuBGpKf1",
+      "name": "Take this stone (feat. June McDoom & Kate Davis)",
+      "artists": [
+        "Cécile McLorin Salvant",
+        "June McDoom",
+        "Kate Davis"
+      ],
+      "album": "Oh Snap",
+      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029ceda0154450fd11fd723821",
+      "durationMs": 214925,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
+    },
+    {
+      "playedAt": "2026-12-01T01:28:03.187Z",
+      "trackId": "7a24Bi2HZYPPuNQ6IZsxok",
+      "name": "Fourteen Reveries: 14",
+      "artists": [
+        "Brad Mehldau"
+      ],
+      "album": "Fantasy & Reveries",
+      "albumId": "5IrPa6hiSEhB9zxzzLBLc2",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023d21984d1aa4fb7958496cc4",
+      "durationMs": 350933,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
+    },
+    {
+      "playedAt": "2026-12-01T01:31:45.735Z",
+      "trackId": "0yEs9toiItKB3X0uaVcnL5",
+      "name": "Sirens of Jupiter",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 222960,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-12-01T01:35:47.289Z",
+      "trackId": "4s90utExVkjm045kzetZiE",
+      "name": "Venus",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 241533,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-12-01T01:40:33.230Z",
+      "trackId": "5pvYvvO0IDkuK1FDWPWMXy",
+      "name": "Apollo's Mood",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 271466,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-12-01T03:51:25.282Z",
+      "trackId": "7HD4FXn6SxifZGedew4UxW",
+      "name": "Mars",
+      "artists": [
+        "The Olympians"
+      ],
+      "album": "The Olympians",
+      "albumId": "7ojJo7v7xOsKYWjLfpw4tJ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3cf159ff008b66eebaa4702",
+      "durationMs": 218200,
+      "context": "spotify:album:7ojJo7v7xOsKYWjLfpw4tJ"
+    },
+    {
+      "playedAt": "2026-12-01T03:53:41.833Z",
+      "trackId": "1XXcfIbxmyrbd5bitK2chR",
+      "name": "Entrance",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 110160,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T03:57:55.263Z",
+      "trackId": "3mtbl9X7wWkbd1Th3soWdE",
+      "name": "Whale Overture",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 253493,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:02:33.577Z",
+      "trackId": "4MlRPfn6fTD1RIr3Auvh4r",
+      "name": "The Waves",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 278298,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:04:57.225Z",
+      "trackId": "6oNNDuKMY0BxkL1Or16aOl",
+      "name": "Túndra",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 143667,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:32:11.885Z",
+      "trackId": "1ekC0Et4hZTIq1a93Fxjfj",
+      "name": "The Winds",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 241131,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:43:04.780Z",
+      "trackId": "0pdEIKmIkM4hZYUbjDSnMQ",
+      "name": "The Monolith",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 272501,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:45:41.001Z",
+      "trackId": "4mtS9zsFo6OPcxwQOWfKau",
+      "name": "Whale Variation",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 156229,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:49:33.690Z",
+      "trackId": "5qoHDfPRYh5K6scKLkm7xh",
+      "name": "Vortex",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 232617,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:51:33.111Z",
+      "trackId": "04W9eLwO4itQECICtoDbNg",
+      "name": "Ocean Sonata For Harp",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 119446,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:55:07.608Z",
+      "trackId": "6yIAZ0N0NgYqSJ7z6dGRYl",
+      "name": "Elegy",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 214551,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T04:57:58.786Z",
+      "trackId": "3C4tEDx7E1a2zhlEiKtmGZ",
+      "name": "The True Meaning Of Forever",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 171161,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T05:00:52.698Z",
+      "trackId": "4oOdSNd1TIlzDw22gJJ0zQ",
+      "name": "Coda",
+      "artists": [
+        "Gabríel Ólafs"
+      ],
+      "album": "Polar",
+      "albumId": "7whIybEX8ypYwba3UGePr9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021326a95d50e1ad2be13ab313",
+      "durationMs": 173927,
+      "context": "spotify:album:7whIybEX8ypYwba3UGePr9"
+    },
+    {
+      "playedAt": "2026-12-01T05:32:57.607Z",
+      "trackId": "69i1qtH6Eq4dmHcORaEJx0",
+      "name": "Dana Katherine Scully",
+      "artists": [
+        "Tacocat"
+      ],
+      "album": "Lost Time",
+      "albumId": "62hqSIE4mKpvl9sCs8AaKh",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c3ef2c75e1f25b89725698b5",
+      "durationMs": 192273,
+      "context": "spotify:playlist:48RV65rzRH8CKFDt63jg9o"
+    },
+    {
+      "playedAt": "2026-12-01T05:34:26.852Z",
+      "trackId": "45Ty5XhSbi1pejdz6CBzxC",
+      "name": "FDP",
+      "artists": [
+        "Tacocat"
+      ],
+      "album": "Lost Time",
+      "albumId": "62hqSIE4mKpvl9sCs8AaKh",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c3ef2c75e1f25b89725698b5",
+      "durationMs": 89268,
+      "context": "spotify:playlist:48RV65rzRH8CKFDt63jg9o"
+    },
+    {
+      "playedAt": "2026-12-01T05:44:19.235Z",
+      "trackId": "7yfonIhwDZltMIihfnnsBV",
+      "name": "Ride Lonesome",
+      "artists": [
+        "Beck"
+      ],
+      "album": "Ride Lonesome",
+      "albumId": "6gP36h0Cv8vTiBmdbHO3qI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028e1f6678773ab073197f4b70",
+      "durationMs": 267534,
+      "context": "spotify:album:6gP36h0Cv8vTiBmdbHO3qI"
+    },
+    {
+      "playedAt": "2026-12-01T05:47:58.332Z",
+      "trackId": "4djHuoHnH3bEKf5tbviToI",
+      "name": "Run Away",
+      "artists": [
+        "Beck"
+      ],
+      "album": "Ride Lonesome",
+      "albumId": "6gP36h0Cv8vTiBmdbHO3qI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028e1f6678773ab073197f4b70",
+      "durationMs": 219029,
+      "context": "spotify:album:6gP36h0Cv8vTiBmdbHO3qI"
+    },
+    {
+      "playedAt": "2026-12-01T05:50:57.189Z",
+      "trackId": "04E1YpF9dRxIrOE6Q5uJQS",
+      "name": "In The Night",
+      "artists": [
+        "Beck"
+      ],
+      "album": "Ride Lonesome",
+      "albumId": "6gP36h0Cv8vTiBmdbHO3qI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028e1f6678773ab073197f4b70",
+      "durationMs": 178901,
+      "context": "spotify:album:6gP36h0Cv8vTiBmdbHO3qI"
+    },
+    {
+      "playedAt": "2026-12-01T05:54:29.844Z",
+      "trackId": "6RI2UVlqtazMSzD7mlyFw0",
+      "name": "Failed Words",
+      "artists": [
+        "Beck"
+      ],
+      "album": "Ride Lonesome",
+      "albumId": "6gP36h0Cv8vTiBmdbHO3qI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028e1f6678773ab073197f4b70",
+      "durationMs": 212629,
+      "context": "spotify:album:6gP36h0Cv8vTiBmdbHO3qI"
+    },
+    {
+      "playedAt": "2026-12-01T16:02:02.496Z",
+      "trackId": "5sOFwgxzI5UFy37nbLUmgz",
+      "name": "Schumann: Symphony No. 1 in B-Flat Major, Op. 38 \"Spring\": I. Andante un poco maestoso - Allegro molto vivace",
+      "artists": [
+        "Robert Schumann",
+        "Staatskapelle Dresden",
+        "Wolfgang Sawallisch"
+      ],
+      "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02996e69a14778fa70d90deb69",
+      "durationMs": 691600,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-01T16:09:03.802Z",
+      "trackId": "6jg4ei9UQfjpsLsiANoTpE",
+      "name": "Schumann: Symphony No. 1 in B-Flat Major, Op. 38 \"Spring\": II. Larghetto",
+      "artists": [
+        "Robert Schumann",
+        "Staatskapelle Dresden",
+        "Wolfgang Sawallisch"
+      ],
+      "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02996e69a14778fa70d90deb69",
+      "durationMs": 421293,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-01T16:14:28.712Z",
+      "trackId": "2txS19xoaOnaqqIfUY53GI",
+      "name": "Schumann: Symphony No. 1 in B-Flat Major, Op. 38 \"Spring\": III. Scherzo. Molto vivace",
+      "artists": [
+        "Robert Schumann",
+        "Staatskapelle Dresden",
+        "Wolfgang Sawallisch"
+      ],
+      "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02996e69a14778fa70d90deb69",
+      "durationMs": 324840,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-01T16:34:22.083Z",
+      "trackId": "1CDBaGlisZlOJzvx88lL8A",
+      "name": "Song For My Father",
+      "artists": [
+        "Horace Silver"
+      ],
+      "album": "Song For My Father",
+      "albumId": "4LEnATSqKeANOJ0mLUAuCE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
+      "durationMs": 438280,
+      "context": "spotify:playlist:1CnQrsAUzOsiBdYXPANvZ5"
+    },
+    {
+      "playedAt": "2026-12-01T19:35:35.767Z",
+      "trackId": "2wjHWYJVAs5TYSRP83JLmc",
+      "name": "Footprints",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Miles Smiles",
+      "albumId": "7buEUXT132AA4FPswvh9tV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e998220aad6d8414db135780",
+      "durationMs": 588693,
+      "context": "spotify:playlist:1CnQrsAUzOsiBdYXPANvZ5"
+    },
+    {
+      "playedAt": "2026-12-01T19:51:35.966Z",
+      "trackId": "73SLdRn1IbciLWyK4e2d8p",
+      "name": "After You've Gone",
+      "artists": [
+        "Dinah Washington"
+      ],
+      "album": "The Complete Dinah Washington On Mercury Vol.5 (1956-1958)",
+      "albumId": "53UuPjzjPZdVorCmDewJSI",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02af5da5bb6f2b37f6c2f5cb80",
+      "durationMs": 218000,
+      "context": "spotify:playlist:1CnQrsAUzOsiBdYXPANvZ5"
+    },
+    {
+      "playedAt": "2026-12-01T19:56:46.965Z",
+      "trackId": "5Li88NjZlTMl8v68GIJJ5v",
+      "name": "If I Should Lose You - Remastered 1999/Rudy Van Gelder Edition",
+      "artists": [
+        "Hank Mobley"
+      ],
+      "album": "Soul Station",
+      "albumId": "731OW49heGHCMrMOREHYlY",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028d277396016ea9ea46d55ce0",
+      "durationMs": 310520,
+      "context": "spotify:playlist:1CnQrsAUzOsiBdYXPANvZ5"
+    },
+    {
+      "playedAt": "2026-12-01T20:04:17.819Z",
+      "trackId": "2dC71mbRBTewkyeHTXPzGz",
+      "name": "Lady Bird (Live) - Live At Cafe Bohemia, NY/1955 / Rudy Van Gelder Edition/2001",
+      "artists": [
+        "Art Blakey & The Jazz Messengers"
+      ],
+      "album": "At The Cafe Bohemia (Vol. 1/The Rudy Van Gelder Edition)",
+      "albumId": "6aUQ6zb8XRvxfoa2Zhx8yj",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e80e683dc5b6d510090fbada",
+      "durationMs": 450360,
+      "context": "spotify:playlist:1CnQrsAUzOsiBdYXPANvZ5"
+    },
+    {
+      "playedAt": "2026-12-01T20:10:03.559Z",
+      "trackId": "7tZDxcJeLzyjBKYc7TWbsr",
+      "name": "Everytime We Say Goodbye",
+      "artists": [
+        "John Coltrane"
+      ],
+      "album": "My Favorite Things",
+      "albumId": "3nLStxdTkSzihxm7FTLzCP",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c00913832628c23c7952ae7b",
+      "durationMs": 345266,
+      "context": "spotify:playlist:1CnQrsAUzOsiBdYXPANvZ5"
+    },
+    {
+      "playedAt": "2026-12-01T20:53:30.714Z",
+      "trackId": "1R4efYXyXhXDNsX0fuRlMW",
+      "name": "I Didn't Know What Time It Was",
+      "artists": [
+        "Sullivan Fortner"
+      ],
+      "album": "Solo Game",
+      "albumId": "5j971j3kmm50vUWembyygk",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02193906ce54b48a69bccd32d7",
+      "durationMs": 564370,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
     }
   ]
 }

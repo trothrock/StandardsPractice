@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-11-30",
+  "lastSyncDate": "2026-12-01",
   "playlists": [
     {
       "name": "Standards Practice",
@@ -374,6 +374,17 @@
           "albumId": "4LEnATSqKeANOJ0mLUAuCE",
           "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
           "addedAt": "2026-11-23T13:12:33Z"
+        },
+        {
+          "trackId": "4dL4C5uezPiXv2l6sout5U",
+          "name": "Blues On The Corner",
+          "artists": [
+            "McCoy Tyner"
+          ],
+          "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+          "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+          "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+          "addedAt": "2026-11-30T19:57:28Z"
         }
       ]
     },
@@ -482,6 +493,17 @@
           "albumId": "1FqBsGdAki04wMMPst8iZK",
           "albumImage": "https://i.scdn.co/image/ab67616d00001e023ef5677049d3e4a2a7f4747d",
           "addedAt": "2026-11-08T13:37:36Z"
+        },
+        {
+          "trackId": "47xU4Sm1RWZgRgugWPFxzz",
+          "name": "Alone Together",
+          "artists": [
+            "Peggy Lee"
+          ],
+          "album": "Things Are Swingin'",
+          "albumId": "0puYTmfXiL5UZLyl33nXKT",
+          "albumImage": "https://i.scdn.co/image/ab67616d00001e027c1a73a20e5dbcc984f69cb4",
+          "addedAt": "2026-11-30T13:09:11Z"
         }
       ]
     }

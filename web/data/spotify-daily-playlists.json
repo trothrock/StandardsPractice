@@ -1596,6 +1596,63 @@
           "song": "Don't Blame Me"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "1CnQrsAUzOsiBdYXPANvZ5",
+      "name": "Daily Standards – Dec 1, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "2wjHWYJVAs5TYSRP83JLmc",
+          "name": "Footprints",
+          "artists": [
+            "Miles Davis"
+          ],
+          "song": "Footprints"
+        },
+        {
+          "trackId": "73SLdRn1IbciLWyK4e2d8p",
+          "name": "After You've Gone",
+          "artists": [
+            "Dinah Washington"
+          ],
+          "song": "After You've Gone"
+        },
+        {
+          "trackId": "5Li88NjZlTMl8v68GIJJ5v",
+          "name": "If I Should Lose You - Remastered 1999/Rudy Van Gelder Edition",
+          "artists": [
+            "Hank Mobley"
+          ],
+          "song": "If I Should Lose You"
+        },
+        {
+          "trackId": "2dC71mbRBTewkyeHTXPzGz",
+          "name": "Lady Bird (Live) - Live At Cafe Bohemia, NY/1955 / Rudy Van Gelder Edition/2001",
+          "artists": [
+            "Art Blakey & The Jazz Messengers"
+          ],
+          "song": "Lady Bird"
+        },
+        {
+          "trackId": "7tZDxcJeLzyjBKYc7TWbsr",
+          "name": "Everytime We Say Goodbye",
+          "artists": [
+            "John Coltrane"
+          ],
+          "song": "Every Time We Say Goodbye"
+        }
+      ],
       "filled": true
     }
   ]

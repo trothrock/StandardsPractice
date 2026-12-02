@@ -269,7 +269,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 3,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -280,6 +280,12 @@
           "date": 20261005,
           "passed": true,
           "key": "Dm"
+        },
+        {
+          "date": 20261130,
+          "passed": true,
+          "key": "Dm",
+          "solo": 1
         }
       ],
       "sortSeed": 0.16899825906875265,
@@ -3906,7 +3912,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 3,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -3917,6 +3923,12 @@
           "date": 20261003,
           "passed": true,
           "key": "Bb"
+        },
+        {
+          "date": 20261130,
+          "passed": true,
+          "key": "Bb",
+          "solo": 2
         }
       ],
       "sortSeed": 0.05083342077208053,
@@ -4665,7 +4677,13 @@
           "at": 390,
           "text": "comping pattern"
         }
-      ]
+      ],
+      "learningSteps": {
+        "history": true,
+        "recording": true,
+        "melody-shell": true,
+        "lyrics": true
+      }
     },
     "Sophisticated Lady": {
       "name": "Sophisticated Lady",
@@ -5976,8 +5994,8 @@
     }
   },
   "currentNewSong": "Song for My Father",
-  "streak": 5,
-  "lastPracticeDay": 20261129,
+  "streak": 6,
+  "lastPracticeDay": 20261130,
   "activity": [
     {
       "ts": 1776634938073,
@@ -9712,6 +9730,115 @@
       "date": 20261129,
       "type": "repertoire_practiced",
       "name": "Memphis Stomp"
+    },
+    {
+      "ts": 1796040503212,
+      "date": 20261130,
+      "type": "voicing_level_up",
+      "name": "[3] Major ii-V-I",
+      "familiarity": 1
+    },
+    {
+      "ts": 1796040503212,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[3] Major ii-V-I",
+      "secs": 127
+    },
+    {
+      "ts": 1796040503212,
+      "date": 20261130,
+      "type": "voicing_session",
+      "name": "[3] Major ii-V-I"
+    },
+    {
+      "ts": 1796040503212,
+      "date": 20261130,
+      "type": "voicing_reviewed",
+      "name": "[3] Major ii-V-I",
+      "familiarity": 1,
+      "bpm": 160
+    },
+    {
+      "ts": 1796041123475,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "5-7-9-11 climb on ii",
+      "secs": 620
+    },
+    {
+      "ts": 1796041123475,
+      "date": 20261130,
+      "type": "vocab_practiced",
+      "name": "5-7-9-11 climb on ii",
+      "familiarity": 1,
+      "bpm": 120
+    },
+    {
+      "ts": 1796042858910,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 1262
+    },
+    {
+      "ts": 1796042858911,
+      "date": 20261130,
+      "type": "practiced",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1796043490945,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Oleo",
+      "secs": 632
+    },
+    {
+      "ts": 1796043490945,
+      "date": 20261130,
+      "type": "review",
+      "name": "Oleo",
+      "passed": true,
+      "key": "Bb",
+      "solo": 2
+    },
+    {
+      "ts": 1796044178842,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Alone Together",
+      "secs": 688
+    },
+    {
+      "ts": 1796044178843,
+      "date": 20261130,
+      "type": "review",
+      "name": "Alone Together",
+      "passed": true,
+      "key": "Dm",
+      "solo": 1
+    },
+    {
+      "ts": 1796044579127,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Alone Together",
+      "secs": 388
+    },
+    {
+      "ts": 1796045496991,
+      "date": 20261130,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 908
     }
   ],
   "extraReviewsToday": {
@@ -10092,26 +10219,17 @@
       "category": "Major",
       "topNote": "4",
       "image": "core-voicing-maj-4.png",
-      "familiarity": 0,
+      "familiarity": 1,
       "addedDate": 20261005,
       "sortSeed": 0.2461268586852252,
-      "lastPracticed": 20261129,
+      "lastPracticed": 20261130,
       "chords": [
         "D-11 · top G",
         "G9",
         "CΔ13 · top G"
       ],
-      "levelUp": {
-        "target": 1,
-        "cold": [
-          {
-            "date": 20261129,
-            "bpm": 160
-          }
-        ]
-      },
       "lastTempo": {
-        "date": 20261129,
+        "date": 20261130,
         "bpm": 160
       },
       "tempoLog": [
@@ -10122,10 +10240,14 @@
         {
           "date": 20261129,
           "bpm": 160
+        },
+        {
+          "date": 20261130,
+          "bpm": 160
         }
       ],
       "targetTempo": 160,
-      "pinnedDate": 20261130
+      "levelSince": 20261130
     },
     {
       "name": "[4] Major ii-V-I",
@@ -10512,9 +10634,9 @@
       "familiarity": 1,
       "addedDate": 20261115,
       "sortSeed": 0.6325330114596202,
-      "lastPracticed": 20261129,
+      "lastPracticed": 20261130,
       "lastTempo": {
-        "date": 20261129,
+        "date": 20261130,
         "bpm": 120
       },
       "tempoLog": [
@@ -10541,6 +10663,10 @@
         {
           "date": 20261129,
           "bpm": 120
+        },
+        {
+          "date": 20261130,
+          "bpm": 120
         }
       ],
       "levelSince": 20261123,
@@ -10548,7 +10674,10 @@
         "target": 2,
         "cold": []
       },
-      "pinnedDate": 20261130
+      "integrationSkip": [
+        "Softly as in a Morning Sunrise"
+      ],
+      "pinnedDate": 20261201
     }
   ],
   "keyCenters": {
@@ -10634,7 +10763,7 @@
     "weekStart": 20261130,
     "key": "Gb"
   },
-  "exitChecklistOpen": false,
+  "exitChecklistOpen": true,
   "exitChecklistDetailOpen": false,
   "practiceFocusMigrated": true,
   "repertoireFocusMigrated": true,
@@ -16092,9 +16221,9 @@
     }
   },
   "lastSession": {
-    "date": 20261129,
-    "start": 1795957390127,
-    "end": 1795961849151,
+    "date": 20261130,
+    "start": 1796040376526,
+    "end": 1796044178843,
     "blocks": [
       {
         "id": "voicing",
@@ -16131,10 +16260,10 @@
       "[3] Major ii-V-I",
       "5-7-9-11 climb on ii",
       "Song for My Father",
-      "All of You",
-      "Donna Lee"
+      "Oleo",
+      "Alone Together"
     ],
-    "secs": 4460
+    "secs": 3329
   },
   "classicalSeeded": true,
   "recordsGenre": "classical",
