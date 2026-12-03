@@ -1713,6 +1713,68 @@
           "song": "Fly Me to the Moon"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "id": "5us2gbQhSNHQvZw4yJ7wGn",
+      "name": "Daily Standards – Dec 3, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "5zJgpPfTCLdrbDSwviV4nl",
+          "name": "Come Rain or Come Shine",
+          "artists": [
+            "Ray Charles"
+          ],
+          "song": "Come Rain or Come Shine"
+        },
+        {
+          "trackId": "4qNr5muPYa66Vg633L27A8",
+          "name": "Steeplechase",
+          "artists": [
+            "Christian McBride",
+            "Roy Hargrove",
+            "Stephen Scott"
+          ],
+          "song": "Steeplechase"
+        },
+        {
+          "trackId": "1DlsGG3SnOcAnjtLcYLWIb",
+          "name": "All Of You - Live At Newport Jazz Festival, July 5, 1963",
+          "artists": [
+            "McCoy Tyner",
+            "Bob Cranshaw",
+            "Mickey Roker"
+          ],
+          "song": "All of You"
+        },
+        {
+          "trackId": "3xEAZQNPiwucPdGagdoD5j",
+          "name": "I'll Remember April",
+          "artists": [
+            "Clifford Brown",
+            "Max Roach Quintet"
+          ],
+          "song": "I'll Remember April"
+        },
+        {
+          "trackId": "59vZ4sIpNRXW9QCxT1Xr4P",
+          "name": "Fly Me To The Moon",
+          "artists": [
+            "Vince Guaraldi Trio"
+          ],
+          "song": "Fly Me to the Moon"
+        }
+      ],
       "filled": true
     }
   ]

@@ -4685,7 +4685,9 @@
         "lyrics": true,
         "intro-outro": true,
         "bass-track": true,
-        "melody-rootless": true
+        "melody-rootless": true,
+        "comping": true,
+        "substitutions": true
       }
     },
     "Sophisticated Lady": {
@@ -4899,7 +4901,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 3,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -4910,6 +4912,12 @@
           "date": 20261007,
           "passed": true,
           "key": "Bb"
+        },
+        {
+          "date": 20261202,
+          "passed": true,
+          "key": "Bb",
+          "solo": 2
         }
       ],
       "sortSeed": 0.10835812157149116,
@@ -6015,8 +6023,8 @@
     }
   },
   "currentNewSong": "Song for My Father",
-  "streak": 6,
-  "lastPracticeDay": 20261130,
+  "streak": 1,
+  "lastPracticeDay": 20261202,
   "activity": [
     {
       "ts": 1776634938073,
@@ -9884,6 +9892,76 @@
       ],
       "level": 0,
       "oldLevel": 0
+    },
+    {
+      "ts": 1796214051697,
+      "date": 20261202,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[4] Major ii-V-I",
+      "secs": 805
+    },
+    {
+      "ts": 1796214051698,
+      "date": 20261202,
+      "type": "voicing_session",
+      "name": "[4] Major ii-V-I"
+    },
+    {
+      "ts": 1796214051698,
+      "date": 20261202,
+      "type": "voicing_reviewed",
+      "name": "[4] Major ii-V-I",
+      "familiarity": 1,
+      "bpm": 160
+    },
+    {
+      "ts": 1796215002532,
+      "date": 20261202,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "5-7-9-11 climb on ii",
+      "secs": 951
+    },
+    {
+      "ts": 1796215002532,
+      "date": 20261202,
+      "type": "vocab_practiced",
+      "name": "5-7-9-11 climb on ii",
+      "familiarity": 1,
+      "bpm": 120
+    },
+    {
+      "ts": 1796215892287,
+      "date": 20261202,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 790
+    },
+    {
+      "ts": 1796215892289,
+      "date": 20261202,
+      "type": "practiced",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1796216656680,
+      "date": 20261202,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Steeplechase",
+      "secs": 720,
+      "origSecs": 18
+    },
+    {
+      "ts": 1796216656680,
+      "date": 20261202,
+      "type": "review",
+      "name": "Steeplechase",
+      "passed": true,
+      "key": "Bb",
+      "solo": 2
     }
   ],
   "extraReviewsToday": {
@@ -10302,12 +10380,27 @@
       "familiarity": 1,
       "addedDate": 20261005,
       "sortSeed": 0.8493709677916534,
-      "lastPracticed": null,
+      "lastPracticed": 20261202,
       "chords": [
         "D-11 · top A",
         "G7(♭9,13)",
         "CΔ13 · top G"
-      ]
+      ],
+      "levelUp": {
+        "target": 2,
+        "cold": []
+      },
+      "lastTempo": {
+        "date": 20261202,
+        "bpm": 160
+      },
+      "tempoLog": [
+        {
+          "date": 20261202,
+          "bpm": 160
+        }
+      ],
+      "pinnedDate": 20261203
     },
     {
       "name": "[4] Minor ii-V-I",
@@ -10679,9 +10772,9 @@
       "familiarity": 1,
       "addedDate": 20261115,
       "sortSeed": 0.6325330114596202,
-      "lastPracticed": 20261130,
+      "lastPracticed": 20261202,
       "lastTempo": {
-        "date": 20261130,
+        "date": 20261202,
         "bpm": 120
       },
       "tempoLog": [
@@ -10712,6 +10805,10 @@
         {
           "date": 20261130,
           "bpm": 120
+        },
+        {
+          "date": 20261202,
+          "bpm": 120
         }
       ],
       "levelSince": 20261123,
@@ -10722,7 +10819,7 @@
       "integrationSkip": [
         "Softly as in a Morning Sunrise"
       ],
-      "pinnedDate": 20261201
+      "pinnedDate": 20261203
     }
   ],
   "keyCenters": {
@@ -16266,9 +16363,9 @@
     }
   },
   "lastSession": {
-    "date": 20261130,
-    "start": 1796040376526,
-    "end": 1796044178843,
+    "date": 20261202,
+    "start": 1796213246595,
+    "end": 1796216656681,
     "blocks": [
       {
         "id": "voicing",
@@ -16302,13 +16399,12 @@
       }
     ],
     "names": [
-      "[3] Major ii-V-I",
+      "[4] Major ii-V-I",
       "5-7-9-11 climb on ii",
       "Song for My Father",
-      "Oleo",
-      "Alone Together"
+      "Steeplechase"
     ],
-    "secs": 3329
+    "secs": 2564
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",
