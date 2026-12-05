@@ -2420,7 +2420,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 3,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -2431,6 +2431,12 @@
           "date": 20261015,
           "passed": true,
           "key": "G"
+        },
+        {
+          "date": 20261203,
+          "passed": true,
+          "key": "G",
+          "solo": 2
         }
       ],
       "sortSeed": 0.297975853158443,
@@ -4688,7 +4694,14 @@
         "melody-rootless": true,
         "comping": true,
         "substitutions": true
-      }
+      },
+      "practiceFocus": [
+        {
+          "text": "Melody + bass + comping on first statement of head (as on recording)",
+          "done": false
+        }
+      ],
+      "notes": "Eb7 can be Ebsus7 to mix things up"
     },
     "Sophisticated Lady": {
       "name": "Sophisticated Lady",
@@ -5779,7 +5792,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 3,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -5790,6 +5803,12 @@
           "date": 20261014,
           "passed": true,
           "key": "C"
+        },
+        {
+          "date": 20261203,
+          "passed": true,
+          "key": "C",
+          "solo": 2
         }
       ],
       "sortSeed": 0.3298126231904581,
@@ -6023,8 +6042,8 @@
     }
   },
   "currentNewSong": "Song for My Father",
-  "streak": 1,
-  "lastPracticeDay": 20261202,
+  "streak": 2,
+  "lastPracticeDay": 20261203,
   "activity": [
     {
       "ts": 1776634938073,
@@ -9937,7 +9956,8 @@
       "type": "practice_time",
       "area": "learn",
       "name": "Song for My Father",
-      "secs": 790
+      "secs": 1200,
+      "origSecs": 790
     },
     {
       "ts": 1796215892289,
@@ -9961,6 +9981,105 @@
       "name": "Steeplechase",
       "passed": true,
       "key": "Bb",
+      "solo": 2
+    },
+    {
+      "ts": 1796300545927,
+      "date": 20261203,
+      "type": "vocab_added",
+      "name": "Sonny Rollins whole tone sequence"
+    },
+    {
+      "ts": 1796301186060,
+      "date": 20261203,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[4] Major ii-V-I",
+      "secs": 629
+    },
+    {
+      "ts": 1796301186060,
+      "date": 20261203,
+      "type": "voicing_session",
+      "name": "[4] Major ii-V-I"
+    },
+    {
+      "ts": 1796301186060,
+      "date": 20261203,
+      "type": "voicing_reviewed",
+      "name": "[4] Major ii-V-I",
+      "familiarity": 1,
+      "bpm": 160
+    },
+    {
+      "ts": 1796301939143,
+      "date": 20261203,
+      "type": "vocab_level_up",
+      "name": "5-7-9-11 climb on ii",
+      "familiarity": 2
+    },
+    {
+      "ts": 1796301939143,
+      "date": 20261203,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "5-7-9-11 climb on ii",
+      "secs": 753
+    },
+    {
+      "ts": 1796301939143,
+      "date": 20261203,
+      "type": "vocab_practiced",
+      "name": "5-7-9-11 climb on ii",
+      "familiarity": 2,
+      "bpm": 120
+    },
+    {
+      "ts": 1796302749768,
+      "date": 20261203,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 8
+    },
+    {
+      "ts": 1796302749768,
+      "date": 20261203,
+      "type": "practiced",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1796303465102,
+      "date": 20261203,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Yardbird Suite",
+      "secs": 715
+    },
+    {
+      "ts": 1796303465102,
+      "date": 20261203,
+      "type": "review",
+      "name": "Yardbird Suite",
+      "passed": true,
+      "key": "C",
+      "solo": 2
+    },
+    {
+      "ts": 1796304157994,
+      "date": 20261203,
+      "type": "practice_time",
+      "area": "review",
+      "name": "I'll Remember April",
+      "secs": 693
+    },
+    {
+      "ts": 1796304157995,
+      "date": 20261203,
+      "type": "review",
+      "name": "I'll Remember April",
+      "passed": true,
+      "key": "G",
       "solo": 2
     }
   ],
@@ -10380,7 +10499,7 @@
       "familiarity": 1,
       "addedDate": 20261005,
       "sortSeed": 0.8493709677916534,
-      "lastPracticed": 20261202,
+      "lastPracticed": 20261203,
       "chords": [
         "D-11 · top A",
         "G7(♭9,13)",
@@ -10391,16 +10510,23 @@
         "cold": []
       },
       "lastTempo": {
-        "date": 20261202,
+        "date": 20261203,
         "bpm": 160
       },
       "tempoLog": [
         {
           "date": 20261202,
           "bpm": 160
+        },
+        {
+          "date": 20261203,
+          "bpm": 160
         }
       ],
-      "pinnedDate": 20261203
+      "integrationSkip": [
+        "Rhythm-a-ning",
+        "Oleo"
+      ]
     },
     {
       "name": "[4] Minor ii-V-I",
@@ -10769,12 +10895,12 @@
         "ii-V",
         "Major"
       ],
-      "familiarity": 1,
+      "familiarity": 2,
       "addedDate": 20261115,
       "sortSeed": 0.6325330114596202,
-      "lastPracticed": 20261202,
+      "lastPracticed": 20261203,
       "lastTempo": {
-        "date": 20261202,
+        "date": 20261203,
         "bpm": 120
       },
       "tempoLog": [
@@ -10809,17 +10935,37 @@
         {
           "date": 20261202,
           "bpm": 120
+        },
+        {
+          "date": 20261203,
+          "bpm": 120
         }
       ],
-      "levelSince": 20261123,
-      "levelUp": {
-        "target": 2,
-        "cold": []
-      },
+      "levelSince": 20261203,
       "integrationSkip": [
         "Softly as in a Morning Sunrise"
+      ]
+    },
+    {
+      "name": "Sonny Rollins whole tone sequence",
+      "image": "rollins-whole-tone-sequence.png",
+      "source": {
+        "trackId": "3xEAZQNPiwucPdGagdoD5j",
+        "at": 250,
+        "text": "Sonny Rollins lick",
+        "album": "Clifford Brown And Max Roach At Basin Street (Expanded Edition)",
+        "song": "I'll Remember April"
+      },
+      "tags": [
+        "Dominant",
+        "Bop",
+        "Rhythm changes"
       ],
-      "pinnedDate": 20261203
+      "familiarity": 0,
+      "addedDate": 20261203,
+      "sortSeed": 0.12176991614595678,
+      "lastPracticed": null,
+      "pinnedDate": null
     }
   ],
   "keyCenters": {
@@ -10905,7 +11051,7 @@
     "weekStart": 20261130,
     "key": "Gb"
   },
-  "exitChecklistOpen": false,
+  "exitChecklistOpen": true,
   "exitChecklistDetailOpen": false,
   "practiceFocusMigrated": true,
   "repertoireFocusMigrated": true,
@@ -16350,7 +16496,7 @@
   "playerNames": {
     "261295": "Tony Williams"
   },
-  "vocabView": "pois",
+  "vocabView": "items",
   "sessionPlan": {
     "voicing": {
       "mins": 10
@@ -16363,9 +16509,9 @@
     }
   },
   "lastSession": {
-    "date": 20261202,
-    "start": 1796213246595,
-    "end": 1796216656681,
+    "date": 20261203,
+    "start": 1796300557535,
+    "end": 1796304157995,
     "blocks": [
       {
         "id": "voicing",
@@ -16402,9 +16548,10 @@
       "[4] Major ii-V-I",
       "5-7-9-11 climb on ii",
       "Song for My Father",
-      "Steeplechase"
+      "Yardbird Suite",
+      "I'll Remember April"
     ],
-    "secs": 2564
+    "secs": 2798
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",
@@ -16429,7 +16576,7 @@
       "concepts"
     ]
   },
-  "sessionEnabled": true,
+  "sessionEnabled": false,
   "vacations": [
     {
       "start": 20261124,

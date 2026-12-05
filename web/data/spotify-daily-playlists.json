@@ -1775,6 +1775,126 @@
           "song": "Fly Me to the Moon"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-04"
+    },
+    {
+      "date": "2026-12-04",
+      "id": "1wDErLvuORoQMB9kBA8UgQ",
+      "name": "Daily Standards – Dec 4, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "7AluKctEULNW4hid0C1qmT",
+          "name": "Bye Bye Blackbird",
+          "artists": [
+            "Peggy Lee"
+          ],
+          "song": "Bye Bye Blackbird"
+        },
+        {
+          "trackId": "73SLdRn1IbciLWyK4e2d8p",
+          "name": "After You've Gone",
+          "artists": [
+            "Dinah Washington"
+          ],
+          "song": "After You've Gone"
+        },
+        {
+          "trackId": "4cNtmZZ6OGq2UESnPLn94y",
+          "name": "Donna Lee",
+          "artists": [
+            "Clifford Brown"
+          ],
+          "song": "Donna Lee"
+        },
+        {
+          "trackId": "1FdulvpRiLgkseCz7RrNOR",
+          "name": "Quiet Nights of Quiet Stars (Corcovado)",
+          "artists": [
+            "Antônio Carlos Jobim",
+            "Frank Sinatra"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "6iae60XLrvUIELZ2Ynymsd",
+          "name": "Prelude to a Kiss",
+          "artists": [
+            "Duke Ellington"
+          ],
+          "song": "Prelude to a Kiss"
+        }
+      ],
+      "filled": true,
+      "removedOn": "2026-12-05"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "6RLofl7BHcHILZ9FBr5kaZ",
+      "name": "Daily Standards – Dec 5, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "5B2xSO7OOIWNeoCbkIy1lB",
+          "name": "Don't Blame Me",
+          "artists": [
+            "Coleman Hawkins"
+          ],
+          "song": "Don't Blame Me"
+        },
+        {
+          "trackId": "5zJgpPfTCLdrbDSwviV4nl",
+          "name": "Come Rain or Come Shine",
+          "artists": [
+            "Ray Charles"
+          ],
+          "song": "Come Rain or Come Shine"
+        },
+        {
+          "trackId": "1FdulvpRiLgkseCz7RrNOR",
+          "name": "Quiet Nights of Quiet Stars (Corcovado)",
+          "artists": [
+            "Antônio Carlos Jobim",
+            "Frank Sinatra"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "3ujbZ2FGIoTQG3v07tmV2D",
+          "name": "Bye Bye Blackbird (feat. John Coltrane, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "artists": [
+            "Miles Davis",
+            "John Coltrane",
+            "Red Garland",
+            "Paul Chambers",
+            "Philly Joe Jones"
+          ],
+          "song": "Bye Bye Blackbird"
+        },
+        {
+          "trackId": "2dC71mbRBTewkyeHTXPzGz",
+          "name": "Lady Bird (Live) - Live At Cafe Bohemia, NY/1955 / Rudy Van Gelder Edition/2001",
+          "artists": [
+            "Art Blakey & The Jazz Messengers"
+          ],
+          "song": "Lady Bird"
+        }
+      ],
       "filled": true
     }
   ]

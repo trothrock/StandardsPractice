@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-03",
+  "lastSyncDate": "2026-12-05",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -10611,6 +10611,498 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
       "durationMs": 552493,
       "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-03T12:05:49.426Z",
+      "trackId": "5XHy3wwIuovcZObZI4v7s5",
+      "name": "Four By Five",
+      "artists": [
+        "McCoy Tyner"
+      ],
+      "album": "The Real McCoy (Remastered / Rudy Van Gelder Edition)",
+      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0275d3c6d8ab982f6ffc94a10d",
+      "durationMs": 397293,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-03T12:58:54.050Z",
+      "trackId": "1CDBaGlisZlOJzvx88lL8A",
+      "name": "Song For My Father",
+      "artists": [
+        "Horace Silver"
+      ],
+      "album": "Song For My Father",
+      "albumId": "4LEnATSqKeANOJ0mLUAuCE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
+      "durationMs": 438280,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-03T15:47:30.768Z",
+      "trackId": "1CDBaGlisZlOJzvx88lL8A",
+      "name": "Song For My Father",
+      "artists": [
+        "Horace Silver"
+      ],
+      "album": "Song For My Father",
+      "albumId": "4LEnATSqKeANOJ0mLUAuCE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e022bf57f865f7e88140d69a047",
+      "durationMs": 438280,
+      "context": "spotify:playlist:5us2gbQhSNHQvZw4yJ7wGn"
+    },
+    {
+      "playedAt": "2026-12-03T15:51:13.170Z",
+      "trackId": "5zJgpPfTCLdrbDSwviV4nl",
+      "name": "Come Rain or Come Shine",
+      "artists": [
+        "Ray Charles"
+      ],
+      "album": "The Atlantic Hits",
+      "albumId": "6vbwAQCAYy8Vj7bXAPq5bz",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02251f9ed8769d5c58720a7dd1",
+      "durationMs": 221906,
+      "context": "spotify:playlist:5us2gbQhSNHQvZw4yJ7wGn"
+    },
+    {
+      "playedAt": "2026-12-03T15:55:36.470Z",
+      "trackId": "4qNr5muPYa66Vg633L27A8",
+      "name": "Steeplechase",
+      "artists": [
+        "Christian McBride",
+        "Roy Hargrove",
+        "Stephen Scott"
+      ],
+      "album": "Parker's Mood",
+      "albumId": "0qJouYyddOdURjJwggzzpD",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027e2a5094a361161a1c3cdcb2",
+      "durationMs": 262733,
+      "context": "spotify:playlist:5us2gbQhSNHQvZw4yJ7wGn"
+    },
+    {
+      "playedAt": "2026-12-03T16:02:07.258Z",
+      "trackId": "1DlsGG3SnOcAnjtLcYLWIb",
+      "name": "All Of You - Live At Newport Jazz Festival, July 5, 1963",
+      "artists": [
+        "McCoy Tyner",
+        "Bob Cranshaw",
+        "Mickey Roker"
+      ],
+      "album": "Live At Newport",
+      "albumId": "26lBmmgeplvXm9stlDQapz",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e026bdf224a10afab7664aeaa3f",
+      "durationMs": 390306,
+      "context": "spotify:playlist:5us2gbQhSNHQvZw4yJ7wGn"
+    },
+    {
+      "playedAt": "2026-12-03T16:52:19.728Z",
+      "trackId": "3xEAZQNPiwucPdGagdoD5j",
+      "name": "I'll Remember April",
+      "artists": [
+        "Clifford Brown",
+        "Max Roach Quintet"
+      ],
+      "album": "Clifford Brown And Max Roach At Basin Street (Expanded Edition)",
+      "albumId": "6PuVuJwyxyBZXMz73teSoV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e021f8972135b07af1f0d59c47e",
+      "durationMs": 553066,
+      "context": "spotify:playlist:5us2gbQhSNHQvZw4yJ7wGn"
+    },
+    {
+      "playedAt": "2026-12-03T17:01:16.630Z",
+      "trackId": "59vZ4sIpNRXW9QCxT1Xr4P",
+      "name": "Fly Me To The Moon",
+      "artists": [
+        "Vince Guaraldi Trio"
+      ],
+      "album": "A Boy Named Charlie Brown",
+      "albumId": "4bNE83zw6uZs5FyDFnSCui",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ca0e612db478fb9cebbce8bb",
+      "durationMs": 536453,
+      "context": "spotify:playlist:5us2gbQhSNHQvZw4yJ7wGn"
+    },
+    {
+      "playedAt": "2026-12-03T17:27:06.969Z",
+      "trackId": "7aLpy5Uj1zTW3iYgtPorEW",
+      "name": "Schumann: Symphony No. 2 in C Major, Op. 61: I. Sostenuto assai - Allegro ma non troppo",
+      "artists": [
+        "Robert Schumann",
+        "Staatskapelle Dresden",
+        "Wolfgang Sawallisch"
+      ],
+      "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02996e69a14778fa70d90deb69",
+      "durationMs": 752560,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-03T17:33:49.155Z",
+      "trackId": "7GMLmnOKzrOoZXO5TevfyJ",
+      "name": "Schumann: Symphony No. 2 in C Major, Op. 61: II. Scherzo. Allegro vivace - Trio I - Trio II",
+      "artists": [
+        "Robert Schumann",
+        "Staatskapelle Dresden",
+        "Wolfgang Sawallisch"
+      ],
+      "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02996e69a14778fa70d90deb69",
+      "durationMs": 402240,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-03T17:47:00.287Z",
+      "trackId": "1ujvU5nxEVezJFZ5rY2SyD",
+      "name": "Schumann: Symphony No. 2 in C Major, Op. 61: III. Adagio espressivo",
+      "artists": [
+        "Robert Schumann",
+        "Staatskapelle Dresden",
+        "Wolfgang Sawallisch"
+      ],
+      "album": "Schumann: Symphonies Nos.1-4 - Overture, Scherzo & Finale",
+      "albumId": "64PvBqkk1iEjSUXezgznc8",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02996e69a14778fa70d90deb69",
+      "durationMs": 618426,
+      "context": "spotify:playlist:6W12I4yHqii0elmP3u0aNd"
+    },
+    {
+      "playedAt": "2026-12-03T20:56:45.704Z",
+      "trackId": "1Fmwu9561I5QJXt5wZt2mG",
+      "name": "Stille Nacht (Silent Night) [arr. J. Mattern and D. Kantor]",
+      "artists": [
+        "Franz Xaver Gruber",
+        "Chicago Brass Quintet"
+      ],
+      "album": "Christmas Brass Music",
+      "albumId": "1xvED1wZJaj9V7U5bnaRft",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02f3f40f1da9760bdbd0a35bfc",
+      "durationMs": 253000,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:00:14.412Z",
+      "trackId": "1T1XCURTwsMPAAYlpFZzDR",
+      "name": "Les anges dans nos campagnes (Arr. Fredo Jung)",
+      "artists": [
+        "Traditional",
+        "Calmus Ensemble"
+      ],
+      "album": "Weihnachtslieder aus aller Welt (LIEDERPROJEKT) [Vol. 1]",
+      "albumId": "5TKrHWYxyN87gRv3YnjpAY",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0266b61e3389cf878953e5c61f",
+      "durationMs": 208106,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:04:27.306Z",
+      "trackId": "3AWApDTBUGrte82odTSvID",
+      "name": "O Little Town of Bethlehem (Arr. D. Warland)",
+      "artists": [
+        "Henry Walford Davies",
+        "Dale Warland Singers",
+        "Dale Warland"
+      ],
+      "album": "Christmas with the Dale Warland Singers",
+      "albumId": "7tGI43FfcTwnbxbzK1138d",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a4b23b28350f5bf08ead04a0",
+      "durationMs": 252493,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:07:44.394Z",
+      "trackId": "1VIThvH3O27LlT8fw0knhc",
+      "name": "Hark! The Herald Angels Sing (Arr. Philip Lawson)",
+      "artists": [
+        "Traditional",
+        "Calmus Ensemble"
+      ],
+      "album": "Calmus Christmas Carols",
+      "albumId": "6r97RNEKJrx5fkAkQdvpSP",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c9b6e11487f791c6703b6b0c",
+      "durationMs": 196493,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:10:44.568Z",
+      "trackId": "63BHnr2hBylJ4HXPMk1TSv",
+      "name": "I Wonder as I Wander (Arr. J. Rutter) [2]",
+      "artists": [
+        "Traditional",
+        "The Cambridge Singers",
+        "John Rutter"
+      ],
+      "album": "Christmas Star: Carols for The Christmas Season",
+      "albumId": "2aJ9J7XjIjmYAMVV8fxHXQ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02694a772092e2ecb843f1ecdd",
+      "durationMs": 179746,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:14:54Z",
+      "trackId": "3LIFRIKTCfMVMfQ5M0TA9K",
+      "name": "Away in a Manger (Arr. Nigel Short)",
+      "artists": [
+        "Tenebrae",
+        "Nigel Short",
+        "James Sherlock"
+      ],
+      "album": "What Sweeter Music: Songs and Carols for Christmas",
+      "albumId": "1TsZm9UbZaVYA9x24qsKuQ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ac4ae047ed3f8ce311364353",
+      "durationMs": 248946,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:19:01.194Z",
+      "trackId": "0lD2XInGbG1BCQZ60CCqYS",
+      "name": "Silent Night (Arr. Jonathan Rathbone)",
+      "artists": [
+        "Tenebrae",
+        "Nigel Short"
+      ],
+      "album": "What Sweeter Music: Songs and Carols for Christmas",
+      "albumId": "1TsZm9UbZaVYA9x24qsKuQ",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ac4ae047ed3f8ce311364353",
+      "durationMs": 246680,
+      "context": "spotify:playlist:5kHH6f56PqvdHhM4XBgsHR"
+    },
+    {
+      "playedAt": "2026-12-03T21:58:56.176Z",
+      "trackId": "4FahpkJb7uvh5HgDTCwv4L",
+      "name": "Errol Flynn",
+      "artists": [
+        "Amanda McBroom"
+      ],
+      "album": "Live From Rainbow & Stars",
+      "albumId": "0r9AKvaV5YBNfPbwwHiWru",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e020e66de71b8886fb85e18021b",
+      "durationMs": 259493,
+      "context": "spotify:playlist:3i5IZIWpaC2QHIWVVGy7rg"
+    },
+    {
+      "playedAt": "2026-12-03T22:12:30.275Z",
+      "trackId": "0Pg0frSTti7d8Ck1OmOYkz",
+      "name": "#20",
+      "artists": [
+        "Aphex Twin"
+      ],
+      "album": "Selected Ambient Works Volume II",
+      "albumId": "2SZZihZiCsFo87NKxDfxlH",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e028155dc4dae262f31d39d8296",
+      "durationMs": 255333,
+      "context": "spotify:album:2SZZihZiCsFo87NKxDfxlH"
+    },
+    {
+      "playedAt": "2026-12-03T22:18:35.142Z",
+      "trackId": "6r4zuPadShv4Y5EcdEvSPn",
+      "name": "English Dances, Set 1, Op. 27: No. 3, Mesto",
+      "artists": [
+        "Malcolm Arnold",
+        "London Philharmonic Orchestra"
+      ],
+      "album": "Arnold: Orchestral Works",
+      "albumId": "14TdSkc6IeNaxoT6xMKx4H",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02e22697d7b44d4c4c566914bd",
+      "durationMs": 208861,
+      "context": "spotify:playlist:0leNzPYlIbYdnkU436ICTt"
+    },
+    {
+      "playedAt": "2026-12-03T22:27:46.405Z",
+      "trackId": "6f1fCXsyEUvR3ztu2a3Ple",
+      "name": "Elsewhere",
+      "artists": [
+        "Aaron Parks"
+      ],
+      "album": "Arborescence",
+      "albumId": "0H2PGA1jUGuUQgxdW3Oyzn",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e024a172631c1284a161e73373b",
+      "durationMs": 424333,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
+    },
+    {
+      "playedAt": "2026-12-03T22:32:41.380Z",
+      "trackId": "4ToeD7bGmiRDr8W99n5ETj",
+      "name": "For María José",
+      "artists": [
+        "Aaron Parks"
+      ],
+      "album": "By All Means",
+      "albumId": "0Bb8tnCWkiCrZFJ4BSXx9e",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0298ed63ef035ba53d5a6ab87e",
+      "durationMs": 294504,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
+    },
+    {
+      "playedAt": "2026-12-03T22:37:50.802Z",
+      "trackId": "57zh3ivLqu95lvkdW4zISx",
+      "name": "Parks Lope",
+      "artists": [
+        "Aaron Parks"
+      ],
+      "album": "By All Means",
+      "albumId": "0Bb8tnCWkiCrZFJ4BSXx9e",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0298ed63ef035ba53d5a6ab87e",
+      "durationMs": 308880,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
+    },
+    {
+      "playedAt": "2026-12-03T22:40:16.652Z",
+      "trackId": "2QtQcvmlrA6n4kXv3Ezaw9",
+      "name": "Fourteen Reveries: 9",
+      "artists": [
+        "Brad Mehldau"
+      ],
+      "album": "Fantasy & Reveries",
+      "albumId": "5IrPa6hiSEhB9zxzzLBLc2",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023d21984d1aa4fb7958496cc4",
+      "durationMs": 145400,
+      "context": "spotify:playlist:2OSwpY0bEqqwEoVOxO5Cwy"
+    },
+    {
+      "playedAt": "2026-12-03T22:55:02.027Z",
+      "trackId": "5wAeCI3UlhKvs0RSJKQd9l",
+      "name": "Kreyol",
+      "artists": [
+        "Preservation Hall Jazz Band"
+      ],
+      "album": "A Tuba to Cuba",
+      "albumId": "3eWQoEXNDLkfUadLYhdzEV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a6fda36950cce6653f8f9e3",
+      "durationMs": 223413,
+      "context": "spotify:album:3eWQoEXNDLkfUadLYhdzEV"
+    },
+    {
+      "playedAt": "2026-12-03T22:58:54.483Z",
+      "trackId": "3IjpEsEwgMfL25UhTU82ao",
+      "name": "El Manicero",
+      "artists": [
+        "Preservation Hall Jazz Band"
+      ],
+      "album": "A Tuba to Cuba",
+      "albumId": "3eWQoEXNDLkfUadLYhdzEV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a6fda36950cce6653f8f9e3",
+      "durationMs": 232426,
+      "context": "spotify:album:3eWQoEXNDLkfUadLYhdzEV"
+    },
+    {
+      "playedAt": "2026-12-03T23:04:02.586Z",
+      "trackId": "5wAeCI3UlhKvs0RSJKQd9l",
+      "name": "Kreyol",
+      "artists": [
+        "Preservation Hall Jazz Band"
+      ],
+      "album": "A Tuba to Cuba",
+      "albumId": "3eWQoEXNDLkfUadLYhdzEV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a6fda36950cce6653f8f9e3",
+      "durationMs": 223413,
+      "context": "spotify:album:3eWQoEXNDLkfUadLYhdzEV"
+    },
+    {
+      "playedAt": "2026-12-04T16:25:46.870Z",
+      "trackId": "3GAmFW8oM7Bq6fFDOVCfwy",
+      "name": "Song for My Father",
+      "artists": [
+        "Louis Hayes",
+        "Gregory Porter"
+      ],
+      "album": "Serenade for Horace",
+      "albumId": "4ZFQi5hPz7HwkZTwmt1g2x",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02cfa53b4e96f53dc5d79e31a2",
+      "durationMs": 351373,
+      "context": "spotify:album:4ZFQi5hPz7HwkZTwmt1g2x"
+    },
+    {
+      "playedAt": "2026-12-04T19:26:28.904Z",
+      "trackId": "77tp0IKiUvoBZqIUyszSum",
+      "name": "Keep Your Head Up",
+      "artists": [
+        "Preservation Hall Jazz Band",
+        "Eme Alfonso"
+      ],
+      "album": "A Tuba to Cuba",
+      "albumId": "3eWQoEXNDLkfUadLYhdzEV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a6fda36950cce6653f8f9e3",
+      "durationMs": 285346,
+      "context": "spotify:album:3eWQoEXNDLkfUadLYhdzEV"
+    },
+    {
+      "playedAt": "2026-12-05T01:16:36.526Z",
+      "trackId": "48Fqye458IVWcAj15mzuu7",
+      "name": "Corazón",
+      "artists": [
+        "Preservation Hall Jazz Band"
+      ],
+      "album": "A Tuba to Cuba",
+      "albumId": "3eWQoEXNDLkfUadLYhdzEV",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e029a6fda36950cce6653f8f9e3",
+      "durationMs": 198093,
+      "context": "spotify:album:3eWQoEXNDLkfUadLYhdzEV"
+    },
+    {
+      "playedAt": "2026-12-05T01:19:40.197Z",
+      "trackId": "4N5hYVvwSBXowJ6zYB63xX",
+      "name": "Sugar Rum Cherry (Dance of the Sugar-Plum Fairy)",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Nutcracker Suite (Expanded Edition)",
+      "albumId": "6QHkNHDNvVkR3G8CDvF1Ug",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
+      "durationMs": 183973,
+      "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
+    },
+    {
+      "playedAt": "2026-12-05T01:21:32.656Z",
+      "trackId": "3mc1L6SmZQfwBPUg4tn96r",
+      "name": "Entr'acte",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Nutcracker Suite (Expanded Edition)",
+      "albumId": "6QHkNHDNvVkR3G8CDvF1Ug",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
+      "durationMs": 112520,
+      "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
+    },
+    {
+      "playedAt": "2026-12-05T01:24:21.123Z",
+      "trackId": "5j5AfdELa9dsBkNKVz61k2",
+      "name": "The Volga Vouty (Russian Dance)",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Nutcracker Suite (Expanded Edition)",
+      "albumId": "6QHkNHDNvVkR3G8CDvF1Ug",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
+      "durationMs": 168466,
+      "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
+    },
+    {
+      "playedAt": "2026-12-05T01:27:09.183Z",
+      "trackId": "2ct9OKdeF2Cso6L29ApxGI",
+      "name": "Chinoiserie (Chinese Dance)",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Nutcracker Suite (Expanded Edition)",
+      "albumId": "6QHkNHDNvVkR3G8CDvF1Ug",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
+      "durationMs": 168066,
+      "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
+    },
+    {
+      "playedAt": "2026-12-05T01:31:14.982Z",
+      "trackId": "31TR8MbaYZ2COZxcYKym9b",
+      "name": "Dance of the Floreadores (Waltz of the Flowers)",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Nutcracker Suite (Expanded Edition)",
+      "albumId": "6QHkNHDNvVkR3G8CDvF1Ug",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
+      "durationMs": 245760,
+      "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
     }
   ]
 }
