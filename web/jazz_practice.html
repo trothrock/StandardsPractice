@@ -111,6 +111,7 @@
   .btn-fail:hover { background: rgba(201,168,76,0.2); }
   .btn-action { background: transparent; border-color: var(--border2); color: var(--text2); }
   .btn-action:hover { border-color: var(--gold); color: var(--gold); }
+  .btn-action.on { border-color: var(--gold); color: var(--gold); }
   .btn-action:disabled { opacity: 0.4; cursor: default; border-color: var(--border2); color: var(--text2); }
   .btn-primary { background: var(--gold-dim); border: 1px solid rgba(201,168,76,0.3); color: var(--gold2); font-size: 12px; font-family: 'IBM Plex Sans', sans-serif; padding: 5px 14px; border-radius: var(--radius); cursor: pointer; transition: all 0.15s; }
   .btn-primary:hover { background: rgba(201,168,76,0.2); }
@@ -472,6 +473,18 @@
   .timeline-dot.red { background: var(--red); }
   .timeline-dot.blue { background: var(--blue); }
   .timeline-dot.dim { background: var(--text3); }
+  .hist-head { cursor: pointer; user-select: none; }
+  .hist-head:hover { background: var(--bg3); }
+  .hist-head h2 { display: flex; align-items: center; gap: 8px; }
+  .hist-chev { display: inline-block; font-size: 9px; color: var(--text3); transition: transform 0.15s; }
+  .hist-group.open .hist-chev { transform: rotate(90deg); }
+  .hist-summary { display: flex; flex-wrap: wrap; gap: 6px 16px; padding: 12px 20px; font-size: 12px; color: var(--text2); }
+  .hist-summary .hist-stat { display: inline-flex; align-items: center; gap: 6px; }
+  .hist-summary .hist-stat b { color: var(--text); font-weight: 500; }
+  .hist-summary .timeline-dot { margin-top: 0; }
+  .hist-group .hist-entries { display: none; border-top: 1px solid var(--border); }
+  .hist-group.open .hist-entries { display: block; }
+  .hist-group:not(.open) .section-head { border-bottom: none; }
   .timeline-label { font-size: 13px; color: var(--text); }
   .timeline-meta { font-size: 11px; color: var(--text3); font-family: 'IBM Plex Mono', monospace; margin-top: 2px; }
   .detail-header { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px 24px; margin-bottom: 20px; }
@@ -3785,8 +3798,46 @@ function renderActivity() {
       const menu = entry.type==='practice_time' ? `<button class="btn-dots" style="margin-left:auto" onclick="openTimeMenu(event,${entry.ts})">···</button>` : '';
       return `<div class="timeline-entry"><div class="timeline-dot ${dot}"></div><div><div class="timeline-label">${detail} — <span style="color:var(--text2)">${label}</span></div><div class="timeline-meta">${period==='day'?timeStr:dateStr+' · '+timeStr}</div></div>${menu}</div>`;
     }).join('');
-    return `<div class="section"><div class="section-head"><h2>${key}</h2><span class="count">${seen.get(key).length}</span></div>${entries}</div>`;
+    const list = seen.get(key), gid = `${period}|${key}`, open = historyOpen.has(gid);
+    return `<div class="section hist-group${open?' open':''}" data-gid="${escHTML(gid)}">`
+      + `<div class="section-head hist-head" onclick="toggleHistoryGroup(this)" role="button" aria-expanded="${open}"><h2><span class="hist-chev">▶</span>${key}</h2><span class="count">${list.length} ${list.length===1?'activity':'activities'}</span></div>`
+      + historySummary(list)
+      + `<div class="hist-entries">${entries}</div></div>`;
   }).join('');
+}
+// History periods start collapsed to a summary; the ones opened stay open across re-renders.
+const historyOpen = new Set();
+function toggleHistoryGroup(head) {
+  const group = head.closest('.hist-group'), gid = group.dataset.gid;
+  const open = group.classList.toggle('open');
+  head.setAttribute('aria-expanded', open);
+  if(open) historyOpen.add(gid); else historyOpen.delete(gid);
+}
+// [category, dot, label, types]
+const HISTORY_SUMMARY_CATS = [
+  ['practiced','gold','practiced',['practiced','repertoire_practiced','voicing_session','practice_time']],
+  ['reviewed','green','reviewed',['review','key_review','repertoire_reviewed','repertoire_deferred','voicing_reviewed','voicing_practiced','voicing_deferred','vocab_practiced','vocab_deferred']],
+  ['leveled','green','leveled up',['learned','voicing_level_up','vocab_level_up']],
+  ['started','blue','started',['started_learning','repertoire_start_reviewing']],
+  ['added','blue','added',['song_added','repertoire_added','concept_added','voicing_added','vocab_added']],
+  ['edited','dim','edited',['song_edited']],
+  ['removed','red','removed',['song_removed','stopped_learning','repertoire_removed','voicing_removed','vocab_removed']],
+];
+const HISTORY_CAT_OF = new Map(HISTORY_SUMMARY_CATS.flatMap(([cat,,,types]) => types.map(t => [t,cat])));
+// Total practice time, how many different items were touched, and a count per kind of activity
+function historySummary(list) {
+  const secs = list.filter(e=>e.type==='practice_time').reduce((s,e)=>s+(e.secs||0),0);
+  const items = new Set(list.map(e=>e.name||e.oldName).filter(Boolean)).size;
+  const counts = new Map();
+  list.forEach(e => { const c = HISTORY_CAT_OF.get(e.type) || 'other'; counts.set(c,(counts.get(c)||0)+1); });
+  const stats = [];
+  if(secs) stats.push(`<span class="hist-stat"><b>${formatMinutes(secs/60)}</b> practice time</span>`);
+  stats.push(`<span class="hist-stat"><b>${items}</b> ${items===1?'item':'items'}</span>`);
+  HISTORY_SUMMARY_CATS.forEach(([cat,dot,label]) => {
+    if(counts.get(cat)) stats.push(`<span class="hist-stat"><span class="timeline-dot ${dot}"></span><b>${counts.get(cat)}</b> ${label}</span>`);
+  });
+  if(counts.get('other')) stats.push(`<span class="hist-stat"><span class="timeline-dot dim"></span><b>${counts.get('other')}</b> other</span>`);
+  return `<div class="hist-summary">${stats.join('')}</div>`;
 }
 // Listening: Spotify plays saved by the local server, filtered to songs in the library.
 // Track titles are matched loosely — version suffixes ("- Remastered 1987"), parentheticals
@@ -3840,8 +3891,9 @@ function listenThumb(url, albumId, trackId) {
 // Records: db.records holds the albums to choose from, and db.albumOfWeek holds the current pick and
 // its week for each era. The first draw of each Monday-start week picks at random among the era's
 // albums without a featuredWeek. Once all have one they're cleared to start over, avoiding a repeat
-// of last week. A jazz album's era is set by its year, a classical album's by when its oldest composer
-// was born. An album without that belongs to neither era, so it waits until it's added.
+// of last week. An album marked Keep stays through the next week instead. A jazz album's era is set
+// by its year, a classical album's by when its oldest composer was born, unless it was added under the
+// Contemporary filter (filedEra). An album without either belongs to neither era, so it waits until it's added.
 let albumPlays = null;
 let weekPlaylist = null; // the server's Spotify playlist of this week's albums, once it exists
 let albumSearch = { open:false, q:'', results:null, error:null, searching:false };
@@ -3862,6 +3914,8 @@ function oldestComposerBorn(album) {
 function recordEra(album) {
   if(!album) return null;
   if(isClassical(album)) {
+    // Added while the Contemporary filter was on, so filed there whatever its composers
+    if(album.filedEra==='classical-contemporary') return album.filedEra;
     const born = oldestComposerBorn(album);
     return born ? (born < 1900 ? 'classical-classic' : 'classical-contemporary') : null;
   }
@@ -3891,6 +3945,13 @@ function currentAlbumOfWeek(db, era, exclude) {
   const week = weekStartInt(todayInt()), records = (db.records||[]).filter(a => recordEra(a)===era), cur = db.albumOfWeek?.[era];
   const album = cur && records.find(a => a.albumId===cur.albumId);
   if(album && cur.weekStart >= week) return album;
+  // A kept album stays for one more week; it can be kept again from there
+  if(album && cur.keep) {
+    album.featuredWeek = week;
+    db.albumOfWeek = { ...db.albumOfWeek, [era]:{ albumId:album.albumId, weekStart:week } };
+    saveDB(db);
+    return album;
+  }
   if(!records.length) {
     if(cur) { db.albumOfWeek = { ...db.albumOfWeek, [era]:null }; saveDB(db); }
     return null;
@@ -4013,6 +4074,14 @@ function setRecordsGenre(genre) {
   albumSearch = { open:false, q:'', results:null, error:null, searching:false };
   drawRecords();
 }
+// Classical albums can be narrowed to one era: composers born before 1900, or in 1900 or later
+const CLASSICAL_FILTERS = [['all','All',null],['classic','Classical','classical-classic'],['contemporary','Contemporary','classical-contemporary']];
+function setClassicalFilter(filter) {
+  const db = getDB();
+  db.recordsClassicalFilter = filter;
+  saveDB(db);
+  drawRecords();
+}
 function setRecordsView(view) {
   const db = getDB();
   db.recordsView = view;
@@ -4027,7 +4096,9 @@ function albumOfWeekHTML(db) {
     const art = cur.albumImage ? `<img class="album-feature-art" src="${escHTML(cur.albumImage)}" alt="">` : '<div class="album-feature-art"></div>';
     const canSkip = db.records.filter(a => recordEra(a)===era).length > 1;
     const skip = canSkip ? `<button class="btn-action" title="Pick a different ${noun} album this week" onclick="skipAlbumOfWeek('${era}')">Skip</button>` : '';
-    return `<div class="album-feature"><a class="listen-thumb-link" href="spotify:album:${escHTML(cur.albumId)}" title="Open in Spotify">${art}</a><div style="flex:1;min-width:0"><div class="album-feature-era">${label}</div><div class="album-feature-title album-link" onclick="showAlbumDetail('${escHTML(cur.albumId)}')">${escHTML(cur.album)}</div><div class="album-feature-meta">${albumMeta(cur, true)}</div>${skip?`<div class="album-feature-foot">${skip}</div>`:''}</div></div>`;
+    const kept = !!db.albumOfWeek?.[era]?.keep;
+    const keep = `<button class="btn-action${kept?' on':''}" aria-pressed="${kept}" title="${kept?'Kept for next week too. Click to let it rotate out':'Keep this album in the rotation for another week'}" onclick="toggleKeepAlbumOfWeek('${era}')">${kept?'Kept':'Keep'}</button>`;
+    return `<div class="album-feature"><a class="listen-thumb-link" href="spotify:album:${escHTML(cur.albumId)}" title="Open in Spotify">${art}</a><div style="flex:1;min-width:0"><div class="album-feature-era">${label}</div><div class="album-feature-title album-link" onclick="showAlbumDetail('${escHTML(cur.albumId)}')">${escHTML(cur.album)}</div><div class="album-feature-meta">${albumMeta(cur, true)}</div><div class="album-feature-foot">${keep}${skip}</div></div></div>`;
   });
   const pair = cards => `<div class="album-week-pair">${cards.join('')}</div>`;
   const pl = weekPlaylist?.weekStart===weekStartInt(todayInt()) ? weekPlaylist : null;
@@ -4074,25 +4145,32 @@ function ownsRecord(db, a) {
 function recordsHTML(db) {
   const genre = db.recordsGenre==='classical' ? 'classical' : 'jazz', classical = genre==='classical';
   const current = new Set(RECORD_ERAS.map(([era]) => currentAlbumOfWeek(db, era)));
-  const records = (db.records || []).filter(a => recordGenre(a)===genre);
+  const allRecords = (db.records || []).filter(a => recordGenre(a)===genre);
+  const filter = classical && CLASSICAL_FILTERS.find(([f]) => f===db.recordsClassicalFilter) || CLASSICAL_FILTERS[0];
+  const records = filter[2] ? allRecords.filter(a => recordEra(a)===filter[2]) : allRecords;
   const sort = db.recordsSort || 'year';
+  const filterToggle = classical && allRecords.length ? `<div class="kw-toggle">${CLASSICAL_FILTERS.map(([f,l]) => `<button class="${f===filter[0]?'sel':''}" title="${f==='all'?'Show all classical albums':`Show only ${l.toLowerCase()} albums`}" onclick="setClassicalFilter('${f}')">${l}</button>`).join('')}</div>` : '';
   const genreTabs = `<div class="kw-toggle records-genre">${RECORD_GENRES.map(([g,l]) => `<button class="${g===genre?'sel':''}" onclick="setRecordsGenre('${g}')">${l}</button>`).join('')}</div>`;
   const sortToggle = !classical && records.length > 1 ? `<div class="kw-toggle">${RECORD_SORTS.map(([m,l]) => `<button class="${m===sort?'sel':''}" title="Sort by ${l.toLowerCase()}" onclick="setRecordsSort('${m}')">${l}</button>`).join('')}</div>` : '';
   const view = db.recordsView==='list' ? 'list' : 'grid';
-  const viewToggle = records.length > 1 ? `<div class="kw-toggle">${RECORD_VIEWS.map(([m,l]) => `<button class="${m===view?'sel':''}" title="Show as a ${l.toLowerCase()}" onclick="setRecordsView('${m}')">${l}</button>`).join('')}</div>` : '';
+  const viewToggle = allRecords.length > 1 ? `<div class="kw-toggle">${RECORD_VIEWS.map(([m,l]) => `<button class="${m===view?'sel':''}" title="Show as a ${l.toLowerCase()}" onclick="setRecordsView('${m}')">${l}</button>`).join('')}</div>` : '';
   const whenFor = a => current.has(a) ? 'This week' : a.featuredWeek ? `Featured ${formatIntDate(a.featuredWeek)}` : '';
   const sorted = classical ? sortedClassical(records) : sortedRecords(records, sort);
-  const cells = view==='grid' && sorted.length ? `<div class="record-grid">${sorted.map(a => {
+  // Classical albums without a composer's birth year belong to neither era, so a filtered view
+  // still lists them, apart, until their composers are added
+  const unfiled = filter[2] ? sortedClassical(allRecords.filter(a => !recordEra(a))) : [];
+  const listHTML = list => view==='grid' ? (list.length ? `<div class="record-grid">${list.map(a => {
     const art = a.albumImage ? `<img class="record-cell-art" src="${escHTML(a.albumImage)}" alt="" loading="lazy">` : '<div class="record-cell-art"></div>';
     const when = whenFor(a);
     const owned = ownsRecord(db, a);
     return `<div class="record-cell"><div class="owned-wrap"><a class="listen-thumb-link" href="spotify:album:${escHTML(a.albumId)}" title="Open in Spotify">${art}</a>${owned?ownedBadge:''}</div><button class="focus-del" title="Remove album" aria-label="Remove album" onclick="removeRecord('${escHTML(a.albumId)}')">&times;</button><div class="record-cell-title album-link" title="${escHTML(a.album)}" onclick="showAlbumDetail('${escHTML(a.albumId)}')">${escHTML(a.album)}</div><div class="record-cell-meta">${albumMeta(a, true)}</div>${when?`<div class="record-cell-when${current.has(a)?' current':''}">${when}</div>`:''}</div>`;
-  }).join('')}</div>` : '';
-  const rows = view==='grid' ? cells : sorted.map(a => {
+  }).join('')}</div>` : '') : list.map(a => {
     const when = whenFor(a);
     const thumb = ownsRecord(db, a) ? `<div class="owned-wrap small">${listenThumb(a.albumImage, a.albumId)}${ownedBadge}</div>` : listenThumb(a.albumImage, a.albumId);
     return `<div class="song-row">${thumb}<div style="flex:1;min-width:0"><div class="song-name album-link" onclick="showAlbumDetail('${escHTML(a.albumId)}')">${escHTML(a.album)}</div><div style="font-size:11px;color:var(--text3);font-family:'IBM Plex Mono',monospace">${albumMeta(a, true)}</div></div>${when?`<span class="key-stat">${when}</span>`:''}<button class="focus-del" title="Remove album" aria-label="Remove album" onclick="removeRecord('${escHTML(a.albumId)}')">&times;</button></div>`;
   }).join('');
+  const unfiledHTML = unfiled.length ? `<div class="album-feature-era" style="padding:16px 20px 0">NEEDS COMPOSERS · open an album and add its composers to file it under an era</div>${listHTML(unfiled)}` : '';
+  const rows = listHTML(sorted) + unfiledHTML;
   const s = albumSearch;
   let results = '';
   if(s.searching) results = '<div class="empty">Searching…</div>';
@@ -4105,7 +4183,7 @@ function recordsHTML(db) {
   const form = s.open ? `<div class="rec-add-form"><div style="display:flex;gap:8px"><input class="focus-input" id="album-add-q" placeholder="Search Spotify, or paste an album link" value="${escHTML(s.q)}" onkeydown="if(event.key==='Enter')searchRecords();else if(event.key==='Escape')toggleRecordSearch()"><button class="btn-action" onclick="searchRecords()">Search</button><button class="btn-action" onclick="toggleRecordSearch()">Close</button></div><div id="album-add-results">${results}</div></div>` : '';
   const heading = classical ? 'Classical albums' : 'Jazz albums';
   const sortNote = classical && records.length > 1 ? '<span class="count">by composer</span>' : '';
-  return `${genreTabs}<div class="section"><div class="section-head"><h2>${heading}</h2><div style="display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px">${records.length?`<span class="count">${records.length} album${records.length===1?'':'s'}</span>`:''}${sortNote}${sortToggle}${viewToggle}<button class="btn-action poi-add-btn" title="Add an album" aria-label="Add an album" onclick="toggleRecordSearch()">+</button></div></div>${form}${rows || (s.open ? '' : '<div class="empty">No albums yet.</div>')}</div>`;
+  return `${genreTabs}<div class="section"><div class="section-head"><h2>${heading}</h2><div style="display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px">${records.length?`<span class="count">${records.length} album${records.length===1?'':'s'}</span>`:''}${sortNote}${filterToggle}${sortToggle}${viewToggle}<button class="btn-action poi-add-btn" title="Add an album" aria-label="Add an album" onclick="toggleRecordSearch()">+</button></div></div>${form}${rows || (s.open ? '' : `<div class="empty">${allRecords.length ? `No ${filter[1].toLowerCase()} albums yet.` : 'No albums yet.'}</div>`)}</div>`;
 }
 // The card lives on the Listening tab, the list on the Records tab and the details on the album's
 // page, and a change to one can affect the others. The card's slot only exists once the Listening
@@ -4143,9 +4221,11 @@ function addRecord(i) {
   if(!a) return;
   if(!db.records) db.records = [];
   if(!db.records.some(x => x.albumId===a.albumId)) {
-    db.records.push(db.recordsGenre==='classical' ? { ...a, genre:'classical', composers:composersFromArtists(a.artists) } : { ...a });
+    const item = db.recordsGenre==='classical' ? { ...a, genre:'classical', composers:composersFromArtists(a.artists) } : { ...a };
+    if(isClassical(item) && db.recordsClassicalFilter==='contemporary') item.filedEra = 'classical-contemporary';
+    db.records.push(item);
     saveDB(db);
-    toast(`Added ${a.album}`);
+    toast(isClassical(item) && !recordEra(item) ? `Added ${a.album}. Open it and add its composers to file it under an era.` : `Added ${a.album}`);
   }
   closeRecordSearch();
 }
@@ -4204,6 +4284,14 @@ function skipAlbumOfWeek(era) {
   delete cur.featuredWeek;
   db.albumOfWeek[era] = null;
   currentAlbumOfWeek(db, era, cur.albumId);
+  drawRecords();
+}
+// Keeping an album holds it in its era's slot through next week instead of drawing a new one
+function toggleKeepAlbumOfWeek(era) {
+  const db = getDB(), slot = currentAlbumOfWeek(db, era) && db.albumOfWeek?.[era];
+  if(!slot) return;
+  if(slot.keep) delete slot.keep; else slot.keep = true;
+  saveDB(db);
   drawRecords();
 }
 // Choosing an album puts it in its era's slot for the rest of the week. The album it replaces
