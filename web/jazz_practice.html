@@ -1786,9 +1786,19 @@ function sessionUnlockAudio() {
     if(sessionAudio.state === 'suspended') sessionAudio.resume();
   } catch(e) {}
 }
-document.addEventListener('click', () => { if(sessionAudio || (loadDB()||{}).session) sessionUnlockAudio(); }, true);
+// Any click or key opens it, so a page reloaded mid-session can still chime once it's been touched.
+['pointerdown','keydown','click'].forEach(ev => document.addEventListener(ev, sessionUnlockAudio, true));
+// The context can be suspended again (tab in the background, device sleep): resume it and play once it runs.
 function sessionChime(soft) {
+  if(!sessionAudio) sessionUnlockAudio();
   if(!sessionAudio) return;
+  if(sessionAudio.state !== 'running') {
+    sessionAudio.resume().then(() => { if(sessionAudio.state === 'running') sessionChimeNotes(soft); }).catch(() => {});
+    return;
+  }
+  sessionChimeNotes(soft);
+}
+function sessionChimeNotes(soft) {
   const notes = soft ? [880] : [659.25, 830.61, 987.77];   // E5 G#5 B5
   const t0 = sessionAudio.currentTime + 0.02;
   notes.forEach((f, i) => {
@@ -2078,7 +2088,9 @@ setInterval(() => {
       if(d.session) sessionChime(true);
       renderToday(); renderSessionPrompt(d); return;
     }
-    if(!s.alerted && !s.prompt && sessionBlockMs(db) >= s.targetMs) {
+    // Every open tab runs this; one that can't make sound waits a few seconds so a tab that can claims the chime.
+    const grace = sessionAudio && sessionAudio.state === 'running' ? 0 : 4000;
+    if(!s.alerted && !s.prompt && sessionBlockMs(db) >= s.targetMs + grace) {
       s.alerted = true; s.prompt = true;
       saveDB(db); sessionChime(false); renderSessionPrompt(db);
     }
