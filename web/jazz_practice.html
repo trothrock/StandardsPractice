@@ -1914,7 +1914,10 @@ function agendaRowParts(db, row) {
     }
     case 'learn': {
       const sg = db.songs[name];
+      if(!sg) break;
       parts.open = `showSongDetail(${jsArg(name)})`;
+      // Already marked (the row stays in the agenda after its block): say so instead of offering it again.
+      if(sg.status !== 'learning') { parts.meta = sg.learnedDate===tod ? 'Marked as level 2 today' : `Level ${sg.currentLevel}`; break; }
       const blocker = learningBlocker(db, sg);
       parts.action = blocker ? `<span class="agenda-hint" title="${escHTML(blocker)}">Level 2 after ${LEARNING_MIN_DAYS} days + exit criteria</span>` : `<button class="btn-primary" onclick="markLearned(${jsArg(name)})">Mark as level 2</button>`;
       parts.extra = `<div class="learning-wrap agenda-learning">${learningDaysHTML(db, sg)}${learningChecklistHTML(db, sg, name.replace(/\\/g,'\\\\').replace(/'/g,"\\'"))}</div>`;

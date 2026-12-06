@@ -4648,10 +4648,10 @@
     "Song for My Father": {
       "name": "Song for My Father",
       "baseLevel": 0,
-      "currentLevel": 0,
-      "status": "learning",
-      "intervalIdx": -1,
-      "learnedDate": null,
+      "currentLevel": 2,
+      "status": "active",
+      "intervalIdx": 0,
+      "learnedDate": 20261206,
       "reviews": [],
       "sortSeed": 0.6535325241410506,
       "composer": "Horace Silver",
@@ -4678,6 +4678,12 @@
       ],
       "pointsOfInterest": [
         {
+          "trackId": "20Arth4iD9C2rPfntzzHcD",
+          "album": "Goodies",
+          "at": 98,
+          "text": "Wes Montgomery turnaround"
+        },
+        {
           "trackId": "1CDBaGlisZlOJzvx88lL8A",
           "album": "Song For My Father",
           "at": 390,
@@ -4693,7 +4699,8 @@
         "bass-track": true,
         "melody-rootless": true,
         "comping": true,
-        "substitutions": true
+        "substitutions": true,
+        "points": true
       },
       "practiceFocus": [
         {
@@ -4885,7 +4892,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 1,
+      "intervalIdx": 2,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -4902,6 +4909,12 @@
           "passed": false,
           "key": "Bb",
           "solo": 1
+        },
+        {
+          "date": 20261206,
+          "passed": true,
+          "key": "Bb",
+          "solo": 2
         }
       ],
       "sortSeed": 0.3964490508077809,
@@ -4913,8 +4926,7 @@
       "tags": [
         "Songbook",
         "Jam"
-      ],
-      "pinnedReviewDate": 20261206
+      ]
     },
     "Steeplechase": {
       "name": "Steeplechase",
@@ -5123,7 +5135,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 1,
+      "intervalIdx": 2,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -5141,6 +5153,12 @@
           "passed": false,
           "key": "Ebm",
           "solo": 1
+        },
+        {
+          "date": 20261206,
+          "passed": true,
+          "key": "Ebm",
+          "solo": 1
         }
       ],
       "sortSeed": 0.42038250619026074,
@@ -5152,8 +5170,7 @@
       "tags": [
         "Minor",
         "Odd meter"
-      ],
-      "pinnedReviewDate": 20261206
+      ]
     },
     "Take the A Train": {
       "name": "Take the A Train",
@@ -6055,7 +6072,7 @@
       "year": null
     }
   },
-  "currentNewSong": "Song for My Father",
+  "currentNewSong": null,
   "streak": 2,
   "lastPracticeDay": 20261206,
   "activity": [
@@ -10209,10 +10226,104 @@
       "date": 20261206,
       "type": "repertoire_practiced",
       "name": "Dorothy"
+    },
+    {
+      "ts": 1796564680368,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[4] Minor ii-V-I",
+      "secs": 629
+    },
+    {
+      "ts": 1796564680368,
+      "date": 20261206,
+      "type": "voicing_session",
+      "name": "[4] Minor ii-V-I"
+    },
+    {
+      "ts": 1796564680369,
+      "date": 20261206,
+      "type": "voicing_reviewed",
+      "name": "[4] Minor ii-V-I",
+      "familiarity": 0,
+      "bpm": 90
+    },
+    {
+      "ts": 1796565580913,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "Sonny Rollins whole tone sequence",
+      "secs": 881
+    },
+    {
+      "ts": 1796565580913,
+      "date": 20261206,
+      "type": "vocab_practiced",
+      "name": "Sonny Rollins whole tone sequence",
+      "familiarity": 0,
+      "bpm": 200
+    },
+    {
+      "ts": 1796566903775,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 1176
+    },
+    {
+      "ts": 1796566903775,
+      "date": 20261206,
+      "type": "practiced",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1796566905467,
+      "date": 20261206,
+      "type": "learned",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1796567578787,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Stella by Starlight",
+      "secs": 720,
+      "origSecs": 24
+    },
+    {
+      "ts": 1796567578787,
+      "date": 20261206,
+      "type": "review",
+      "name": "Stella by Starlight",
+      "passed": true,
+      "key": "Bb",
+      "solo": 2
+    },
+    {
+      "ts": 1796568607298,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Take Five",
+      "secs": 600,
+      "origSecs": 11
+    },
+    {
+      "ts": 1796568607299,
+      "date": 20261206,
+      "type": "review",
+      "name": "Take Five",
+      "passed": true,
+      "key": "Ebm",
+      "solo": 1
     }
   ],
   "extraReviewsToday": {
-    "date": 20260927,
+    "date": 20261206,
     "count": 1
   },
   "onboardingComplete": true,
@@ -10664,7 +10775,7 @@
       "familiarity": 0,
       "addedDate": 20261005,
       "sortSeed": 0.2878885489484496,
-      "lastPracticed": 20261205,
+      "lastPracticed": 20261206,
       "chords": [
         "B-7(♭5) · top F",
         "E7(♯9,♭13) · top G",
@@ -10676,16 +10787,20 @@
       },
       "targetTempo": 160,
       "lastTempo": {
-        "date": 20261205,
-        "bpm": 70
+        "date": 20261206,
+        "bpm": 90
       },
       "tempoLog": [
         {
           "date": 20261205,
           "bpm": 70
+        },
+        {
+          "date": 20261206,
+          "bpm": 90
         }
       ],
-      "pinnedDate": 20261206
+      "pinnedDate": 20261207
     },
     {
       "name": "[5] Minor ii-V-I",
@@ -11108,23 +11223,27 @@
       "familiarity": 0,
       "addedDate": 20261203,
       "sortSeed": 0.12176991614595678,
-      "lastPracticed": 20261205,
+      "lastPracticed": 20261206,
       "levelUp": {
         "target": 1,
         "cold": []
       },
       "targetTempo": 240,
       "lastTempo": {
-        "date": 20261205,
-        "bpm": 70
+        "date": 20261206,
+        "bpm": 200
       },
       "tempoLog": [
         {
           "date": 20261205,
           "bpm": 70
+        },
+        {
+          "date": 20261206,
+          "bpm": 200
         }
       ],
-      "pinnedDate": 20261206
+      "pinnedDate": 20261207
     }
   ],
   "keyCenters": {
@@ -16668,9 +16787,9 @@
     }
   },
   "lastSession": {
-    "date": 20261205,
-    "start": 1796472181582,
-    "end": 1796476981957,
+    "date": 20261206,
+    "start": 1796564051848,
+    "end": 1796568607300,
     "blocks": [
       {
         "id": "voicing",
@@ -16710,7 +16829,7 @@
       "Stella by Starlight",
       "Take Five"
     ],
-    "secs": 4064
+    "secs": 4157
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",
@@ -16735,67 +16854,12 @@
       "concepts"
     ]
   },
-  "sessionEnabled": true,
+  "sessionEnabled": false,
   "vacations": [
     {
       "start": 20261124,
       "end": 20261127
     }
   ],
-  "recordsClassicalFilter": "all",
-  "session": {
-    "start": 1796564051848,
-    "blocks": [
-      {
-        "id": "voicing",
-        "label": "Voicing warm-up",
-        "area": "voicing",
-        "mins": 10
-      },
-      {
-        "id": "language",
-        "label": "Language study",
-        "area": "vocab",
-        "mins": 10
-      },
-      {
-        "id": "learn",
-        "label": "New tune",
-        "area": "learn",
-        "mins": 20
-      },
-      {
-        "id": "review",
-        "label": "Tune review 1",
-        "area": "review",
-        "mins": 10
-      },
-      {
-        "id": "review",
-        "label": "Tune review 2",
-        "area": "review",
-        "mins": 10
-      }
-    ],
-    "idx": 0,
-    "used": [
-      "[4] Minor ii-V-I"
-    ],
-    "names": [
-      "[4] Minor ii-V-I"
-    ],
-    "paused": false,
-    "area": "voicing",
-    "name": "[4] Minor ii-V-I",
-    "targetMs": 600000,
-    "alerted": true,
-    "prompt": true
-  },
-  "timer": {
-    "area": "voicing",
-    "name": "[4] Minor ii-V-I",
-    "start": 1796564051848,
-    "runStart": 1796564051848,
-    "accMs": 0
-  }
+  "recordsClassicalFilter": "all"
 }
