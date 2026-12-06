@@ -16860,7 +16860,7 @@
       "concepts"
     ]
   },
-  "sessionEnabled": false,
+  "sessionEnabled": true,
   "vacations": [
     {
       "start": 20261124,

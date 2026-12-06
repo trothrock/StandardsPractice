@@ -3309,7 +3309,7 @@ function renderLibrary() {
   songs.sort((a,b)=>a.name.localeCompare(b.name));
   document.getElementById('library-sub').textContent = `All ${songs.length} standards`;
   if(q) songs = songs.filter(s=>s.name.toLowerCase().includes(q));
-  if(lf!=='') songs = songs.filter(s=>s.baseLevel==lf);
+  if(lf!=='') songs = songs.filter(s=>Math.min(s.currentLevel,3)==lf);   // the level its badge shows
   if(sf!=='') songs = songs.filter(s=>s.status===sf);
   if(tagf!=='') songs = songs.filter(s=>(s.tags||[]).includes(tagf));
   const lb = document.getElementById('library-body');
