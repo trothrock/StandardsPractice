@@ -2628,7 +2628,7 @@
       "name": "Invitation",
       "baseLevel": 0,
       "currentLevel": 0,
-      "status": "untouched",
+      "status": "learning",
       "intervalIdx": -1,
       "learnedDate": null,
       "reviews": [],
@@ -6072,7 +6072,7 @@
       "year": null
     }
   },
-  "currentNewSong": null,
+  "currentNewSong": "Invitation",
   "streak": 2,
   "lastPracticeDay": 20261206,
   "activity": [
@@ -10320,6 +10320,12 @@
       "passed": true,
       "key": "Ebm",
       "solo": 1
+    },
+    {
+      "ts": 1796569149446,
+      "date": 20261206,
+      "type": "started_learning",
+      "name": "Invitation"
     }
   ],
   "extraReviewsToday": {
