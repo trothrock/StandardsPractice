@@ -1895,6 +1895,65 @@
           "song": "Lady Bird"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-06"
+    },
+    {
+      "date": "2026-12-06",
+      "id": "2WJZ8Kxi5ogBH6E3QwzTSy",
+      "name": "Daily Standards – Dec 6, 2026",
+      "tracks": [
+        {
+          "trackId": "1CDBaGlisZlOJzvx88lL8A",
+          "name": "Song For My Father",
+          "artists": [
+            "Horace Silver"
+          ],
+          "song": "Song for My Father"
+        },
+        {
+          "trackId": "4qNr5muPYa66Vg633L27A8",
+          "name": "Steeplechase",
+          "artists": [
+            "Christian McBride",
+            "Roy Hargrove",
+            "Stephen Scott"
+          ],
+          "song": "Steeplechase"
+        },
+        {
+          "trackId": "1FGP7KqNANyPi10M3PkFtY",
+          "name": "Bags' Groove",
+          "artists": [
+            "Milt Jackson"
+          ],
+          "song": "Bags' Groove"
+        },
+        {
+          "trackId": "5BxzqNLhwISk6IN5RZFkt8",
+          "name": "Blues For Alice",
+          "artists": [
+            "Charlie Parker"
+          ],
+          "song": "Blues for Alice"
+        },
+        {
+          "trackId": "3bT0UkPPSIZAAWZcro6QvP",
+          "name": "All Of You - Live At The London House, Chicago, 1958",
+          "artists": [
+            "Sarah Vaughan"
+          ],
+          "song": "All of You"
+        },
+        {
+          "trackId": "2zQl59dZMzwhrmeSBEgiXY",
+          "name": "Watermelon Man",
+          "artists": [
+            "Herbie Hancock"
+          ],
+          "song": "Watermelon Man"
+        }
+      ],
       "filled": true
     }
   ]

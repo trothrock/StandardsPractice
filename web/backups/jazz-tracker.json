@@ -4885,7 +4885,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 1,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -4896,6 +4896,12 @@
           "date": 20261015,
           "passed": true,
           "key": "Bb"
+        },
+        {
+          "date": 20261205,
+          "passed": false,
+          "key": "Bb",
+          "solo": 1
         }
       ],
       "sortSeed": 0.3964490508077809,
@@ -4907,7 +4913,8 @@
       "tags": [
         "Songbook",
         "Jam"
-      ]
+      ],
+      "pinnedReviewDate": 20261206
     },
     "Steeplechase": {
       "name": "Steeplechase",
@@ -5116,7 +5123,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 1,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -5126,6 +5133,12 @@
         {
           "date": 20261117,
           "passed": true,
+          "key": "Ebm",
+          "solo": 1
+        },
+        {
+          "date": 20261205,
+          "passed": false,
           "key": "Ebm",
           "solo": 1
         }
@@ -5139,7 +5152,8 @@
       "tags": [
         "Minor",
         "Odd meter"
-      ]
+      ],
+      "pinnedReviewDate": 20261206
     },
     "Take the A Train": {
       "name": "Take the A Train",
@@ -10119,6 +10133,54 @@
       "name": "Sonny Rollins whole tone sequence",
       "familiarity": 0,
       "bpm": 70
+    },
+    {
+      "ts": 1796474661961,
+      "date": 20261205,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Song for My Father",
+      "secs": 733
+    },
+    {
+      "ts": 1796474661963,
+      "date": 20261205,
+      "type": "practiced",
+      "name": "Song for My Father"
+    },
+    {
+      "ts": 1796475661996,
+      "date": 20261205,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Stella by Starlight",
+      "secs": 653
+    },
+    {
+      "ts": 1796475661996,
+      "date": 20261205,
+      "type": "review",
+      "name": "Stella by Starlight",
+      "passed": false,
+      "key": "Bb",
+      "solo": 1
+    },
+    {
+      "ts": 1796476981954,
+      "date": 20261205,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Take Five",
+      "secs": 1302
+    },
+    {
+      "ts": 1796476981954,
+      "date": 20261205,
+      "type": "review",
+      "name": "Take Five",
+      "passed": false,
+      "key": "Ebm",
+      "solo": 1
     }
   ],
   "extraReviewsToday": {
@@ -16578,9 +16640,9 @@
     }
   },
   "lastSession": {
-    "date": 20261203,
-    "start": 1796300557535,
-    "end": 1796304157995,
+    "date": 20261205,
+    "start": 1796472181582,
+    "end": 1796476981957,
     "blocks": [
       {
         "id": "voicing",
@@ -16614,13 +16676,13 @@
       }
     ],
     "names": [
-      "[4] Major ii-V-I",
-      "5-7-9-11 climb on ii",
+      "[4] Minor ii-V-I",
+      "Sonny Rollins whole tone sequence",
       "Song for My Father",
-      "Yardbird Suite",
-      "I'll Remember April"
+      "Stella by Starlight",
+      "Take Five"
     ],
-    "secs": 2798
+    "secs": 4064
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",
@@ -16652,64 +16714,5 @@
       "end": 20261127
     }
   ],
-  "recordsClassicalFilter": "all",
-  "session": {
-    "start": 1796472181582,
-    "blocks": [
-      {
-        "id": "voicing",
-        "label": "Voicing warm-up",
-        "area": "voicing",
-        "mins": 10
-      },
-      {
-        "id": "language",
-        "label": "Language study",
-        "area": "vocab",
-        "mins": 10
-      },
-      {
-        "id": "learn",
-        "label": "New tune",
-        "area": "learn",
-        "mins": 20
-      },
-      {
-        "id": "review",
-        "label": "Tune review 1",
-        "area": "review",
-        "mins": 10
-      },
-      {
-        "id": "review",
-        "label": "Tune review 2",
-        "area": "review",
-        "mins": 10
-      }
-    ],
-    "idx": 2,
-    "used": [
-      "[4] Minor ii-V-I",
-      "Sonny Rollins whole tone sequence",
-      "Song for My Father"
-    ],
-    "names": [
-      "[4] Minor ii-V-I",
-      "Sonny Rollins whole tone sequence",
-      "Song for My Father"
-    ],
-    "paused": true,
-    "area": "learn",
-    "name": "Song for My Father",
-    "targetMs": 1200000,
-    "alerted": false,
-    "prompt": false
-  },
-  "timer": {
-    "area": "learn",
-    "name": "Song for My Father",
-    "start": 1796473557582,
-    "runStart": null,
-    "accMs": 1969
-  }
+  "recordsClassicalFilter": "all"
 }

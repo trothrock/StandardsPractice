@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-05",
+  "lastSyncDate": "2026-12-06",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11103,6 +11103,110 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
       "durationMs": 245760,
       "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
+    },
+    {
+      "playedAt": "2026-12-05T03:22:49.777Z",
+      "trackId": "5PknaMcCmlvdi0jOZQU88M",
+      "name": "Arabesque Cookie (Arabian Dance)",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Nutcracker Suite (Expanded Edition)",
+      "albumId": "6QHkNHDNvVkR3G8CDvF1Ug",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02d7699c619e0bf11de6f0a639",
+      "durationMs": 347253,
+      "context": "spotify:album:6QHkNHDNvVkR3G8CDvF1Ug"
+    },
+    {
+      "playedAt": "2026-12-05T12:43:29.056Z",
+      "trackId": "20Arth4iD9C2rPfntzzHcD",
+      "name": "Song For My Father",
+      "artists": [
+        "George Benson"
+      ],
+      "album": "Goodies",
+      "albumId": "2cW0MlQhy163FpGhbzKiB6",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e024741f780e2687728129ac45b",
+      "durationMs": 289706,
+      "context": null
+    },
+    {
+      "playedAt": "2026-12-05T14:48:05.210Z",
+      "trackId": "3SKKn2RJgtKoxX4t6S35VI",
+      "name": "Jingle Bells",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 142546,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-05T14:50:23.490Z",
+      "trackId": "4QFV8KtVhzDsDvNcH4sUkr",
+      "name": "Santa Claus Is Coming To Town",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 138306,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-05T14:53:19.356Z",
+      "trackId": "1ta7346unwX9mJOqbSB9wD",
+      "name": "Have Yourself A Merry Little Christmas",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 175840,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-05T14:56:51.415Z",
+      "trackId": "19NdiithlwC8EfytiHVk7a",
+      "name": "What Are You Doing New Year's Eve?",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 212106,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-05T14:59:47.434Z",
+      "trackId": "4ukUoXLuFzMixyZyabSGc4",
+      "name": "Sleigh Ride",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 175986,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-05T15:03:26.263Z",
+      "trackId": "4QFV8KtVhzDsDvNcH4sUkr",
+      "name": "Santa Claus Is Coming To Town",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 138306,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
     }
   ]
 }
