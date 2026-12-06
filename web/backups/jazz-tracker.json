@@ -6056,8 +6056,8 @@
     }
   },
   "currentNewSong": "Song for My Father",
-  "streak": 1,
-  "lastPracticeDay": 20261205,
+  "streak": 2,
+  "lastPracticeDay": 20261206,
   "activity": [
     {
       "ts": 1776634938073,
@@ -10181,6 +10181,34 @@
       "passed": false,
       "key": "Ebm",
       "solo": 1
+    },
+    {
+      "ts": 1796563195843,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "rep",
+      "name": "Basin Street Blues",
+      "secs": 386
+    },
+    {
+      "ts": 1796563195843,
+      "date": 20261206,
+      "type": "repertoire_practiced",
+      "name": "Basin Street Blues"
+    },
+    {
+      "ts": 1796564051848,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "rep",
+      "name": "Dorothy",
+      "secs": 740
+    },
+    {
+      "ts": 1796564051848,
+      "date": 20261206,
+      "type": "repertoire_practiced",
+      "name": "Dorothy"
     }
   ],
   "extraReviewsToday": {
@@ -10194,7 +10222,8 @@
       "composer": "Dr. John",
       "notes": null,
       "addedDate": 20260502,
-      "lastReviewed": 20260502
+      "lastReviewed": 20260502,
+      "pinnedDate": 20261206
     },
     {
       "name": "Me and the Blues",
@@ -10230,8 +10259,7 @@
           "text": "End of interlude m. 123",
           "done": false
         }
-      ],
-      "pinnedDate": 20261129
+      ]
     },
     {
       "name": "St. Louis Blues",
@@ -16714,5 +16742,60 @@
       "end": 20261127
     }
   ],
-  "recordsClassicalFilter": "all"
+  "recordsClassicalFilter": "all",
+  "session": {
+    "start": 1796564051848,
+    "blocks": [
+      {
+        "id": "voicing",
+        "label": "Voicing warm-up",
+        "area": "voicing",
+        "mins": 10
+      },
+      {
+        "id": "language",
+        "label": "Language study",
+        "area": "vocab",
+        "mins": 10
+      },
+      {
+        "id": "learn",
+        "label": "New tune",
+        "area": "learn",
+        "mins": 20
+      },
+      {
+        "id": "review",
+        "label": "Tune review 1",
+        "area": "review",
+        "mins": 10
+      },
+      {
+        "id": "review",
+        "label": "Tune review 2",
+        "area": "review",
+        "mins": 10
+      }
+    ],
+    "idx": 0,
+    "used": [
+      "[4] Minor ii-V-I"
+    ],
+    "names": [
+      "[4] Minor ii-V-I"
+    ],
+    "paused": false,
+    "area": "voicing",
+    "name": "[4] Minor ii-V-I",
+    "targetMs": 600000,
+    "alerted": true,
+    "prompt": true
+  },
+  "timer": {
+    "area": "voicing",
+    "name": "[4] Minor ii-V-I",
+    "start": 1796564051848,
+    "runStart": 1796564051848,
+    "accMs": 0
+  }
 }
