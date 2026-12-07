@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-06",
+  "lastSyncDate": "2026-12-07",
   "playlists": [
     {
       "name": "Standards Practice",
@@ -398,6 +398,17 @@
           "albumId": "0qJouYyddOdURjJwggzzpD",
           "albumImage": "https://i.scdn.co/image/ab67616d00001e027e2a5094a361161a1c3cdcb2",
           "addedAt": "2026-12-02T12:56:32Z"
+        },
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "album": "Tetragon (Remastered 2026)",
+          "albumId": "01be4BGz2oEPFgZu15DHs5",
+          "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
+          "addedAt": "2026-12-06T15:10:44Z"
         }
       ]
     },

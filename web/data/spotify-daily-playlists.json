@@ -1954,6 +1954,65 @@
           "song": "Watermelon Man"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-07"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "4EjU8T83EUmfX0d7Ir9a6j",
+      "name": "Daily Standards – Dec 7, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "4edBxVVQL76ObsFj9ABbSX",
+          "name": "What Is This Thing Called Love - Single Version",
+          "artists": [
+            "Billie Holiday"
+          ],
+          "song": "What Is This Thing Called Love?"
+        },
+        {
+          "trackId": "1sce5VJvCOYYDAR9rp9KdG",
+          "name": "Stolen Moments",
+          "artists": [
+            "Oliver Nelson"
+          ],
+          "song": "Stolen Moments"
+        },
+        {
+          "trackId": "2zQl59dZMzwhrmeSBEgiXY",
+          "name": "Watermelon Man",
+          "artists": [
+            "Herbie Hancock"
+          ],
+          "song": "Watermelon Man"
+        },
+        {
+          "trackId": "5AodXZjIg8C6Trar4dTapB",
+          "name": "Corcovado",
+          "artists": [
+            "João Gilberto"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "0aWMVrwxPNYkKmFthzmpRi",
+          "name": "Blue in Green (feat. John Coltrane & Bill Evans)",
+          "artists": [
+            "Miles Davis",
+            "John Coltrane",
+            "Bill Evans"
+          ],
+          "song": "Blue in Green"
+        }
+      ],
       "filled": true
     }
   ]

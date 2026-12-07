@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-06",
+  "lastSyncDate": "2026-12-07",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11206,6 +11206,32 @@
       "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
       "durationMs": 138306,
+      "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-06T15:11:33.605Z",
+      "trackId": "68hnCdpGym1kHnDHnGvGG8",
+      "name": "Invitation - Remastered 2026",
+      "artists": [
+        "Joe Henderson"
+      ],
+      "album": "Tetragon (Remastered 2026)",
+      "albumId": "01be4BGz2oEPFgZu15DHs5",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
+      "durationMs": 376600,
+      "context": null
+    },
+    {
+      "playedAt": "2026-12-07T04:24:01.036Z",
+      "trackId": "1ta7346unwX9mJOqbSB9wD",
+      "name": "Have Yourself A Merry Little Christmas",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 175840,
       "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
     }
   ]
