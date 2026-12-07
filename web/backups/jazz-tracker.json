@@ -10326,6 +10326,22 @@
       "date": 20261206,
       "type": "started_learning",
       "name": "Invitation"
+    },
+    {
+      "ts": 1796612159215,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Bags' Groove",
+      "secs": 606
+    },
+    {
+      "ts": 1796612723537,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "review",
+      "name": "What Is This Thing Called Love?",
+      "secs": 549
     }
   ],
   "extraReviewsToday": {
@@ -16867,5 +16883,12 @@
       "end": 20261127
     }
   ],
-  "recordsClassicalFilter": "all"
+  "recordsClassicalFilter": "all",
+  "timer": {
+    "area": "review",
+    "name": "Watermelon Man",
+    "start": 1796612729508,
+    "runStart": 1796612729508,
+    "accMs": 0
+  }
 }
