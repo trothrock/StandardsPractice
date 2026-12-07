@@ -248,6 +248,8 @@
   .session-clock { font-family: 'IBM Plex Mono', monospace; font-size: 22px; color: var(--gold2); font-variant-numeric: tabular-nums; flex-shrink: 0; }
   .session-card.paused .session-clock { color: var(--text2); }
   .session-clock.over { color: #e07b6a; }
+  .session-prompt-live { font-size: 13px; color: var(--text2); margin-top: 6px; }
+  .session-prompt-live .session-clock { font-size: 13px; }
   .btn-session-play { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(201,168,76,0.5); background: var(--gold-dim); color: var(--gold2); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; flex-shrink: 0; transition: all 0.15s; }
   .btn-session-play:hover { background: rgba(201,168,76,0.25); }
   .btn-session-play svg { width: 16px; height: 16px; fill: currentColor; margin-left: 2px; }
@@ -1306,6 +1308,7 @@
   <div class="modal">
     <div class="modal-title" id="session-prompt-title"></div>
     <div class="session-prompt-sub" id="session-prompt-sub"></div>
+    <div class="session-prompt-live" id="session-prompt-live"></div>
     <div class="checkin-box" id="session-prompt-checkin" style="display:none"></div>
     <div class="modal-actions session-prompt-actions">
       <button class="btn-cancel" id="session-prompt-pause" onclick="sessionPromptPause()">Pause</button>
@@ -1777,40 +1780,55 @@ function sessionEnd() {
 }
 function sessionPromptPause() { sessionPause(); }
 
-// A soft three-note bell made with Web Audio — no sound files. Browsers only allow audio
-// after a click, so the context is opened on the play button and on any later click.
-let sessionAudio = null;
+// A soft three-note bell, synthesized once into a WAV clip — no sound files. Browsers only let a
+// page make sound after a click, and Safari also suspends a Web Audio context in a background tab
+// and won't let a timer resume it. An <audio> element that has played once during a click can be
+// played again later from a timer, so each clip is started silently on the first click or key.
+function sessionChimeWav(soft) {
+  const rate = 22050, notes = soft ? [880] : [659.25, 830.61, 987.77];   // E5 G#5 B5
+  const peak = soft ? 0.09 : 0.21, gap = 0.28, ring = 1.6;
+  const n = Math.ceil(rate * ((notes.length-1)*gap + ring + 0.05));
+  const buf = new ArrayBuffer(44 + n*2), v = new DataView(buf);
+  const str = (o, t) => { for(let i=0;i<t.length;i++) v.setUint8(o+i, t.charCodeAt(i)); };
+  str(0,'RIFF'); v.setUint32(4, 36+n*2, true); str(8,'WAVEfmt '); v.setUint32(16,16,true);
+  v.setUint16(20,1,true); v.setUint16(22,1,true); v.setUint32(24,rate,true); v.setUint32(28,rate*2,true);
+  v.setUint16(32,2,true); v.setUint16(34,16,true); str(36,'data'); v.setUint32(40,n*2,true);
+  for(let i=0;i<n;i++) {
+    const t = i/rate; let x = 0;
+    notes.forEach((f, k) => {
+      const dt = t - k*gap;
+      if(dt < 0 || dt > ring) return;
+      const env = dt < 0.02 ? dt/0.02 : Math.exp(-(dt-0.02) * 5.8);   // quick attack, bell-like decay
+      x += Math.sin(2*Math.PI*f*dt) * env * peak;
+    });
+    v.setInt16(44+i*2, Math.max(-1, Math.min(1, x)) * 32767, true);
+  }
+  return URL.createObjectURL(new Blob([buf], {type:'audio/wav'}));
+}
+const sessionChimes = {};   // soft/full → { el, ready }
+function sessionChimeEl(soft) {
+  const k = soft ? 'soft' : 'full';
+  if(!sessionChimes[k]) { const el = new Audio(sessionChimeWav(soft)); el.preload = 'auto'; sessionChimes[k] = { el, ready:false }; }
+  return sessionChimes[k];
+}
+function sessionChimeReady() { return !!(sessionChimes.full && sessionChimes.full.ready); }
+// Plays each clip once, muted, inside the click, which lets a timer play it later.
 function sessionUnlockAudio() {
-  try {
-    if(!sessionAudio) sessionAudio = new (window.AudioContext || window.webkitAudioContext)();
-    if(sessionAudio.state === 'suspended') sessionAudio.resume();
-  } catch(e) {}
+  [true, false].forEach(soft => {
+    const c = sessionChimeEl(soft);
+    if(c.ready || c.priming) return;
+    c.priming = true;
+    c.el.muted = true;
+    const p = c.el.play();
+    const done = ok => { c.el.pause(); c.el.currentTime = 0; c.el.muted = false; c.priming = false; if(ok) c.ready = true; };
+    if(p && p.then) p.then(() => done(true), () => done(false)); else done(true);
+  });
 }
 // Any click or key opens it, so a page reloaded mid-session can still chime once it's been touched.
-['pointerdown','keydown','click'].forEach(ev => document.addEventListener(ev, sessionUnlockAudio, true));
-// The context can be suspended again (tab in the background, device sleep): resume it and play once it runs.
+['pointerdown','keydown','click','touchend'].forEach(ev => document.addEventListener(ev, sessionUnlockAudio, true));
 function sessionChime(soft) {
-  if(!sessionAudio) sessionUnlockAudio();
-  if(!sessionAudio) return;
-  if(sessionAudio.state !== 'running') {
-    sessionAudio.resume().then(() => { if(sessionAudio.state === 'running') sessionChimeNotes(soft); }).catch(() => {});
-    return;
-  }
-  sessionChimeNotes(soft);
-}
-function sessionChimeNotes(soft) {
-  const notes = soft ? [880] : [659.25, 830.61, 987.77];   // E5 G#5 B5
-  const t0 = sessionAudio.currentTime + 0.02;
-  notes.forEach((f, i) => {
-    const o = sessionAudio.createOscillator(), g = sessionAudio.createGain();
-    o.type = 'sine'; o.frequency.value = f;
-    const t = t0 + i*0.28;
-    g.gain.setValueAtTime(0.0001, t);
-    g.gain.exponentialRampToValueAtTime(soft ? 0.09 : 0.21, t + 0.02);
-    g.gain.exponentialRampToValueAtTime(0.0001, t + 1.6);
-    o.connect(g).connect(sessionAudio.destination);
-    o.start(t); o.stop(t + 1.7);
-  });
+  const c = sessionChimeEl(soft);
+  try { c.el.muted = false; c.el.currentTime = 0; const p = c.el.play(); if(p && p.catch) p.catch(() => {}); } catch(e) {}
 }
 
 function sessionEnabled(db) { return db.sessionEnabled !== false; }
@@ -2014,6 +2032,10 @@ function renderSessionPrompt(db) {
   document.getElementById('session-prompt-sub').textContent = mode==='end'
     ? `${formatMinutes(ms/60000)} into ${block.label.toLowerCase()}`
     : next ? `Next up: ${next.label} · ${next.mins} min` : 'That was the last activity.';
+  // Time-up doesn't stop the block's timer: it keeps counting, and is logged, until a button here is pressed.
+  const live = document.getElementById('session-prompt-live');
+  live.style.display = mode==='time' && !s.paused ? '' : 'none';
+  live.innerHTML = mode==='time' && !s.paused ? `Still timing ${escHTML(s.name)} · <span class="session-clock over" data-session-clock>${sessionClockText(s, ms)}</span>` : '';
   const box = document.getElementById('session-prompt-checkin');
   let save = '', ready = true;
   if(kind==='checkin') {
@@ -2092,7 +2114,7 @@ setInterval(() => {
       renderToday(); renderSessionPrompt(d); return;
     }
     // Every open tab runs this; one that can't make sound waits a few seconds so a tab that can claims the chime.
-    const grace = sessionAudio && sessionAudio.state === 'running' ? 0 : 4000;
+    const grace = sessionChimeReady() ? 0 : 4000;
     if(!s.alerted && !s.prompt && sessionBlockMs(db) >= s.targetMs + grace) {
       s.alerted = true; s.prompt = true;
       saveDB(db); sessionChime(false); renderSessionPrompt(db);
@@ -7813,6 +7835,8 @@ setInterval(checkDayRollover, 60000);
 checkOnboarding();
 scheduleNotesSync();
 scheduleAutoBackup();
+// A page reloaded mid-session can't make sound until it's clicked, so the time-up chime would be silent.
+if((loadDB()||{}).session) setTimeout(() => { if(!sessionChimeReady()) toast('Click anywhere so the session chime can sound'); }, 800);
 </script>
 </body>
 </html>

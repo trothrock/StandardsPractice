@@ -10342,6 +10342,15 @@
       "area": "review",
       "name": "What Is This Thing Called Love?",
       "secs": 549
+    },
+    {
+      "ts": 1796614637388,
+      "date": 20261206,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Watermelon Man",
+      "secs": 1200,
+      "origSecs": 1908
     }
   ],
   "extraReviewsToday": {
@@ -16883,12 +16892,5 @@
       "end": 20261127
     }
   ],
-  "recordsClassicalFilter": "all",
-  "timer": {
-    "area": "review",
-    "name": "Watermelon Man",
-    "start": 1796612729508,
-    "runStart": 1796612729508,
-    "accMs": 0
-  }
+  "recordsClassicalFilter": "all"
 }
