@@ -2642,7 +2642,10 @@
         "Latin",
         "Minor",
         "Jam"
-      ]
+      ],
+      "learningSteps": {
+        "recording": true
+      }
     },
     "It Could Happen to You": {
       "name": "It Could Happen to You",
@@ -6073,8 +6076,8 @@
     }
   },
   "currentNewSong": "Invitation",
-  "streak": 2,
-  "lastPracticeDay": 20261206,
+  "streak": 3,
+  "lastPracticeDay": 20261207,
   "activity": [
     {
       "ts": 1776634938073,
@@ -10351,6 +10354,58 @@
       "name": "Watermelon Man",
       "secs": 1200,
       "origSecs": 1908
+    },
+    {
+      "ts": 1796648255503,
+      "date": 20261207,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[4] Minor ii-V-I",
+      "secs": 619
+    },
+    {
+      "ts": 1796648255504,
+      "date": 20261207,
+      "type": "voicing_session",
+      "name": "[4] Minor ii-V-I"
+    },
+    {
+      "ts": 1796648255504,
+      "date": 20261207,
+      "type": "voicing_reviewed",
+      "name": "[4] Minor ii-V-I",
+      "familiarity": 0,
+      "bpm": 120
+    },
+    {
+      "ts": 1796648911623,
+      "date": 20261207,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "Sonny Rollins whole tone sequence",
+      "secs": 656
+    },
+    {
+      "ts": 1796648911624,
+      "date": 20261207,
+      "type": "vocab_practiced",
+      "name": "Sonny Rollins whole tone sequence",
+      "familiarity": 0,
+      "bpm": 200
+    },
+    {
+      "ts": 1796650200920,
+      "date": 20261207,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Invitation",
+      "secs": 1155
+    },
+    {
+      "ts": 1796650200920,
+      "date": 20261207,
+      "type": "practiced",
+      "name": "Invitation"
     }
   ],
   "extraReviewsToday": {
@@ -10806,7 +10861,7 @@
       "familiarity": 0,
       "addedDate": 20261005,
       "sortSeed": 0.2878885489484496,
-      "lastPracticed": 20261206,
+      "lastPracticed": 20261207,
       "chords": [
         "B-7(♭5) · top F",
         "E7(♯9,♭13) · top G",
@@ -10818,8 +10873,8 @@
       },
       "targetTempo": 160,
       "lastTempo": {
-        "date": 20261206,
-        "bpm": 90
+        "date": 20261207,
+        "bpm": 120
       },
       "tempoLog": [
         {
@@ -10829,9 +10884,13 @@
         {
           "date": 20261206,
           "bpm": 90
+        },
+        {
+          "date": 20261207,
+          "bpm": 120
         }
       ],
-      "pinnedDate": 20261207
+      "pinnedDate": 20261208
     },
     {
       "name": "[5] Minor ii-V-I",
@@ -11254,14 +11313,14 @@
       "familiarity": 0,
       "addedDate": 20261203,
       "sortSeed": 0.12176991614595678,
-      "lastPracticed": 20261206,
+      "lastPracticed": 20261207,
       "levelUp": {
         "target": 1,
         "cold": []
       },
       "targetTempo": 240,
       "lastTempo": {
-        "date": 20261206,
+        "date": 20261207,
         "bpm": 200
       },
       "tempoLog": [
@@ -11272,9 +11331,13 @@
         {
           "date": 20261206,
           "bpm": 200
+        },
+        {
+          "date": 20261207,
+          "bpm": 200
         }
       ],
-      "pinnedDate": 20261207
+      "pinnedDate": 20261208
     }
   ],
   "keyCenters": {
@@ -16818,9 +16881,9 @@
     }
   },
   "lastSession": {
-    "date": 20261206,
-    "start": 1796564051848,
-    "end": 1796568607300,
+    "date": 20261207,
+    "start": 1796647636689,
+    "end": 1796650200920,
     "blocks": [
       {
         "id": "voicing",
@@ -16856,11 +16919,9 @@
     "names": [
       "[4] Minor ii-V-I",
       "Sonny Rollins whole tone sequence",
-      "Song for My Father",
-      "Stella by Starlight",
-      "Take Five"
+      "Invitation"
     ],
-    "secs": 4157
+    "secs": 2430
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",
