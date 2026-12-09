@@ -497,7 +497,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 3,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -516,6 +516,12 @@
         },
         {
           "date": 20261121,
+          "passed": true,
+          "key": "Bb",
+          "solo": 2
+        },
+        {
+          "date": 20261208,
           "passed": true,
           "key": "Bb",
           "solo": 2
@@ -2644,7 +2650,8 @@
         "Jam"
       ],
       "learningSteps": {
-        "recording": true
+        "recording": true,
+        "melody-shell": true
       }
     },
     "It Could Happen to You": {
@@ -3487,7 +3494,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 2,
+      "intervalIdx": 1,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -3514,6 +3521,12 @@
         {
           "date": 20261122,
           "passed": true,
+          "key": "Em",
+          "solo": 1
+        },
+        {
+          "date": 20261208,
+          "passed": false,
           "key": "Em",
           "solo": 1
         }
@@ -6076,8 +6089,8 @@
     }
   },
   "currentNewSong": "Invitation",
-  "streak": 3,
-  "lastPracticeDay": 20261207,
+  "streak": 4,
+  "lastPracticeDay": 20261208,
   "activity": [
     {
       "ts": 1776634938073,
@@ -10406,6 +10419,100 @@
       "date": 20261207,
       "type": "practiced",
       "name": "Invitation"
+    },
+    {
+      "ts": 1796732237563,
+      "date": 20261208,
+      "type": "practice_time",
+      "area": "voicing",
+      "name": "[4] Minor ii-V-I",
+      "secs": 631
+    },
+    {
+      "ts": 1796732237563,
+      "date": 20261208,
+      "type": "voicing_session",
+      "name": "[4] Minor ii-V-I"
+    },
+    {
+      "ts": 1796732237563,
+      "date": 20261208,
+      "type": "voicing_reviewed",
+      "name": "[4] Minor ii-V-I",
+      "familiarity": 0,
+      "bpm": 140
+    },
+    {
+      "ts": 1796732863240,
+      "date": 20261208,
+      "type": "practice_time",
+      "area": "vocab",
+      "name": "Sonny Rollins whole tone sequence",
+      "secs": 626
+    },
+    {
+      "ts": 1796732863240,
+      "date": 20261208,
+      "type": "vocab_practiced",
+      "name": "Sonny Rollins whole tone sequence",
+      "familiarity": 0,
+      "bpm": 200
+    },
+    {
+      "ts": 1796734183705,
+      "date": 20261208,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Invitation",
+      "secs": 1231
+    },
+    {
+      "ts": 1796734183705,
+      "date": 20261208,
+      "type": "practiced",
+      "name": "Invitation"
+    },
+    {
+      "ts": 1796734938106,
+      "date": 20261208,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Basin Street Blues",
+      "secs": 754
+    },
+    {
+      "ts": 1796734938106,
+      "date": 20261208,
+      "type": "review",
+      "name": "Basin Street Blues",
+      "passed": true,
+      "key": "Bb",
+      "solo": 2
+    },
+    {
+      "ts": 1796735646083,
+      "date": 20261208,
+      "type": "practice_time",
+      "area": "review",
+      "name": "My Favorite Things",
+      "secs": 708
+    },
+    {
+      "ts": 1796735646083,
+      "date": 20261208,
+      "type": "review",
+      "name": "My Favorite Things",
+      "passed": false,
+      "key": "Em",
+      "solo": 1
+    },
+    {
+      "ts": 1796735747035,
+      "date": 20261208,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Take Five",
+      "secs": 83
     }
   ],
   "extraReviewsToday": {
@@ -10861,7 +10968,7 @@
       "familiarity": 0,
       "addedDate": 20261005,
       "sortSeed": 0.2878885489484496,
-      "lastPracticed": 20261207,
+      "lastPracticed": 20261208,
       "chords": [
         "B-7(♭5) · top F",
         "E7(♯9,♭13) · top G",
@@ -10873,8 +10980,8 @@
       },
       "targetTempo": 160,
       "lastTempo": {
-        "date": 20261207,
-        "bpm": 120
+        "date": 20261208,
+        "bpm": 140
       },
       "tempoLog": [
         {
@@ -10888,9 +10995,13 @@
         {
           "date": 20261207,
           "bpm": 120
+        },
+        {
+          "date": 20261208,
+          "bpm": 140
         }
       ],
-      "pinnedDate": 20261208
+      "pinnedDate": 20261209
     },
     {
       "name": "[5] Minor ii-V-I",
@@ -11313,14 +11424,14 @@
       "familiarity": 0,
       "addedDate": 20261203,
       "sortSeed": 0.12176991614595678,
-      "lastPracticed": 20261207,
+      "lastPracticed": 20261208,
       "levelUp": {
         "target": 1,
         "cold": []
       },
       "targetTempo": 240,
       "lastTempo": {
-        "date": 20261207,
+        "date": 20261208,
         "bpm": 200
       },
       "tempoLog": [
@@ -11335,9 +11446,13 @@
         {
           "date": 20261207,
           "bpm": 200
+        },
+        {
+          "date": 20261208,
+          "bpm": 200
         }
       ],
-      "pinnedDate": 20261208
+      "pinnedDate": 20261209
     }
   ],
   "keyCenters": {
@@ -11423,7 +11538,7 @@
     "weekStart": 20261207,
     "key": "B"
   },
-  "exitChecklistOpen": false,
+  "exitChecklistOpen": true,
   "exitChecklistDetailOpen": false,
   "practiceFocusMigrated": true,
   "repertoireFocusMigrated": true,
@@ -11462,20 +11577,20 @@
   "voicingActivityNamesFixed": true,
   "albumOfWeek": {
     "classic": {
-      "albumId": "22HoIP0ai6Wikh4R8yM0AX",
-      "weekStart": 20261130
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "weekStart": 20261207
     },
     "contemporary": {
-      "albumId": "7uiAPDnBrbgujLp0p9E32Z",
-      "weekStart": 20261130
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "weekStart": 20261207
     },
     "classical-classic": {
-      "albumId": "64PvBqkk1iEjSUXezgznc8",
-      "weekStart": 20261130
+      "albumId": "090BlIN86zQHMkt4Z9gXV5",
+      "weekStart": 20261207
     },
     "classical-contemporary": {
-      "albumId": "35dkwtH35tW2tRyTJk8iW3",
-      "weekStart": 20261130
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "weekStart": 20261207
     }
   },
   "records": [
@@ -11970,7 +12085,8 @@
         "Cyrus Chestnut"
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
-      "year": "2001"
+      "year": "2001",
+      "featuredWeek": 20261207
     },
     {
       "albumId": "5grWR2kxfIZorVA7y73KVR",
@@ -12783,7 +12899,8 @@
         "Erroll Garner"
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
-      "year": "1955"
+      "year": "1955",
+      "featuredWeek": 20261207
     },
     {
       "albumId": "3nUwuIFxJid3GQo8c4F6HY",
@@ -13255,7 +13372,8 @@
           "born": 1770
         }
       ],
-      "genre": "classical"
+      "genre": "classical",
+      "featuredWeek": 20261207
     },
     {
       "albumId": "1F14Qtr9qG8ClaT79iqwz5",
@@ -15154,7 +15272,8 @@
           "id": "2Q3vf5dN3rWvSDjU55HglR",
           "name": "Parce Mihi Domine - Var. 2"
         }
-      ]
+      ],
+      "featuredWeek": 20261207
     },
     {
       "albumId": "5d0tz2baP5WGhMzZvONcgU",
@@ -16881,9 +17000,9 @@
     }
   },
   "lastSession": {
-    "date": 20261207,
-    "start": 1796647636689,
-    "end": 1796650200920,
+    "date": 20261208,
+    "start": 1796731606921,
+    "end": 1796735646084,
     "blocks": [
       {
         "id": "voicing",
@@ -16919,9 +17038,11 @@
     "names": [
       "[4] Minor ii-V-I",
       "Sonny Rollins whole tone sequence",
-      "Invitation"
+      "Invitation",
+      "Basin Street Blues",
+      "My Favorite Things"
     ],
-    "secs": 2430
+    "secs": 3950
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",

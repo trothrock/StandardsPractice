@@ -95,6 +95,52 @@
       ],
       "trackCount": 58,
       "removedOn": "2026-12-07"
+    },
+    {
+      "weekStart": 20261207,
+      "id": "1OuDEomvffY6gc6ipNdlZz",
+      "name": "Albums of the Week – Dec 7, 2026",
+      "albumIds": [
+        "5sJxY1pjo8qSUG5pgiMcI9",
+        "7rEI09faivlOKJ30pLglZT",
+        "090BlIN86zQHMkt4Z9gXV5",
+        "6EZ4ZARjmbOF8M9yRzxMxE"
+      ],
+      "filled": true,
+      "albums": [
+        {
+          "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+          "album": "Plays Misty",
+          "artists": [
+            "Erroll Garner"
+          ]
+        },
+        {
+          "albumId": "7rEI09faivlOKJ30pLglZT",
+          "album": "Soul Food (U.S. Version)",
+          "artists": [
+            "Cyrus Chestnut"
+          ]
+        },
+        {
+          "albumId": "090BlIN86zQHMkt4Z9gXV5",
+          "album": "Beethoven: Symphony No. 9 (Furtwangler) (1951)",
+          "artists": [
+            "Ludwig van Beethoven",
+            "Wilhelm Furtwängler",
+            "Bayreuth Festival Orchestra"
+          ]
+        },
+        {
+          "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+          "album": "Officium",
+          "artists": [
+            "Jan Garbarek",
+            "The Hilliard Ensemble"
+          ]
+        }
+      ],
+      "trackCount": 47
     }
   ]
 }

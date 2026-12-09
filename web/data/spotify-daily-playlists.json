@@ -2013,6 +2013,123 @@
           "song": "Blue in Green"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-08"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "3SdGsEG7x991cq06W1H8hS",
+      "name": "Daily Standards – Dec 8, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "1YQWosTIljIvxAgHWTp7KP",
+          "name": "Take Five",
+          "artists": [
+            "The Dave Brubeck Quartet"
+          ],
+          "song": "Take Five"
+        },
+        {
+          "trackId": "5zJgpPfTCLdrbDSwviV4nl",
+          "name": "Come Rain or Come Shine",
+          "artists": [
+            "Ray Charles"
+          ],
+          "song": "Come Rain or Come Shine"
+        },
+        {
+          "trackId": "1FdulvpRiLgkseCz7RrNOR",
+          "name": "Quiet Nights of Quiet Stars (Corcovado)",
+          "artists": [
+            "Antônio Carlos Jobim",
+            "Frank Sinatra"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "59vZ4sIpNRXW9QCxT1Xr4P",
+          "name": "Fly Me To The Moon",
+          "artists": [
+            "Vince Guaraldi Trio"
+          ],
+          "song": "Fly Me to the Moon"
+        }
+      ],
+      "filled": true,
+      "removedOn": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "id": "0hgi6UWuKKK0Kf6krJ8zff",
+      "name": "Daily Standards – Dec 9, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "1YQWosTIljIvxAgHWTp7KP",
+          "name": "Take Five",
+          "artists": [
+            "The Dave Brubeck Quartet"
+          ],
+          "song": "Take Five"
+        },
+        {
+          "trackId": "7vBevujPxtjaG9l5gkAjW7",
+          "name": "Don't Blame Me",
+          "artists": [
+            "Ethel Waters"
+          ],
+          "song": "Don't Blame Me"
+        },
+        {
+          "trackId": "0aWMVrwxPNYkKmFthzmpRi",
+          "name": "Blue in Green (feat. John Coltrane & Bill Evans)",
+          "artists": [
+            "Miles Davis",
+            "John Coltrane",
+            "Bill Evans"
+          ],
+          "song": "Blue in Green"
+        },
+        {
+          "trackId": "7tZDxcJeLzyjBKYc7TWbsr",
+          "name": "Everytime We Say Goodbye",
+          "artists": [
+            "John Coltrane"
+          ],
+          "song": "Every Time We Say Goodbye"
+        }
+      ],
       "filled": true
     }
   ]

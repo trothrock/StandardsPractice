@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-07",
+  "lastSyncDate": "2026-12-09",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11233,6 +11233,76 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
       "durationMs": 175840,
       "context": "spotify:album:2UhPCUgK2IGUrg7lIvMYfb"
+    },
+    {
+      "playedAt": "2026-12-07T20:16:27.524Z",
+      "trackId": "5UUwdWNpknUPQEMSRKlkWK",
+      "name": "Right Off (feat. Steve Grossman, John McLaughlin, Herbie Hancock, Michael Henderson & Billy Cobham)",
+      "artists": [
+        "Miles Davis",
+        "Steve Grossman",
+        "John McLaughlin",
+        "Herbie Hancock",
+        "Michael Henderson",
+        "Billy Cobham"
+      ],
+      "album": "A Tribute To Jack Johnson",
+      "albumId": "0xr31or2qYglJpiX6pODjY",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02ef73591760e2f0671311222c",
+      "durationMs": 1612933,
+      "context": "spotify:album:0xr31or2qYglJpiX6pODjY"
+    },
+    {
+      "playedAt": "2026-12-07T20:19:26.733Z",
+      "trackId": "68hnCdpGym1kHnDHnGvGG8",
+      "name": "Invitation - Remastered 2026",
+      "artists": [
+        "Joe Henderson"
+      ],
+      "album": "Tetragon (Remastered 2026)",
+      "albumId": "01be4BGz2oEPFgZu15DHs5",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
+      "durationMs": 376600,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-07T23:13:49.073Z",
+      "trackId": "68hnCdpGym1kHnDHnGvGG8",
+      "name": "Invitation - Remastered 2026",
+      "artists": [
+        "Joe Henderson"
+      ],
+      "album": "Tetragon (Remastered 2026)",
+      "albumId": "01be4BGz2oEPFgZu15DHs5",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
+      "durationMs": 376600,
+      "context": "spotify:playlist:4EjU8T83EUmfX0d7Ir9a6j"
+    },
+    {
+      "playedAt": "2026-12-07T23:16:58.674Z",
+      "trackId": "4edBxVVQL76ObsFj9ABbSX",
+      "name": "What Is This Thing Called Love - Single Version",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Complete Commodore/Decca Masters",
+      "albumId": "1FqBsGdAki04wMMPst8iZK",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e023ef5677049d3e4a2a7f4747d",
+      "durationMs": 189066,
+      "context": "spotify:playlist:4EjU8T83EUmfX0d7Ir9a6j"
+    },
+    {
+      "playedAt": "2026-12-08T18:48:56.898Z",
+      "trackId": "4lm669ZRk2EkTHg8An9n8T",
+      "name": "Anthropology",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "Burnin' Bird",
+      "albumId": "2y3dGQKlcxl9KagD6QfHUY",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02b48ed6e56a1e3cd589b20d10",
+      "durationMs": 307866,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
     }
   ]
 }
