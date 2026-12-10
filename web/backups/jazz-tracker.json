@@ -2651,7 +2651,8 @@
       ],
       "learningSteps": {
         "recording": true,
-        "melody-shell": true
+        "melody-shell": true,
+        "melody-rootless": true
       }
     },
     "It Could Happen to You": {
@@ -6089,8 +6090,8 @@
     }
   },
   "currentNewSong": "Invitation",
-  "streak": 4,
-  "lastPracticeDay": 20261208,
+  "streak": 5,
+  "lastPracticeDay": 20261209,
   "activity": [
     {
       "ts": 1776634938073,
@@ -10513,6 +10514,20 @@
       "area": "review",
       "name": "Take Five",
       "secs": 83
+    },
+    {
+      "ts": 1796822471530,
+      "date": 20261209,
+      "type": "practice_time",
+      "area": "learn",
+      "name": "Invitation",
+      "secs": 1484
+    },
+    {
+      "ts": 1796822471530,
+      "date": 20261209,
+      "type": "practiced",
+      "name": "Invitation"
     }
   ],
   "extraReviewsToday": {

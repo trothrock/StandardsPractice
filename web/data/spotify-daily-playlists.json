@@ -2130,6 +2130,66 @@
           "song": "Every Time We Say Goodbye"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-10"
+    },
+    {
+      "date": "2026-12-10",
+      "id": "3oi6tGOztzOatLLXfqXumX",
+      "name": "Daily Standards – Dec 10, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "4qNr5muPYa66Vg633L27A8",
+          "name": "Steeplechase",
+          "artists": [
+            "Christian McBride",
+            "Roy Hargrove",
+            "Stephen Scott"
+          ],
+          "song": "Steeplechase"
+        },
+        {
+          "trackId": "5BxzqNLhwISk6IN5RZFkt8",
+          "name": "Blues For Alice",
+          "artists": [
+            "Charlie Parker"
+          ],
+          "song": "Blues for Alice"
+        },
+        {
+          "trackId": "1sce5VJvCOYYDAR9rp9KdG",
+          "name": "Stolen Moments",
+          "artists": [
+            "Oliver Nelson"
+          ],
+          "song": "Stolen Moments"
+        },
+        {
+          "trackId": "3xEAZQNPiwucPdGagdoD5j",
+          "name": "I'll Remember April",
+          "artists": [
+            "Clifford Brown",
+            "Max Roach Quintet"
+          ],
+          "song": "I'll Remember April"
+        }
+      ],
       "filled": true
     }
   ]

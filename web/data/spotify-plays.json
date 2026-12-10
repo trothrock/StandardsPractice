@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-09",
+  "lastSyncDate": "2026-12-10",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11302,6 +11302,32 @@
       "albumId": "2y3dGQKlcxl9KagD6QfHUY",
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02b48ed6e56a1e3cd589b20d10",
       "durationMs": 307866,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-09T15:49:35.043Z",
+      "trackId": "3ZikLQCnH3SIswlGENBcKe",
+      "name": "My Favorite Things",
+      "artists": [
+        "John Coltrane"
+      ],
+      "album": "My Favorite Things",
+      "albumId": "3nLStxdTkSzihxm7FTLzCP",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c00913832628c23c7952ae7b",
+      "durationMs": 824133,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-09T17:24:20.013Z",
+      "trackId": "68hnCdpGym1kHnDHnGvGG8",
+      "name": "Invitation - Remastered 2026",
+      "artists": [
+        "Joe Henderson"
+      ],
+      "album": "Tetragon (Remastered 2026)",
+      "albumId": "01be4BGz2oEPFgZu15DHs5",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
+      "durationMs": 376600,
       "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
     }
   ]
