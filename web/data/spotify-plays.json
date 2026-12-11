@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-10",
+  "lastSyncDate": "2026-12-11",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11319,6 +11319,19 @@
     },
     {
       "playedAt": "2026-12-09T17:24:20.013Z",
+      "trackId": "68hnCdpGym1kHnDHnGvGG8",
+      "name": "Invitation - Remastered 2026",
+      "artists": [
+        "Joe Henderson"
+      ],
+      "album": "Tetragon (Remastered 2026)",
+      "albumId": "01be4BGz2oEPFgZu15DHs5",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
+      "durationMs": 376600,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-10T12:40:03.351Z",
       "trackId": "68hnCdpGym1kHnDHnGvGG8",
       "name": "Invitation - Remastered 2026",
       "artists": [

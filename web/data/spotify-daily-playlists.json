@@ -2190,6 +2190,64 @@
           "song": "I'll Remember April"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-11"
+    },
+    {
+      "date": "2026-12-11",
+      "id": "6pphHcZsNG09CtmdXLMTPH",
+      "name": "Daily Standards – Dec 11, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "7tZDxcJeLzyjBKYc7TWbsr",
+          "name": "Everytime We Say Goodbye",
+          "artists": [
+            "John Coltrane"
+          ],
+          "song": "Every Time We Say Goodbye"
+        },
+        {
+          "trackId": "7AluKctEULNW4hid0C1qmT",
+          "name": "Bye Bye Blackbird",
+          "artists": [
+            "Peggy Lee"
+          ],
+          "song": "Bye Bye Blackbird"
+        },
+        {
+          "trackId": "5AodXZjIg8C6Trar4dTapB",
+          "name": "Corcovado",
+          "artists": [
+            "João Gilberto"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "5qhSOJFmfdfoqQmQZMtNyP",
+          "name": "A Night In Tunisia",
+          "artists": [
+            "Charlie Parker",
+            "Miles Davis"
+          ],
+          "song": "Night in Tunisia"
+        }
+      ],
       "filled": true
     }
   ]
