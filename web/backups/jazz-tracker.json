@@ -1435,7 +1435,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 3,
+      "intervalIdx": 4,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -1483,6 +1483,12 @@
           "passed": true,
           "key": "Ab",
           "solo": 1
+        },
+        {
+          "date": 20261211,
+          "passed": true,
+          "key": "Ab",
+          "solo": 1
         }
       ],
       "sortSeed": 0.1035655254316945,
@@ -1496,7 +1502,7 @@
         "Contrafact",
         "Jam"
       ],
-      "pinnedReviewDate": 20261211
+      "notes": "Practice well below tempo:\n- 12/11/26 140 bpm"
     },
     "East of the Sun": {
       "name": "East of the Sun",
@@ -3510,7 +3516,7 @@
       "baseLevel": 2,
       "currentLevel": 2,
       "status": "active",
-      "intervalIdx": 0,
+      "intervalIdx": 1,
       "learnedDate": 20260419,
       "reviews": [
         {
@@ -3551,6 +3557,12 @@
           "passed": false,
           "key": "Em",
           "solo": 1
+        },
+        {
+          "date": 20261211,
+          "passed": true,
+          "key": "Em",
+          "solo": 2
         }
       ],
       "sortSeed": 0.2842877483214954,
@@ -3570,8 +3582,7 @@
           "at": 155,
           "text": "McCoy Tyner vamp voicings"
         }
-      ],
-      "pinnedReviewDate": 20261211
+      ]
     },
     "My Foolish Heart": {
       "name": "My Foolish Heart",
@@ -6112,8 +6123,8 @@
     }
   },
   "currentNewSong": "Invitation",
-  "streak": 6,
-  "lastPracticeDay": 20261210,
+  "streak": 7,
+  "lastPracticeDay": 20261211,
   "activity": [
     {
       "ts": 1776634938073,
@@ -10636,6 +10647,40 @@
       "passed": true,
       "key": "Ab",
       "solo": 1
+    },
+    {
+      "ts": 1796993660482,
+      "date": 20261211,
+      "type": "practice_time",
+      "area": "review",
+      "name": "Donna Lee",
+      "secs": 684
+    },
+    {
+      "ts": 1796993660483,
+      "date": 20261211,
+      "type": "review",
+      "name": "Donna Lee",
+      "passed": true,
+      "key": "Ab",
+      "solo": 1
+    },
+    {
+      "ts": 1796994807113,
+      "date": 20261211,
+      "type": "practice_time",
+      "area": "review",
+      "name": "My Favorite Things",
+      "secs": 1096
+    },
+    {
+      "ts": 1796994807114,
+      "date": 20261211,
+      "type": "review",
+      "name": "My Favorite Things",
+      "passed": true,
+      "key": "Em",
+      "solo": 2
     }
   ],
   "extraReviewsToday": {
@@ -11669,7 +11714,7 @@
     "weekStart": 20261207,
     "key": "B"
   },
-  "exitChecklistOpen": true,
+  "exitChecklistOpen": false,
   "exitChecklistDetailOpen": false,
   "practiceFocusMigrated": true,
   "repertoireFocusMigrated": true,
@@ -17131,49 +17176,52 @@
     }
   },
   "lastSession": {
-    "date": 20261210,
-    "start": 1796904883385,
-    "end": 1796909576252,
+    "date": 20261211,
+    "start": 1796992976695,
+    "end": 1796994808667,
     "blocks": [
       {
-        "id": "voicing",
-        "label": "Voicing warm-up",
-        "area": "voicing",
-        "mins": 10
-      },
-      {
-        "id": "language",
-        "label": "Language study",
-        "area": "vocab",
-        "mins": 10
-      },
-      {
-        "id": "learn",
-        "label": "New tune",
-        "area": "learn",
-        "mins": 20
-      },
-      {
         "id": "review",
+        "key": "review:1",
         "label": "Tune review 1",
         "area": "review",
         "mins": 10
       },
       {
         "id": "review",
+        "key": "review:0",
         "label": "Tune review 2",
         "area": "review",
+        "mins": 10
+      },
+      {
+        "id": "learn",
+        "key": "learn:0",
+        "label": "New tune",
+        "area": "learn",
+        "mins": 20
+      },
+      {
+        "id": "voicing",
+        "key": "voicing:0",
+        "label": "Voicing warm-up",
+        "area": "voicing",
+        "mins": 10
+      },
+      {
+        "id": "language",
+        "key": "language:0",
+        "label": "Language study",
+        "area": "vocab",
         "mins": 10
       }
     ],
     "names": [
-      "[4] Minor ii-V-I",
-      "Sonny Rollins whole tone sequence",
-      "Invitation",
+      "Donna Lee",
       "My Favorite Things",
-      "Donna Lee"
+      "Invitation"
     ],
-    "secs": 4551
+    "secs": 1780
   },
   "classicalSeeded": true,
   "recordsGenre": "jazz",
@@ -17203,7 +17251,21 @@
     {
       "start": 20261124,
       "end": 20261127
+    },
+    {
+      "start": 20261214,
+      "end": 20261221
     }
   ],
-  "recordsClassicalFilter": "all"
+  "recordsClassicalFilter": "all",
+  "sessionOrder": {
+    "date": 20261211,
+    "keys": [
+      "review:1",
+      "review:0",
+      "learn:0",
+      "voicing:0",
+      "language:0"
+    ]
+  }
 }

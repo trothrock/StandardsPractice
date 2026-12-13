@@ -2248,6 +2248,122 @@
           "song": "Night in Tunisia"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "id": "0G4rtF7BlUSyaH2jYepCAR",
+      "name": "Daily Standards – Dec 12, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "1FdulvpRiLgkseCz7RrNOR",
+          "name": "Quiet Nights of Quiet Stars (Corcovado)",
+          "artists": [
+            "Antônio Carlos Jobim",
+            "Frank Sinatra"
+          ],
+          "song": "Corcovado"
+        },
+        {
+          "trackId": "5zJgpPfTCLdrbDSwviV4nl",
+          "name": "Come Rain or Come Shine",
+          "artists": [
+            "Ray Charles"
+          ],
+          "song": "Come Rain or Come Shine"
+        },
+        {
+          "trackId": "2wjHWYJVAs5TYSRP83JLmc",
+          "name": "Footprints",
+          "artists": [
+            "Miles Davis"
+          ],
+          "song": "Footprints"
+        },
+        {
+          "trackId": "4cNtmZZ6OGq2UESnPLn94y",
+          "name": "Donna Lee",
+          "artists": [
+            "Clifford Brown"
+          ],
+          "song": "Donna Lee"
+        }
+      ],
+      "filled": true,
+      "removedOn": "2026-12-13"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "66NuzjkAfaoAjWGt2dzdQI",
+      "name": "Daily Standards – Dec 13, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "5qhSOJFmfdfoqQmQZMtNyP",
+          "name": "A Night In Tunisia",
+          "artists": [
+            "Charlie Parker",
+            "Miles Davis"
+          ],
+          "song": "Night in Tunisia"
+        },
+        {
+          "trackId": "1sce5VJvCOYYDAR9rp9KdG",
+          "name": "Stolen Moments",
+          "artists": [
+            "Oliver Nelson"
+          ],
+          "song": "Stolen Moments"
+        },
+        {
+          "trackId": "7vBevujPxtjaG9l5gkAjW7",
+          "name": "Don't Blame Me",
+          "artists": [
+            "Ethel Waters"
+          ],
+          "song": "Don't Blame Me"
+        },
+        {
+          "trackId": "4cNtmZZ6OGq2UESnPLn94y",
+          "name": "Donna Lee",
+          "artists": [
+            "Clifford Brown"
+          ],
+          "song": "Donna Lee"
+        }
+      ],
       "filled": true
     }
   ]

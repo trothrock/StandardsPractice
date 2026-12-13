@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-11",
+  "lastSyncDate": "2026-12-13",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11342,6 +11342,420 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e027074dbc637750b949deeea8c",
       "durationMs": 376600,
       "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-11T14:25:24.520Z",
+      "trackId": "3SKKn2RJgtKoxX4t6S35VI",
+      "name": "Jingle Bells",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "Ella Wishes You A Swinging Christmas (Expanded Edition)",
+      "albumId": "2UhPCUgK2IGUrg7lIvMYfb",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0256849c42c652a7e4025fd6eb",
+      "durationMs": 142546,
+      "context": null
+    },
+    {
+      "playedAt": "2026-12-11T14:27:39.222Z",
+      "trackId": "4KV9bM7a1KDc7b7OakFZic",
+      "name": "Jingle Bells",
+      "artists": [
+        "Frank Sinatra"
+      ],
+      "album": "Ultimate Christmas",
+      "albumId": "1gCLWt3kXk5kNTZdsx6P8a",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02292a3767391b5767f95e708f",
+      "durationMs": 122160,
+      "context": null
+    },
+    {
+      "playedAt": "2026-12-11T16:40:49.283Z",
+      "trackId": "6oanIhkNbxXnX19RTtkpEL",
+      "name": "Misty",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 171000,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T16:44:02.804Z",
+      "trackId": "7pB9qQiCGYELJWHrNIxJ9x",
+      "name": "Exactly Like You",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 193546,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T16:48:03.106Z",
+      "trackId": "697e0hTyeOnubjvEhumYSL",
+      "name": "You Are My Sunshine",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 209533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T16:51:00.606Z",
+      "trackId": "3L7NGMt8Juu8hc6UpYlgWH",
+      "name": "What Is This Thing Called Love",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 177533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T16:53:58.169Z",
+      "trackId": "6SlcOFoqhthxpkuYPLKau7",
+      "name": "Frantonality",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 177533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T16:56:33.641Z",
+      "trackId": "48F0FADHKV8iTQ1pGwcZ0N",
+      "name": "Again",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 155533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T16:59:26.176Z",
+      "trackId": "2siErhzxw8tnu120quQR58",
+      "name": "Where Or When",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 172533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T20:30:23.228Z",
+      "trackId": "5wgkzSfIg75U39jN6aYmCF",
+      "name": "Love In Bloom",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 329533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T20:33:22.755Z",
+      "trackId": "03YveVPw4YKE1N6m3RvwJ5",
+      "name": "Through A Long And Sleepless Night",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 179533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T20:38:44.286Z",
+      "trackId": "2Iwg2DUbGEu4oGG5bktQ4A",
+      "name": "That Old Feeling",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 321533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T20:51:41.348Z",
+      "trackId": "46tPGzCXCI2oKsemztDA9u",
+      "name": "Parce Mihi Domine",
+      "artists": [
+        "Jan Garbarek",
+        "Cristobal de Morales",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 402493,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T20:59:44.942Z",
+      "trackId": "0ClMTTWNQrE1xXvuPuGJTc",
+      "name": "Primo tempore",
+      "artists": [
+        "Jan Garbarek",
+        "Anonymous",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 483600,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:04:29.429Z",
+      "trackId": "67FKklaBbK5vRgjYEfRMGN",
+      "name": "Sanctus",
+      "artists": [
+        "Jan Garbarek",
+        "Anonymous",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 284573,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:10:05.428Z",
+      "trackId": "411arAWnCRhqjKMXoQzIhs",
+      "name": "Regnantem sempiterna",
+      "artists": [
+        "Jan Garbarek",
+        "Anonymous",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 336000,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:14:39.979Z",
+      "trackId": "52CBFQR6IYgddVLAaj0eDs",
+      "name": "O salutaris hostia",
+      "artists": [
+        "Jan Garbarek",
+        "Pierre de la Rue",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 274533,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:17:30.163Z",
+      "trackId": "0TSPGMdvwwOlCjojlYhnVW",
+      "name": "Procedentem sponsum",
+      "artists": [
+        "Jan Garbarek",
+        "Anonymous",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 170133,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:24:25.872Z",
+      "trackId": "19arYk2AibJziZHFYzBcQ9",
+      "name": "Pulcherrima rosa",
+      "artists": [
+        "Anonymous",
+        "Jan Garbarek",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 415693,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:37:36.208Z",
+      "trackId": "39QaGUDKtwV7evGFm8lqcX",
+      "name": "Parce Mihi Domine - Var. 1",
+      "artists": [
+        "Jan Garbarek",
+        "Cristobal de Morales",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 335800,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:44:10.255Z",
+      "trackId": "4trqkzXtqHdI2aJzhqRrWc",
+      "name": "Beata viscera",
+      "artists": [
+        "Jan Garbarek",
+        "Pérotin",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 394000,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:46:41.024Z",
+      "trackId": "2EFDeNb9sL5l62HJoLSMco",
+      "name": "De spineto nata rosa",
+      "artists": [
+        "Jan Garbarek",
+        "Anonymous",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 150840,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:48:47.826Z",
+      "trackId": "0vdjkt0WvcuivWHvQvm3ny",
+      "name": "Credo",
+      "artists": [
+        "Jan Garbarek",
+        "Anonymous",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 126800,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T21:53:02.022Z",
+      "trackId": "5taUYCH7zck4zd80b8mE42",
+      "name": "Ave maris stella",
+      "artists": [
+        "Jan Garbarek",
+        "Guillaume Dufay",
+        "The Hilliard Ensemble"
+      ],
+      "album": "Officium",
+      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e025d584ff8b11e730555e302af",
+      "durationMs": 254226,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T22:13:43.115Z",
+      "trackId": "04NwzYvnv4ubiCCphV9JGh",
+      "name": "Soul Food",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 518226,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T22:36:58.200Z",
+      "trackId": "5MiusfuyV2rxlwpUEivfve",
+      "name": "Brother with the Mint Green Vine",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 361333,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T22:43:11.062Z",
+      "trackId": "2xscYe9DFJCNlIED5i8ACN",
+      "name": "Cerebral Thoughts",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 372880,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T22:46:57.452Z",
+      "trackId": "44KaMxfsnP0R66P7STI80p",
+      "name": "Fantasia",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 226386,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T22:51:59.831Z",
+      "trackId": "1QLrUAsNsu3HLK2nPlehps",
+      "name": "Swing Low Sweet Chariot",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 302333,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-11T22:58:01.732Z",
+      "trackId": "6Igj6Ieyg3EDC9A6HizzV5",
+      "name": "Brother Hawky Hawk",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 334333,
+      "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
     }
   ]
 }
