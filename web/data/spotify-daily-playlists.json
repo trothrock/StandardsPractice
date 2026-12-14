@@ -2364,6 +2364,66 @@
           "song": "Donna Lee"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "00WmIPEHa7Dg81LFlYhkha",
+      "name": "Daily Standards – Dec 14, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "1YQWosTIljIvxAgHWTp7KP",
+          "name": "Take Five",
+          "artists": [
+            "The Dave Brubeck Quartet"
+          ],
+          "song": "Take Five"
+        },
+        {
+          "trackId": "4qNr5muPYa66Vg633L27A8",
+          "name": "Steeplechase",
+          "artists": [
+            "Christian McBride",
+            "Roy Hargrove",
+            "Stephen Scott"
+          ],
+          "song": "Steeplechase"
+        },
+        {
+          "trackId": "2VaOoXFfdlrHyhORSq9H1v",
+          "name": "Stompin' At The Savoy",
+          "artists": [
+            "Clifford Brown",
+            "Max Roach"
+          ],
+          "song": "Stompin' at the Savoy"
+        },
+        {
+          "trackId": "5B2xSO7OOIWNeoCbkIy1lB",
+          "name": "Don't Blame Me",
+          "artists": [
+            "Coleman Hawkins"
+          ],
+          "song": "Don't Blame Me"
+        }
+      ],
       "filled": true
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-13",
+  "lastSyncDate": "2026-12-14",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11756,6 +11756,97 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
       "durationMs": 334333,
       "context": "spotify:playlist:1OuDEomvffY6gc6ipNdlZz"
+    },
+    {
+      "playedAt": "2026-12-13T20:38:48.047Z",
+      "trackId": "6oanIhkNbxXnX19RTtkpEL",
+      "name": "Misty",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 171000,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T20:42:01.562Z",
+      "trackId": "7pB9qQiCGYELJWHrNIxJ9x",
+      "name": "Exactly Like You",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 193546,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T20:45:31.126Z",
+      "trackId": "697e0hTyeOnubjvEhumYSL",
+      "name": "You Are My Sunshine",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 209533,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T20:59:35.937Z",
+      "trackId": "3L7NGMt8Juu8hc6UpYlgWH",
+      "name": "What Is This Thing Called Love",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 177533,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T21:02:33.415Z",
+      "trackId": "6SlcOFoqhthxpkuYPLKau7",
+      "name": "Frantonality",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 177533,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T21:05:09.043Z",
+      "trackId": "48F0FADHKV8iTQ1pGwcZ0N",
+      "name": "Again",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 155533,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T21:08:01.466Z",
+      "trackId": "2siErhzxw8tnu120quQR58",
+      "name": "Where Or When",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 172533,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
     }
   ]
 }

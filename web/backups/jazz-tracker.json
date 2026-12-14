@@ -11754,15 +11754,18 @@
   "albumOfWeek": {
     "classic": {
       "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
-      "weekStart": 20261207
+      "weekStart": 20261207,
+      "keep": true
     },
     "contemporary": {
       "albumId": "7rEI09faivlOKJ30pLglZT",
-      "weekStart": 20261207
+      "weekStart": 20261207,
+      "keep": true
     },
     "classical-classic": {
       "albumId": "090BlIN86zQHMkt4Z9gXV5",
-      "weekStart": 20261207
+      "weekStart": 20261207,
+      "keep": true
     },
     "classical-contemporary": {
       "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
