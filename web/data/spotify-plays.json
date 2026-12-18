@@ -1,5 +1,5 @@
 {
-  "lastSyncDate": "2026-12-14",
+  "lastSyncDate": "2026-12-18",
   "plays": [
     {
       "playedAt": "2026-10-01T01:25:15.151Z",
@@ -11847,6 +11847,504 @@
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
       "durationMs": 172533,
       "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-13T21:08:19.846Z",
+      "trackId": "5wgkzSfIg75U39jN6aYmCF",
+      "name": "Love In Bloom",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 329533,
+      "context": "spotify:album:5sJxY1pjo8qSUG5pgiMcI9"
+    },
+    {
+      "playedAt": "2026-12-17T15:49:26.856Z",
+      "trackId": "3ZikLQCnH3SIswlGENBcKe",
+      "name": "My Favorite Things",
+      "artists": [
+        "John Coltrane"
+      ],
+      "album": "My Favorite Things",
+      "albumId": "3nLStxdTkSzihxm7FTLzCP",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02c00913832628c23c7952ae7b",
+      "durationMs": 824133,
+      "context": "spotify:playlist:5eHoBQa0oaSSEgDksRhiP9"
+    },
+    {
+      "playedAt": "2026-12-17T16:01:26.851Z",
+      "trackId": "7qSAj053K7PASTfKq0JVju",
+      "name": "Mabel Kelly (Arr. Danish String Quartet)",
+      "artists": [
+        "Turlough O'Carolan",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 255933,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:04:24.666Z",
+      "trackId": "6gaoPghXgS0sELTMhs024G",
+      "name": "Pericondine / Fair Isle Jig (Arr. Danish String Quartet)",
+      "artists": [
+        "Rune Tonsgaard Sorensen",
+        "Traditional",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 177800,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:08:55.213Z",
+      "trackId": "0AV5qY9XioW34FQFrggGTf",
+      "name": "Stormpolskan (Arr. Danish String Quartet for String Quartet, Piano & Cittern)",
+      "artists": [
+        "Ale Carr",
+        "Danish String Quartet",
+        "Dreamers' Circus"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 270573,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:09:39.260Z",
+      "trackId": "7lCywKzPGx0PHvRJwCs3nJ",
+      "name": "En Skomager har jeg været",
+      "artists": [
+        "Traditional",
+        "Anonymous"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 44066,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:28:08.020Z",
+      "trackId": "5sqi4kLUN1w7rfLuO3AuUJ",
+      "name": "Lovely Joan (Arr. Danish String Quartet)",
+      "artists": [
+        "Traditional",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 187986,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:30:29.309Z",
+      "trackId": "3jQ0Ie8CaKUzg1rn8v4LEh",
+      "name": "Carolan's Quarrel with the Landlady (Arr. Danish String Quartet)",
+      "artists": [
+        "Turlough O'Carolan",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 141280,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:34:08.470Z",
+      "trackId": "2qmGCXsZ7OUniEPzWXosTQ",
+      "name": "Regin Smiður (Arr. Danish String Quartet)",
+      "artists": [
+        "Traditional",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 219253,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:40:24.455Z",
+      "trackId": "6PYOrThJsxHwJEQTcYqtom",
+      "name": "Captain O'Kane (Arr. Danish String Quartet)",
+      "artists": [
+        "Turlough O'Carolan",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 195506,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:43:51.370Z",
+      "trackId": "3e9Z97PIwWBWFtueDKmVuo",
+      "name": "Kjølhalling",
+      "artists": [
+        "Fredrik Sjölin",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 206893,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:46:02.889Z",
+      "trackId": "48xhlbE0pORqCwfYhQndvz",
+      "name": "Planxty Kelly (Arr. Danish String Quartet)",
+      "artists": [
+        "Turlough O'Carolan",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 131600,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:50:38.076Z",
+      "trackId": "6hThK2HTcAGV6ZQHTqrq42",
+      "name": "As I Walked Out (Arr. Danish String Quartet)",
+      "artists": [
+        "Traditional",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 275200,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T16:57:57.701Z",
+      "trackId": "0HHH2wGGjRISnW3P5EWGCB",
+      "name": "Marie Louise / The Chat / Gale Warning (Arr. Danish String Quartet)",
+      "artists": [
+        "Rune Tonsgaard Sorensen",
+        "Traditional",
+        "Fredrik Sjölin",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 439600,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:03:02.856Z",
+      "trackId": "7brGecTAljq0vlnkckkqXc",
+      "name": "Når mitt øye, trett av møje (Arr. Danish String Quartet)",
+      "artists": [
+        "Traditional",
+        "Danish String Quartet"
+      ],
+      "album": "Keel Road",
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0267bf456745693c153017de05",
+      "durationMs": 305200,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:16:13.326Z",
+      "trackId": "6oanIhkNbxXnX19RTtkpEL",
+      "name": "Misty",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 171000,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:19:26.935Z",
+      "trackId": "7pB9qQiCGYELJWHrNIxJ9x",
+      "name": "Exactly Like You",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 193546,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:40:32.969Z",
+      "trackId": "697e0hTyeOnubjvEhumYSL",
+      "name": "You Are My Sunshine",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 209533,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:43:30.686Z",
+      "trackId": "3L7NGMt8Juu8hc6UpYlgWH",
+      "name": "What Is This Thing Called Love",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 177533,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:46:28.191Z",
+      "trackId": "6SlcOFoqhthxpkuYPLKau7",
+      "name": "Frantonality",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 177533,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:49:03.691Z",
+      "trackId": "48F0FADHKV8iTQ1pGwcZ0N",
+      "name": "Again",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 155533,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:51:56.277Z",
+      "trackId": "2siErhzxw8tnu120quQR58",
+      "name": "Where Or When",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 172533,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T17:57:25.771Z",
+      "trackId": "5wgkzSfIg75U39jN6aYmCF",
+      "name": "Love In Bloom",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "Plays Misty",
+      "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
+      "durationMs": 329533,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:17:28.646Z",
+      "trackId": "04NwzYvnv4ubiCCphV9JGh",
+      "name": "Soul Food",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 518226,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:23:30.021Z",
+      "trackId": "5MiusfuyV2rxlwpUEivfve",
+      "name": "Brother with the Mint Green Vine",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 361333,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:29:42.901Z",
+      "trackId": "2xscYe9DFJCNlIED5i8ACN",
+      "name": "Cerebral Thoughts",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 372880,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:33:29.246Z",
+      "trackId": "44KaMxfsnP0R66P7STI80p",
+      "name": "Fantasia",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 226386,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:38:31.646Z",
+      "trackId": "1QLrUAsNsu3HLK2nPlehps",
+      "name": "Swing Low Sweet Chariot",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 302333,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:44:05.945Z",
+      "trackId": "6Igj6Ieyg3EDC9A6HizzV5",
+      "name": "Brother Hawky Hawk",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 334333,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:48:30.875Z",
+      "trackId": "5huqjo8TuNMeXzrY4xrcDN",
+      "name": "Minor Funk",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 264906,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:51:06.277Z",
+      "trackId": "22ibCAL8FCd8IfUQ6nKPc6",
+      "name": "Coming Through the Rye",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 155400,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T19:57:30.778Z",
+      "trackId": "5BRKGukRJxJd8pXD8MYeEw",
+      "name": "In the Underground",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 384493,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T20:02:45.978Z",
+      "trackId": "0vPKZf8m0wbrhvwXwq96ia",
+      "name": "Welllllll!",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 315213,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T20:04:10.973Z",
+      "trackId": "4VaHyC2HzLMi7nAO9hWYie",
+      "name": "Goodnight",
+      "artists": [
+        "Cyrus Chestnut"
+      ],
+      "album": "Soul Food (U.S. Version)",
+      "albumId": "7rEI09faivlOKJ30pLglZT",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
+      "durationMs": 85000,
+      "context": "spotify:playlist:0fqfVXtWKxSCEOE1uEqNHH"
+    },
+    {
+      "playedAt": "2026-12-17T20:11:56.184Z",
+      "trackId": "7pAmA9cNxhIxudbn2huRby",
+      "name": "You And The Night And The Music - Remastered 2025",
+      "artists": [
+        "Bill Evans"
+      ],
+      "album": "Interplay (Remastered 2025)",
+      "albumId": "72WSznqhvxfLmh4r2QUlFz",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e0213e0345b275968deb69ef25c",
+      "durationMs": 425101,
+      "context": "spotify:album:72WSznqhvxfLmh4r2QUlFz"
+    },
+    {
+      "playedAt": "2026-12-17T20:24:13.359Z",
+      "trackId": "1he20mKw1eq2OVp1BKBlpt",
+      "name": "Black Cow",
+      "artists": [
+        "Steely Dan"
+      ],
+      "album": "Aja",
+      "albumId": "1hOK2ey9W76x9GnftSRgrw",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02cf39e4261576717ff4737bb6",
+      "durationMs": 310107,
+      "context": "spotify:album:1hOK2ey9W76x9GnftSRgrw"
+    },
+    {
+      "playedAt": "2026-12-17T20:32:11.366Z",
+      "trackId": "2cgNpsfZcBzdgeNPEeCnue",
+      "name": "Aja",
+      "artists": [
+        "Steely Dan"
+      ],
+      "album": "Aja",
+      "albumId": "1hOK2ey9W76x9GnftSRgrw",
+      "albumImage": "https://i.scdn.co/image/ab67616d00001e02cf39e4261576717ff4737bb6",
+      "durationMs": 477925,
+      "context": "spotify:album:1hOK2ey9W76x9GnftSRgrw"
     }
   ]
 }

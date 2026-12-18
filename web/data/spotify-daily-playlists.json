@@ -2424,6 +2424,186 @@
           "song": "Don't Blame Me"
         }
       ],
+      "filled": true,
+      "removedOn": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "7yxuT1WG6V90BrCD03196e",
+      "name": "Daily Standards – Dec 16, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "4edBxVVQL76ObsFj9ABbSX",
+          "name": "What Is This Thing Called Love - Single Version",
+          "artists": [
+            "Billie Holiday"
+          ],
+          "song": "What Is This Thing Called Love?"
+        },
+        {
+          "trackId": "6iae60XLrvUIELZ2Ynymsd",
+          "name": "Prelude to a Kiss",
+          "artists": [
+            "Duke Ellington"
+          ],
+          "song": "Prelude to a Kiss"
+        },
+        {
+          "trackId": "3ujbZ2FGIoTQG3v07tmV2D",
+          "name": "Bye Bye Blackbird (feat. John Coltrane, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "artists": [
+            "Miles Davis",
+            "John Coltrane",
+            "Red Garland",
+            "Paul Chambers",
+            "Philly Joe Jones"
+          ],
+          "song": "Bye Bye Blackbird"
+        },
+        {
+          "trackId": "5qhSOJFmfdfoqQmQZMtNyP",
+          "name": "A Night In Tunisia",
+          "artists": [
+            "Charlie Parker",
+            "Miles Davis"
+          ],
+          "song": "Night in Tunisia"
+        }
+      ],
+      "filled": true,
+      "removedOn": "2026-12-17"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "18XrCUekXNSvVRCMSHDOQV",
+      "name": "Daily Standards – Dec 17, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "5zJgpPfTCLdrbDSwviV4nl",
+          "name": "Come Rain or Come Shine",
+          "artists": [
+            "Ray Charles"
+          ],
+          "song": "Come Rain or Come Shine"
+        },
+        {
+          "trackId": "5B2xSO7OOIWNeoCbkIy1lB",
+          "name": "Don't Blame Me",
+          "artists": [
+            "Coleman Hawkins"
+          ],
+          "song": "Don't Blame Me"
+        },
+        {
+          "trackId": "1sce5VJvCOYYDAR9rp9KdG",
+          "name": "Stolen Moments",
+          "artists": [
+            "Oliver Nelson"
+          ],
+          "song": "Stolen Moments"
+        },
+        {
+          "trackId": "2zQl59dZMzwhrmeSBEgiXY",
+          "name": "Watermelon Man",
+          "artists": [
+            "Herbie Hancock"
+          ],
+          "song": "Watermelon Man"
+        }
+      ],
+      "filled": true,
+      "removedOn": "2026-12-18"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "72WBi125m89FGkT2ZSp8XR",
+      "name": "Daily Standards – Dec 18, 2026",
+      "tracks": [
+        {
+          "trackId": "68hnCdpGym1kHnDHnGvGG8",
+          "name": "Invitation - Remastered 2026",
+          "artists": [
+            "Joe Henderson"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "0fKlzpn3Q46Ng5UALGN0wF",
+          "name": "Invitation",
+          "artists": [
+            "Carmen McRae"
+          ],
+          "song": "Invitation"
+        },
+        {
+          "trackId": "6xPwn3TDhmKr2LWwg15a3i",
+          "name": "Oleo - RVG Remastered 2008",
+          "artists": [
+            "Miles Davis",
+            "Sonny Rollins",
+            "Horace Silver",
+            "Kenny Clarke",
+            "Percy Heath"
+          ],
+          "song": "Oleo"
+        },
+        {
+          "trackId": "2wjHWYJVAs5TYSRP83JLmc",
+          "name": "Footprints",
+          "artists": [
+            "Miles Davis"
+          ],
+          "song": "Footprints"
+        },
+        {
+          "trackId": "5BxzqNLhwISk6IN5RZFkt8",
+          "name": "Blues For Alice",
+          "artists": [
+            "Charlie Parker"
+          ],
+          "song": "Blues for Alice"
+        },
+        {
+          "trackId": "1FGP7KqNANyPi10M3PkFtY",
+          "name": "Bags' Groove",
+          "artists": [
+            "Milt Jackson"
+          ],
+          "song": "Bags' Groove"
+        }
+      ],
       "filled": true
     }
   ]

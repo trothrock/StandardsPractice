@@ -710,8 +710,8 @@
       "multiKey": true,
       "staleFrom": 20261002,
       "practiceKey": {
-        "date": 20261207,
-        "key": "B"
+        "date": 20261214,
+        "key": "Db"
       },
       "tags": [
         "Songbook"
@@ -2814,8 +2814,8 @@
         "Jam"
       ],
       "practiceKey": {
-        "date": 20261207,
-        "key": "B"
+        "date": 20261214,
+        "key": "Db"
       }
     },
     "Just One of Those Things": {
@@ -5778,8 +5778,8 @@
         }
       ],
       "practiceKey": {
-        "date": 20261207,
-        "key": "B"
+        "date": 20261214,
+        "key": "Db"
       }
     },
     "What's New?": {
@@ -11711,8 +11711,8 @@
   "cadenceVersion": 7,
   "multiKeyPerWeek": 3,
   "multiKeyWeek": {
-    "weekStart": 20261207,
-    "key": "B"
+    "weekStart": 20261214,
+    "key": "Db"
   },
   "exitChecklistOpen": false,
   "exitChecklistDetailOpen": false,
@@ -11754,22 +11754,19 @@
   "albumOfWeek": {
     "classic": {
       "albumId": "5sJxY1pjo8qSUG5pgiMcI9",
-      "weekStart": 20261207,
-      "keep": true
+      "weekStart": 20261214
     },
     "contemporary": {
       "albumId": "7rEI09faivlOKJ30pLglZT",
-      "weekStart": 20261207,
-      "keep": true
+      "weekStart": 20261214
     },
     "classical-classic": {
       "albumId": "090BlIN86zQHMkt4Z9gXV5",
-      "weekStart": 20261207,
-      "keep": true
+      "weekStart": 20261214
     },
     "classical-contemporary": {
-      "albumId": "6EZ4ZARjmbOF8M9yRzxMxE",
-      "weekStart": 20261207
+      "albumId": "68awn6CS4TEFHVmTo5p0DR",
+      "weekStart": 20261214
     }
   },
   "records": [
@@ -12265,7 +12262,7 @@
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02fdb29debc646dabe505d1223",
       "year": "2001",
-      "featuredWeek": 20261207
+      "featuredWeek": 20261214
     },
     {
       "albumId": "5grWR2kxfIZorVA7y73KVR",
@@ -13079,7 +13076,7 @@
       ],
       "albumImage": "https://i.scdn.co/image/ab67616d00001e02a8785180cf41decb6f272e8e",
       "year": "1955",
-      "featuredWeek": 20261207
+      "featuredWeek": 20261214
     },
     {
       "albumId": "3nUwuIFxJid3GQo8c4F6HY",
@@ -13552,7 +13549,7 @@
         }
       ],
       "genre": "classical",
-      "featuredWeek": 20261207
+      "featuredWeek": 20261214
     },
     {
       "albumId": "1F14Qtr9qG8ClaT79iqwz5",
@@ -15589,7 +15586,8 @@
       "year": "2024",
       "genre": "classical",
       "composers": [],
-      "filedEra": "classical-contemporary"
+      "filedEra": "classical-contemporary",
+      "featuredWeek": 20261214
     },
     {
       "albumId": "2XGxxHwdnmQBLPJEDISC8k",
